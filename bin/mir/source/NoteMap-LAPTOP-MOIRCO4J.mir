@@ -1,0 +1,3025 @@
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc"; @line = 1; ]
+import Toybox.System;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc"; @line = 2; ]
+import Toybox.Lang;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc"; @line = 3; ]
+import Toybox.Graphics;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc"; @line = 4; ]
+import Toybox.WatchUi;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc"; @line = 5; ]
+import Toybox.Math;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc"; @line = 6; ]
+using Rez.Drawables as :Draw;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc"; @line = 8; ]
+class NoteMap extends ABCtune{
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc"; @line = 8; ]
+    <init> {
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc"; @line = 8; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc"; @line = 10; ]
+    function initialize(T as String, M as String, L as String, K as String, N as String) as Void {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_12_6_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 13 8 ]
+        %tmp.2 = getv ? :ABCtune;
+        %tmp.3 = getv function %tmp.2 :initialize;
+        %tmp.5 = lgetv %T;
+        %tmp.7 = lgetv %M;
+        %tmp.9 = lgetv %L;
+        %tmp.11 = lgetv %K;
+        %tmp.13 = lgetv %N;
+        invoke %tmp.2 %tmp.3(%tmp.5, %tmp.7, %tmp.9, %tmp.11, %tmp.13);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_12_6_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc"; @line = 17; ]
+    function drawNotes(dc as Dc) as Boolean {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 21 8 ]
+        %tmp.1 = lgetv %dc;
+        %tmp.2 = getv function %tmp.1 :drawBitmap;
+        %tmp.3 = 0;
+        %tmp.4 = 0;
+        %tmp.5 = getm $.Toybox.WatchUi;
+        %tmp.6 = getv function %tmp.5 :loadResource;
+        %tmp.7 = getm $.Rez.Drawables;
+        %tmp.8 = getv %tmp.7 :TuneBackground;
+        %tmp.9 = invoke %tmp.5 %tmp.6(%tmp.8);
+        %tmp.10 = as %tmp.9 Graphics.BitmapType;
+        invoke %tmp.1 %tmp.2(%tmp.3, %tmp.4, %tmp.10);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 23 8 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_23_8_if_stmt:
+        %tmp.11 = lgetv %self;
+        %tmp.12 = getv %tmp.11 :title;
+        %tmp.13 = getv function %tmp.12 :length;
+        %tmp.14 = invoke %tmp.12 %tmp.13();
+        %tmp.15 = 18;
+        %tmp.16 = lte %tmp.14 %tmp.15;
+        bf %tmp.16 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_23_8_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_23_8_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_23_39_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 24 12 ]
+        %tmp.17 = lgetv %dc;
+        %tmp.18 = getv function %tmp.17 :drawText;
+        %tmp.19 = lgetv %dc;
+        %tmp.20 = getv function %tmp.19 :getWidth;
+        %tmp.21 = invoke %tmp.19 %tmp.20();
+        %tmp.22 = 2;
+        %tmp.23 = div %tmp.21 %tmp.22;
+        %tmp.24 = 0;
+        %tmp.25 = getm $.Toybox.Graphics;
+        %tmp.26 = getv %tmp.25 :FONT_MEDIUM;
+        %tmp.27 = lgetv %self;
+        %tmp.28 = getv %tmp.27 :title;
+        %tmp.29 = getm $.Toybox.Graphics;
+        %tmp.30 = getv %tmp.29 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.17 %tmp.18(%tmp.23, %tmp.24, %tmp.26, %tmp.28, %tmp.30);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_23_39_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_23_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_23_8_if_false:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_25_15_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 26 12 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_25_15_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_25_15_stop" ]
+        %splitIndex.1 = local;
+        %tmp.31 = 18;
+        lputv %splitIndex.1 %tmp.31;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 27 12 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_25_15_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_25_15_stop" ]
+        %stringTop.2 = local;
+        %tmp.32 = "";
+        lputv %stringTop.2 %tmp.32;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 28 12 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_25_15_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_25_15_stop" ]
+        %stringBottom.3 = local;
+        %tmp.33 = "";
+        lputv %stringBottom.3 %tmp.33;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 29 12 ]
+        for @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_29_12_for_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_29_12_for_incr @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_29_12_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_29_12_for_init:
+        %tmp.34 = 18;
+        lputv %splitIndex.1 %tmp.34;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_29_12_for_test:
+        %tmp.36 = lgetv %splitIndex.1;
+        %tmp.37 = 0;
+        %tmp.38 = gte %tmp.36 %tmp.37;
+        bf %tmp.38 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_29_12_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_29_12_for_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_29_65_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 30 16 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_29_65_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_29_65_stop" ]
+        %splitChar.4 = local;
+        %tmp.39 = lgetv %self;
+        %tmp.40 = getv %tmp.39 :title;
+        %tmp.41 = getv function %tmp.40 :substring;
+        %tmp.43 = lgetv %splitIndex.1;
+        %tmp.45 = lgetv %splitIndex.1;
+        %tmp.46 = 1;
+        %tmp.47 = add %tmp.45 %tmp.46;
+        %tmp.48 = invoke %tmp.40 %tmp.41(%tmp.43, %tmp.47);
+        lputv %splitChar.4 %tmp.48;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 31 16 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_31_16_if_stmt:
+        %tmp.50 = lgetv %splitChar.4;
+        %tmp.51 = null;
+        %tmp.52 = ne %tmp.50 %tmp.51;
+        bf %tmp.52 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_31_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_31_16_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_31_39_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 32 20 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_32_20_if_stmt:
+        %tmp.53 = lgetv %splitChar.4;
+        %tmp.54 = as %tmp.53 { (!Null) };
+        %tmp.55 = getv function %tmp.54 :equals;
+        %tmp.56 = " ";
+        %tmp.57 = invoke %tmp.54 %tmp.55(%tmp.56);
+        bf %tmp.57 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_32_20_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_32_20_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_32_47_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 33 24 ]
+        %tmp.58 = lgetv %self;
+        %tmp.59 = getv %tmp.58 :title;
+        %tmp.60 = getv function %tmp.59 :substring;
+        %tmp.61 = 0;
+        %tmp.63 = lgetv %splitIndex.1;
+        %tmp.64 = invoke %tmp.59 %tmp.60(%tmp.61, %tmp.63);
+        lputv %stringTop.2 %tmp.64;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 34 24 ]
+        %tmp.65 = lgetv %self;
+        %tmp.66 = getv %tmp.65 :title;
+        %tmp.67 = getv function %tmp.66 :substring;
+        %tmp.69 = lgetv %splitIndex.1;
+        %tmp.70 = 1;
+        %tmp.71 = add %tmp.69 %tmp.70;
+        %tmp.72 = lgetv %self;
+        %tmp.73 = getv %tmp.72 :title;
+        %tmp.74 = getv function %tmp.73 :length;
+        %tmp.75 = invoke %tmp.73 %tmp.74();
+        %tmp.76 = invoke %tmp.66 %tmp.67(%tmp.71, %tmp.75);
+        lputv %stringBottom.3 %tmp.76;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 35 24 ]
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_29_12_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_32_47_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_32_20_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_32_20_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_31_39_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_31_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_31_16_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_29_65_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_29_12_for_incr:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 29 ]
+        %tmp.79 = lgetv %splitIndex.1;
+        %tmp.80 = sub %tmp.79 1;
+        lputv %splitIndex.1 %tmp.80;
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_29_12_for_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_29_12_for_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 39 12 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_39_12_if_stmt:
+        %tmp.82 = lgetv %stringTop.2;
+        %tmp.83 = null;
+        %tmp.84 = eq %tmp.82 %tmp.83;
+        bf %tmp.84 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_39_12_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_39_12_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_39_35_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 39 36 ]
+        %tmp.85 = "";
+        lputv %stringTop.2 %tmp.85;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_39_35_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_39_12_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_39_12_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 40 12 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_40_12_if_stmt:
+        %tmp.87 = lgetv %stringBottom.3;
+        %tmp.88 = null;
+        %tmp.89 = eq %tmp.87 %tmp.88;
+        bf %tmp.89 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_40_12_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_40_12_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_40_38_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 40 39 ]
+        %tmp.90 = "";
+        lputv %stringBottom.3 %tmp.90;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_40_38_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_40_12_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_40_12_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 41 12 ]
+        %tmp.91 = lgetv %dc;
+        %tmp.92 = getv function %tmp.91 :drawText;
+        %tmp.93 = lgetv %dc;
+        %tmp.94 = getv function %tmp.93 :getWidth;
+        %tmp.95 = invoke %tmp.93 %tmp.94();
+        %tmp.96 = 2;
+        %tmp.97 = div %tmp.95 %tmp.96;
+        %tmp.98 = 0;
+        %tmp.99 = getm $.Toybox.Graphics;
+        %tmp.100 = getv %tmp.99 :FONT_MEDIUM;
+        %tmp.102 = lgetv %stringTop.2;
+        %tmp.103 = getm $.Toybox.Graphics;
+        %tmp.104 = getv %tmp.103 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.91 %tmp.92(%tmp.97, %tmp.98, %tmp.100, %tmp.102, %tmp.104);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 42 12 ]
+        %tmp.105 = lgetv %dc;
+        %tmp.106 = getv function %tmp.105 :drawText;
+        %tmp.107 = lgetv %dc;
+        %tmp.108 = getv function %tmp.107 :getWidth;
+        %tmp.109 = invoke %tmp.107 %tmp.108();
+        %tmp.110 = 2;
+        %tmp.111 = div %tmp.109 %tmp.110;
+        %tmp.112 = 20;
+        %tmp.113 = getm $.Toybox.Graphics;
+        %tmp.114 = getv %tmp.113 :FONT_MEDIUM;
+        %tmp.116 = lgetv %stringBottom.3;
+        %tmp.117 = getm $.Toybox.Graphics;
+        %tmp.118 = getv %tmp.117 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.105 %tmp.106(%tmp.111, %tmp.112, %tmp.114, %tmp.116, %tmp.118);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_25_15_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_23_8_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 45 8 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_45_8_if_stmt:
+        %tmp.119 = lgetv %self;
+        %tmp.120 = getv %tmp.119 :metre;
+        %tmp.121 = getv function %tmp.120 :equals;
+        %tmp.122 = "4/4";
+        %tmp.123 = invoke %tmp.120 %tmp.121(%tmp.122);
+        bf %tmp.123 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_45_8_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_45_8_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_45_38_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 46 12 ]
+        %tmp.124 = lgetv %dc;
+        %tmp.125 = getv function %tmp.124 :drawBitmap;
+        %tmp.126 = 65;
+        %tmp.127 = 155;
+        %tmp.128 = getm $.Toybox.WatchUi;
+        %tmp.129 = getv function %tmp.128 :loadResource;
+        %tmp.130 = getm $.Rez.Drawables;
+        %tmp.131 = getv %tmp.130 :FourFour;
+        %tmp.132 = invoke %tmp.128 %tmp.129(%tmp.131);
+        %tmp.133 = as %tmp.132 Graphics.BitmapType;
+        invoke %tmp.124 %tmp.125(%tmp.126, %tmp.127, %tmp.133);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_45_38_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_45_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_45_8_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 47 15 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_47_15_if_stmt:
+        %tmp.134 = lgetv %self;
+        %tmp.135 = getv %tmp.134 :metre;
+        %tmp.136 = getv function %tmp.135 :equals;
+        %tmp.137 = "6/8";
+        %tmp.138 = invoke %tmp.135 %tmp.136(%tmp.137);
+        bf %tmp.138 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_47_15_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_47_15_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_47_45_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 48 12 ]
+        %tmp.139 = lgetv %dc;
+        %tmp.140 = getv function %tmp.139 :drawBitmap;
+        %tmp.141 = 65;
+        %tmp.142 = 155;
+        %tmp.143 = getm $.Toybox.WatchUi;
+        %tmp.144 = getv function %tmp.143 :loadResource;
+        %tmp.145 = getm $.Rez.Drawables;
+        %tmp.146 = getv %tmp.145 :SixEight;
+        %tmp.147 = invoke %tmp.143 %tmp.144(%tmp.146);
+        %tmp.148 = as %tmp.147 Graphics.BitmapType;
+        invoke %tmp.139 %tmp.140(%tmp.141, %tmp.142, %tmp.148);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_47_45_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_47_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_47_15_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 49 15 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_49_15_if_stmt:
+        %tmp.149 = lgetv %self;
+        %tmp.150 = getv %tmp.149 :metre;
+        %tmp.151 = getv function %tmp.150 :equals;
+        %tmp.152 = "9/8";
+        %tmp.153 = invoke %tmp.150 %tmp.151(%tmp.152);
+        bf %tmp.153 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_49_15_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_49_15_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_49_45_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 50 12 ]
+        %tmp.154 = lgetv %dc;
+        %tmp.155 = getv function %tmp.154 :drawBitmap;
+        %tmp.156 = 65;
+        %tmp.157 = 155;
+        %tmp.158 = getm $.Toybox.WatchUi;
+        %tmp.159 = getv function %tmp.158 :loadResource;
+        %tmp.160 = getm $.Rez.Drawables;
+        %tmp.161 = getv %tmp.160 :NineEight;
+        %tmp.162 = invoke %tmp.158 %tmp.159(%tmp.161);
+        %tmp.163 = as %tmp.162 Graphics.BitmapType;
+        invoke %tmp.154 %tmp.155(%tmp.156, %tmp.157, %tmp.163);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_49_45_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_49_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_49_15_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 51 15 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_51_15_if_stmt:
+        %tmp.164 = lgetv %self;
+        %tmp.165 = getv %tmp.164 :metre;
+        %tmp.166 = getv function %tmp.165 :equals;
+        %tmp.167 = "3/4";
+        %tmp.168 = invoke %tmp.165 %tmp.166(%tmp.167);
+        bf %tmp.168 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_51_15_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_51_15_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_51_45_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 52 12 ]
+        %tmp.169 = lgetv %dc;
+        %tmp.170 = getv function %tmp.169 :drawBitmap;
+        %tmp.171 = 65;
+        %tmp.172 = 155;
+        %tmp.173 = getm $.Toybox.WatchUi;
+        %tmp.174 = getv function %tmp.173 :loadResource;
+        %tmp.175 = getm $.Rez.Drawables;
+        %tmp.176 = getv %tmp.175 :ThreeFour;
+        %tmp.177 = invoke %tmp.173 %tmp.174(%tmp.176);
+        %tmp.178 = as %tmp.177 Graphics.BitmapType;
+        invoke %tmp.169 %tmp.170(%tmp.171, %tmp.172, %tmp.178);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_51_45_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_51_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_51_15_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 53 15 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_53_15_if_stmt:
+        %tmp.179 = lgetv %self;
+        %tmp.180 = getv %tmp.179 :metre;
+        %tmp.181 = getv function %tmp.180 :equals;
+        %tmp.182 = "7/8";
+        %tmp.183 = invoke %tmp.180 %tmp.181(%tmp.182);
+        bf %tmp.183 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_53_15_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_53_15_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_53_45_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 54 12 ]
+        %tmp.184 = lgetv %dc;
+        %tmp.185 = getv function %tmp.184 :drawBitmap;
+        %tmp.186 = 65;
+        %tmp.187 = 155;
+        %tmp.188 = getm $.Toybox.WatchUi;
+        %tmp.189 = getv function %tmp.188 :loadResource;
+        %tmp.190 = getm $.Rez.Drawables;
+        %tmp.191 = getv %tmp.190 :SevenEight;
+        %tmp.192 = invoke %tmp.188 %tmp.189(%tmp.191);
+        %tmp.193 = as %tmp.192 Graphics.BitmapType;
+        invoke %tmp.184 %tmp.185(%tmp.186, %tmp.187, %tmp.193);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_53_45_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_53_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_53_15_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 55 15 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_55_15_if_stmt:
+        %tmp.194 = lgetv %self;
+        %tmp.195 = getv %tmp.194 :metre;
+        %tmp.196 = getv function %tmp.195 :equals;
+        %tmp.197 = "2/4";
+        %tmp.198 = invoke %tmp.195 %tmp.196(%tmp.197);
+        bf %tmp.198 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_55_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_55_15_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_55_45_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 56 12 ]
+        %tmp.199 = lgetv %dc;
+        %tmp.200 = getv function %tmp.199 :drawBitmap;
+        %tmp.201 = 65;
+        %tmp.202 = 155;
+        %tmp.203 = getm $.Toybox.WatchUi;
+        %tmp.204 = getv function %tmp.203 :loadResource;
+        %tmp.205 = getm $.Rez.Drawables;
+        %tmp.206 = getv %tmp.205 :TwoFour;
+        %tmp.207 = invoke %tmp.203 %tmp.204(%tmp.206);
+        %tmp.208 = as %tmp.207 Graphics.BitmapType;
+        invoke %tmp.199 %tmp.200(%tmp.201, %tmp.202, %tmp.208);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_55_45_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_55_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_55_15_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_53_15_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_51_15_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_49_15_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_47_15_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_45_8_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 60 8 ]
+        %tmp.209 = lgetv %dc;
+        %tmp.210 = getv function %tmp.209 :drawText;
+        %tmp.211 = lgetv %dc;
+        %tmp.212 = getv function %tmp.211 :getWidth;
+        %tmp.213 = invoke %tmp.211 %tmp.212();
+        %tmp.214 = 2;
+        %tmp.215 = div %tmp.213 %tmp.214;
+        %tmp.216 = 155;
+        %tmp.217 = getm $.Toybox.Graphics;
+        %tmp.218 = getv %tmp.217 :FONT_MEDIUM;
+        %tmp.219 = lgetv %self;
+        %tmp.220 = getv %tmp.219 :key;
+        %tmp.221 = getm $.Toybox.Graphics;
+        %tmp.222 = getv %tmp.221 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.209 %tmp.210(%tmp.215, %tmp.216, %tmp.218, %tmp.220, %tmp.222);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 61 8 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_61_8_if_stmt:
+        %tmp.223 = lgetv %self;
+        %tmp.224 = getv %tmp.223 :key;
+        %tmp.225 = getv function %tmp.224 :equals;
+        %tmp.226 = "";
+        %tmp.227 = invoke %tmp.224 %tmp.225(%tmp.226);
+        %tmp.228 = not %tmp.227;
+        bf %tmp.228 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_61_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_61_8_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_61_34_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 63 12 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_61_34_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_61_34_stop" ]
+        %keyAccidentals.5 = local;
+        %tmp.229 = newd Dictionary<String, Number> 105;
+        %tmp.230 = "C#";
+        %tmp.231 = 7;
+        %tmp.232 = dup %tmp.229;
+        %tmp.233 = aputv %tmp.232 %tmp.230 %tmp.231;
+        %tmp.234 = "A#m";
+        %tmp.235 = 7;
+        %tmp.236 = dup %tmp.233;
+        %tmp.237 = aputv %tmp.236 %tmp.234 %tmp.235;
+        %tmp.238 = "G#Mix";
+        %tmp.239 = 7;
+        %tmp.240 = dup %tmp.237;
+        %tmp.241 = aputv %tmp.240 %tmp.238 %tmp.239;
+        %tmp.242 = "D#Dor";
+        %tmp.243 = 7;
+        %tmp.244 = dup %tmp.241;
+        %tmp.245 = aputv %tmp.244 %tmp.242 %tmp.243;
+        %tmp.246 = "E#Phr";
+        %tmp.247 = 7;
+        %tmp.248 = dup %tmp.245;
+        %tmp.249 = aputv %tmp.248 %tmp.246 %tmp.247;
+        %tmp.250 = "F#Lyd";
+        %tmp.251 = 7;
+        %tmp.252 = dup %tmp.249;
+        %tmp.253 = aputv %tmp.252 %tmp.250 %tmp.251;
+        %tmp.254 = "B#Loc";
+        %tmp.255 = 7;
+        %tmp.256 = dup %tmp.253;
+        %tmp.257 = aputv %tmp.256 %tmp.254 %tmp.255;
+        %tmp.258 = "F#";
+        %tmp.259 = 6;
+        %tmp.260 = dup %tmp.257;
+        %tmp.261 = aputv %tmp.260 %tmp.258 %tmp.259;
+        %tmp.262 = "D#m";
+        %tmp.263 = 6;
+        %tmp.264 = dup %tmp.261;
+        %tmp.265 = aputv %tmp.264 %tmp.262 %tmp.263;
+        %tmp.266 = "C#Mix";
+        %tmp.267 = 6;
+        %tmp.268 = dup %tmp.265;
+        %tmp.269 = aputv %tmp.268 %tmp.266 %tmp.267;
+        %tmp.270 = "G#Dor";
+        %tmp.271 = 6;
+        %tmp.272 = dup %tmp.269;
+        %tmp.273 = aputv %tmp.272 %tmp.270 %tmp.271;
+        %tmp.274 = "A#Phr";
+        %tmp.275 = 6;
+        %tmp.276 = dup %tmp.273;
+        %tmp.277 = aputv %tmp.276 %tmp.274 %tmp.275;
+        %tmp.278 = "BLyd";
+        %tmp.279 = 6;
+        %tmp.280 = dup %tmp.277;
+        %tmp.281 = aputv %tmp.280 %tmp.278 %tmp.279;
+        %tmp.282 = "E#Loc";
+        %tmp.283 = 6;
+        %tmp.284 = dup %tmp.281;
+        %tmp.285 = aputv %tmp.284 %tmp.282 %tmp.283;
+        %tmp.286 = "B";
+        %tmp.287 = 5;
+        %tmp.288 = dup %tmp.285;
+        %tmp.289 = aputv %tmp.288 %tmp.286 %tmp.287;
+        %tmp.290 = "G#m";
+        %tmp.291 = 5;
+        %tmp.292 = dup %tmp.289;
+        %tmp.293 = aputv %tmp.292 %tmp.290 %tmp.291;
+        %tmp.294 = "F#Mix";
+        %tmp.295 = 5;
+        %tmp.296 = dup %tmp.293;
+        %tmp.297 = aputv %tmp.296 %tmp.294 %tmp.295;
+        %tmp.298 = "C#Dor";
+        %tmp.299 = 5;
+        %tmp.300 = dup %tmp.297;
+        %tmp.301 = aputv %tmp.300 %tmp.298 %tmp.299;
+        %tmp.302 = "D#Phr";
+        %tmp.303 = 5;
+        %tmp.304 = dup %tmp.301;
+        %tmp.305 = aputv %tmp.304 %tmp.302 %tmp.303;
+        %tmp.306 = "ELyd";
+        %tmp.307 = 5;
+        %tmp.308 = dup %tmp.305;
+        %tmp.309 = aputv %tmp.308 %tmp.306 %tmp.307;
+        %tmp.310 = "A#Loc";
+        %tmp.311 = 5;
+        %tmp.312 = dup %tmp.309;
+        %tmp.313 = aputv %tmp.312 %tmp.310 %tmp.311;
+        %tmp.314 = "E";
+        %tmp.315 = 4;
+        %tmp.316 = dup %tmp.313;
+        %tmp.317 = aputv %tmp.316 %tmp.314 %tmp.315;
+        %tmp.318 = "C#m";
+        %tmp.319 = 4;
+        %tmp.320 = dup %tmp.317;
+        %tmp.321 = aputv %tmp.320 %tmp.318 %tmp.319;
+        %tmp.322 = "BMix";
+        %tmp.323 = 4;
+        %tmp.324 = dup %tmp.321;
+        %tmp.325 = aputv %tmp.324 %tmp.322 %tmp.323;
+        %tmp.326 = "F#Dor";
+        %tmp.327 = 4;
+        %tmp.328 = dup %tmp.325;
+        %tmp.329 = aputv %tmp.328 %tmp.326 %tmp.327;
+        %tmp.330 = "G#Phr";
+        %tmp.331 = 4;
+        %tmp.332 = dup %tmp.329;
+        %tmp.333 = aputv %tmp.332 %tmp.330 %tmp.331;
+        %tmp.334 = "ALyd";
+        %tmp.335 = 4;
+        %tmp.336 = dup %tmp.333;
+        %tmp.337 = aputv %tmp.336 %tmp.334 %tmp.335;
+        %tmp.338 = "D#Loc";
+        %tmp.339 = 4;
+        %tmp.340 = dup %tmp.337;
+        %tmp.341 = aputv %tmp.340 %tmp.338 %tmp.339;
+        %tmp.342 = "A";
+        %tmp.343 = 3;
+        %tmp.344 = dup %tmp.341;
+        %tmp.345 = aputv %tmp.344 %tmp.342 %tmp.343;
+        %tmp.346 = "F#m";
+        %tmp.347 = 3;
+        %tmp.348 = dup %tmp.345;
+        %tmp.349 = aputv %tmp.348 %tmp.346 %tmp.347;
+        %tmp.350 = "EMix";
+        %tmp.351 = 3;
+        %tmp.352 = dup %tmp.349;
+        %tmp.353 = aputv %tmp.352 %tmp.350 %tmp.351;
+        %tmp.354 = "BDor";
+        %tmp.355 = 3;
+        %tmp.356 = dup %tmp.353;
+        %tmp.357 = aputv %tmp.356 %tmp.354 %tmp.355;
+        %tmp.358 = "C#Phr";
+        %tmp.359 = 3;
+        %tmp.360 = dup %tmp.357;
+        %tmp.361 = aputv %tmp.360 %tmp.358 %tmp.359;
+        %tmp.362 = "DLyd";
+        %tmp.363 = 3;
+        %tmp.364 = dup %tmp.361;
+        %tmp.365 = aputv %tmp.364 %tmp.362 %tmp.363;
+        %tmp.366 = "G#Loc";
+        %tmp.367 = 3;
+        %tmp.368 = dup %tmp.365;
+        %tmp.369 = aputv %tmp.368 %tmp.366 %tmp.367;
+        %tmp.370 = "D";
+        %tmp.371 = 2;
+        %tmp.372 = dup %tmp.369;
+        %tmp.373 = aputv %tmp.372 %tmp.370 %tmp.371;
+        %tmp.374 = "Bm";
+        %tmp.375 = 2;
+        %tmp.376 = dup %tmp.373;
+        %tmp.377 = aputv %tmp.376 %tmp.374 %tmp.375;
+        %tmp.378 = "AMix";
+        %tmp.379 = 2;
+        %tmp.380 = dup %tmp.377;
+        %tmp.381 = aputv %tmp.380 %tmp.378 %tmp.379;
+        %tmp.382 = "EDor";
+        %tmp.383 = 2;
+        %tmp.384 = dup %tmp.381;
+        %tmp.385 = aputv %tmp.384 %tmp.382 %tmp.383;
+        %tmp.386 = "F#Phr";
+        %tmp.387 = 2;
+        %tmp.388 = dup %tmp.385;
+        %tmp.389 = aputv %tmp.388 %tmp.386 %tmp.387;
+        %tmp.390 = "GLyd";
+        %tmp.391 = 2;
+        %tmp.392 = dup %tmp.389;
+        %tmp.393 = aputv %tmp.392 %tmp.390 %tmp.391;
+        %tmp.394 = "C#Loc";
+        %tmp.395 = 2;
+        %tmp.396 = dup %tmp.393;
+        %tmp.397 = aputv %tmp.396 %tmp.394 %tmp.395;
+        %tmp.398 = "G";
+        %tmp.399 = 1;
+        %tmp.400 = dup %tmp.397;
+        %tmp.401 = aputv %tmp.400 %tmp.398 %tmp.399;
+        %tmp.402 = "Em";
+        %tmp.403 = 1;
+        %tmp.404 = dup %tmp.401;
+        %tmp.405 = aputv %tmp.404 %tmp.402 %tmp.403;
+        %tmp.406 = "DMix";
+        %tmp.407 = 1;
+        %tmp.408 = dup %tmp.405;
+        %tmp.409 = aputv %tmp.408 %tmp.406 %tmp.407;
+        %tmp.410 = "ADor";
+        %tmp.411 = 1;
+        %tmp.412 = dup %tmp.409;
+        %tmp.413 = aputv %tmp.412 %tmp.410 %tmp.411;
+        %tmp.414 = "BPhr";
+        %tmp.415 = 1;
+        %tmp.416 = dup %tmp.413;
+        %tmp.417 = aputv %tmp.416 %tmp.414 %tmp.415;
+        %tmp.418 = "CLyd";
+        %tmp.419 = 1;
+        %tmp.420 = dup %tmp.417;
+        %tmp.421 = aputv %tmp.420 %tmp.418 %tmp.419;
+        %tmp.422 = "F#Loc";
+        %tmp.423 = 1;
+        %tmp.424 = dup %tmp.421;
+        %tmp.425 = aputv %tmp.424 %tmp.422 %tmp.423;
+        %tmp.426 = "C";
+        %tmp.427 = 0;
+        %tmp.428 = dup %tmp.425;
+        %tmp.429 = aputv %tmp.428 %tmp.426 %tmp.427;
+        %tmp.430 = "Am";
+        %tmp.431 = 0;
+        %tmp.432 = dup %tmp.429;
+        %tmp.433 = aputv %tmp.432 %tmp.430 %tmp.431;
+        %tmp.434 = "GMix";
+        %tmp.435 = 0;
+        %tmp.436 = dup %tmp.433;
+        %tmp.437 = aputv %tmp.436 %tmp.434 %tmp.435;
+        %tmp.438 = "DDor";
+        %tmp.439 = 0;
+        %tmp.440 = dup %tmp.437;
+        %tmp.441 = aputv %tmp.440 %tmp.438 %tmp.439;
+        %tmp.442 = "EPhr";
+        %tmp.443 = 0;
+        %tmp.444 = dup %tmp.441;
+        %tmp.445 = aputv %tmp.444 %tmp.442 %tmp.443;
+        %tmp.446 = "FLyd";
+        %tmp.447 = 0;
+        %tmp.448 = dup %tmp.445;
+        %tmp.449 = aputv %tmp.448 %tmp.446 %tmp.447;
+        %tmp.450 = "BLoc";
+        %tmp.451 = 0;
+        %tmp.452 = dup %tmp.449;
+        %tmp.453 = aputv %tmp.452 %tmp.450 %tmp.451;
+        %tmp.454 = "F";
+        %tmp.455 = 1;
+        %tmp.456 = sub 0 %tmp.455;
+        %tmp.457 = dup %tmp.453;
+        %tmp.458 = aputv %tmp.457 %tmp.454 %tmp.456;
+        %tmp.459 = "Dm";
+        %tmp.460 = 1;
+        %tmp.461 = sub 0 %tmp.460;
+        %tmp.462 = dup %tmp.458;
+        %tmp.463 = aputv %tmp.462 %tmp.459 %tmp.461;
+        %tmp.464 = "CMix";
+        %tmp.465 = 1;
+        %tmp.466 = sub 0 %tmp.465;
+        %tmp.467 = dup %tmp.463;
+        %tmp.468 = aputv %tmp.467 %tmp.464 %tmp.466;
+        %tmp.469 = "GDor";
+        %tmp.470 = 1;
+        %tmp.471 = sub 0 %tmp.470;
+        %tmp.472 = dup %tmp.468;
+        %tmp.473 = aputv %tmp.472 %tmp.469 %tmp.471;
+        %tmp.474 = "APhr";
+        %tmp.475 = 1;
+        %tmp.476 = sub 0 %tmp.475;
+        %tmp.477 = dup %tmp.473;
+        %tmp.478 = aputv %tmp.477 %tmp.474 %tmp.476;
+        %tmp.479 = "BbLyd";
+        %tmp.480 = 1;
+        %tmp.481 = sub 0 %tmp.480;
+        %tmp.482 = dup %tmp.478;
+        %tmp.483 = aputv %tmp.482 %tmp.479 %tmp.481;
+        %tmp.484 = "ELoc";
+        %tmp.485 = 1;
+        %tmp.486 = sub 0 %tmp.485;
+        %tmp.487 = dup %tmp.483;
+        %tmp.488 = aputv %tmp.487 %tmp.484 %tmp.486;
+        %tmp.489 = "Bb";
+        %tmp.490 = 2;
+        %tmp.491 = sub 0 %tmp.490;
+        %tmp.492 = dup %tmp.488;
+        %tmp.493 = aputv %tmp.492 %tmp.489 %tmp.491;
+        %tmp.494 = "Gm";
+        %tmp.495 = 2;
+        %tmp.496 = sub 0 %tmp.495;
+        %tmp.497 = dup %tmp.493;
+        %tmp.498 = aputv %tmp.497 %tmp.494 %tmp.496;
+        %tmp.499 = "FMix";
+        %tmp.500 = 2;
+        %tmp.501 = sub 0 %tmp.500;
+        %tmp.502 = dup %tmp.498;
+        %tmp.503 = aputv %tmp.502 %tmp.499 %tmp.501;
+        %tmp.504 = "CDor";
+        %tmp.505 = 2;
+        %tmp.506 = sub 0 %tmp.505;
+        %tmp.507 = dup %tmp.503;
+        %tmp.508 = aputv %tmp.507 %tmp.504 %tmp.506;
+        %tmp.509 = "DPhr";
+        %tmp.510 = 2;
+        %tmp.511 = sub 0 %tmp.510;
+        %tmp.512 = dup %tmp.508;
+        %tmp.513 = aputv %tmp.512 %tmp.509 %tmp.511;
+        %tmp.514 = "EbLyd";
+        %tmp.515 = 2;
+        %tmp.516 = sub 0 %tmp.515;
+        %tmp.517 = dup %tmp.513;
+        %tmp.518 = aputv %tmp.517 %tmp.514 %tmp.516;
+        %tmp.519 = "ALoc";
+        %tmp.520 = 2;
+        %tmp.521 = sub 0 %tmp.520;
+        %tmp.522 = dup %tmp.518;
+        %tmp.523 = aputv %tmp.522 %tmp.519 %tmp.521;
+        %tmp.524 = "Eb";
+        %tmp.525 = 3;
+        %tmp.526 = sub 0 %tmp.525;
+        %tmp.527 = dup %tmp.523;
+        %tmp.528 = aputv %tmp.527 %tmp.524 %tmp.526;
+        %tmp.529 = "Cm";
+        %tmp.530 = 3;
+        %tmp.531 = sub 0 %tmp.530;
+        %tmp.532 = dup %tmp.528;
+        %tmp.533 = aputv %tmp.532 %tmp.529 %tmp.531;
+        %tmp.534 = "BbMix";
+        %tmp.535 = 3;
+        %tmp.536 = sub 0 %tmp.535;
+        %tmp.537 = dup %tmp.533;
+        %tmp.538 = aputv %tmp.537 %tmp.534 %tmp.536;
+        %tmp.539 = "FDor";
+        %tmp.540 = 3;
+        %tmp.541 = sub 0 %tmp.540;
+        %tmp.542 = dup %tmp.538;
+        %tmp.543 = aputv %tmp.542 %tmp.539 %tmp.541;
+        %tmp.544 = "GPhr";
+        %tmp.545 = 3;
+        %tmp.546 = sub 0 %tmp.545;
+        %tmp.547 = dup %tmp.543;
+        %tmp.548 = aputv %tmp.547 %tmp.544 %tmp.546;
+        %tmp.549 = "AbLyd";
+        %tmp.550 = 3;
+        %tmp.551 = sub 0 %tmp.550;
+        %tmp.552 = dup %tmp.548;
+        %tmp.553 = aputv %tmp.552 %tmp.549 %tmp.551;
+        %tmp.554 = "DLoc";
+        %tmp.555 = 3;
+        %tmp.556 = sub 0 %tmp.555;
+        %tmp.557 = dup %tmp.553;
+        %tmp.558 = aputv %tmp.557 %tmp.554 %tmp.556;
+        %tmp.559 = "Ab";
+        %tmp.560 = 4;
+        %tmp.561 = sub 0 %tmp.560;
+        %tmp.562 = dup %tmp.558;
+        %tmp.563 = aputv %tmp.562 %tmp.559 %tmp.561;
+        %tmp.564 = "Fm";
+        %tmp.565 = 4;
+        %tmp.566 = sub 0 %tmp.565;
+        %tmp.567 = dup %tmp.563;
+        %tmp.568 = aputv %tmp.567 %tmp.564 %tmp.566;
+        %tmp.569 = "EbMix";
+        %tmp.570 = 4;
+        %tmp.571 = sub 0 %tmp.570;
+        %tmp.572 = dup %tmp.568;
+        %tmp.573 = aputv %tmp.572 %tmp.569 %tmp.571;
+        %tmp.574 = "BbDor";
+        %tmp.575 = 4;
+        %tmp.576 = sub 0 %tmp.575;
+        %tmp.577 = dup %tmp.573;
+        %tmp.578 = aputv %tmp.577 %tmp.574 %tmp.576;
+        %tmp.579 = "CPhr";
+        %tmp.580 = 4;
+        %tmp.581 = sub 0 %tmp.580;
+        %tmp.582 = dup %tmp.578;
+        %tmp.583 = aputv %tmp.582 %tmp.579 %tmp.581;
+        %tmp.584 = "DbLyd";
+        %tmp.585 = 4;
+        %tmp.586 = sub 0 %tmp.585;
+        %tmp.587 = dup %tmp.583;
+        %tmp.588 = aputv %tmp.587 %tmp.584 %tmp.586;
+        %tmp.589 = "GLoc";
+        %tmp.590 = 4;
+        %tmp.591 = sub 0 %tmp.590;
+        %tmp.592 = dup %tmp.588;
+        %tmp.593 = aputv %tmp.592 %tmp.589 %tmp.591;
+        %tmp.594 = "Db";
+        %tmp.595 = 5;
+        %tmp.596 = sub 0 %tmp.595;
+        %tmp.597 = dup %tmp.593;
+        %tmp.598 = aputv %tmp.597 %tmp.594 %tmp.596;
+        %tmp.599 = "Bbm";
+        %tmp.600 = 5;
+        %tmp.601 = sub 0 %tmp.600;
+        %tmp.602 = dup %tmp.598;
+        %tmp.603 = aputv %tmp.602 %tmp.599 %tmp.601;
+        %tmp.604 = "AbMix";
+        %tmp.605 = 5;
+        %tmp.606 = sub 0 %tmp.605;
+        %tmp.607 = dup %tmp.603;
+        %tmp.608 = aputv %tmp.607 %tmp.604 %tmp.606;
+        %tmp.609 = "EbDor";
+        %tmp.610 = 5;
+        %tmp.611 = sub 0 %tmp.610;
+        %tmp.612 = dup %tmp.608;
+        %tmp.613 = aputv %tmp.612 %tmp.609 %tmp.611;
+        %tmp.614 = "FPhr";
+        %tmp.615 = 5;
+        %tmp.616 = sub 0 %tmp.615;
+        %tmp.617 = dup %tmp.613;
+        %tmp.618 = aputv %tmp.617 %tmp.614 %tmp.616;
+        %tmp.619 = "GbLyd";
+        %tmp.620 = 5;
+        %tmp.621 = sub 0 %tmp.620;
+        %tmp.622 = dup %tmp.618;
+        %tmp.623 = aputv %tmp.622 %tmp.619 %tmp.621;
+        %tmp.624 = "CLoc";
+        %tmp.625 = 5;
+        %tmp.626 = sub 0 %tmp.625;
+        %tmp.627 = dup %tmp.623;
+        %tmp.628 = aputv %tmp.627 %tmp.624 %tmp.626;
+        %tmp.629 = "Gb";
+        %tmp.630 = 6;
+        %tmp.631 = sub 0 %tmp.630;
+        %tmp.632 = dup %tmp.628;
+        %tmp.633 = aputv %tmp.632 %tmp.629 %tmp.631;
+        %tmp.634 = "Ebm";
+        %tmp.635 = 6;
+        %tmp.636 = sub 0 %tmp.635;
+        %tmp.637 = dup %tmp.633;
+        %tmp.638 = aputv %tmp.637 %tmp.634 %tmp.636;
+        %tmp.639 = "DbMix";
+        %tmp.640 = 6;
+        %tmp.641 = sub 0 %tmp.640;
+        %tmp.642 = dup %tmp.638;
+        %tmp.643 = aputv %tmp.642 %tmp.639 %tmp.641;
+        %tmp.644 = "AbDor";
+        %tmp.645 = 6;
+        %tmp.646 = sub 0 %tmp.645;
+        %tmp.647 = dup %tmp.643;
+        %tmp.648 = aputv %tmp.647 %tmp.644 %tmp.646;
+        %tmp.649 = "BbPhr";
+        %tmp.650 = 6;
+        %tmp.651 = sub 0 %tmp.650;
+        %tmp.652 = dup %tmp.648;
+        %tmp.653 = aputv %tmp.652 %tmp.649 %tmp.651;
+        %tmp.654 = "CbLyd";
+        %tmp.655 = 6;
+        %tmp.656 = sub 0 %tmp.655;
+        %tmp.657 = dup %tmp.653;
+        %tmp.658 = aputv %tmp.657 %tmp.654 %tmp.656;
+        %tmp.659 = "FLoc";
+        %tmp.660 = 6;
+        %tmp.661 = sub 0 %tmp.660;
+        %tmp.662 = dup %tmp.658;
+        %tmp.663 = aputv %tmp.662 %tmp.659 %tmp.661;
+        %tmp.664 = "Cb";
+        %tmp.665 = 7;
+        %tmp.666 = sub 0 %tmp.665;
+        %tmp.667 = dup %tmp.663;
+        %tmp.668 = aputv %tmp.667 %tmp.664 %tmp.666;
+        %tmp.669 = "Abm";
+        %tmp.670 = 7;
+        %tmp.671 = sub 0 %tmp.670;
+        %tmp.672 = dup %tmp.668;
+        %tmp.673 = aputv %tmp.672 %tmp.669 %tmp.671;
+        %tmp.674 = "GbMix";
+        %tmp.675 = 7;
+        %tmp.676 = sub 0 %tmp.675;
+        %tmp.677 = dup %tmp.673;
+        %tmp.678 = aputv %tmp.677 %tmp.674 %tmp.676;
+        %tmp.679 = "DbDor";
+        %tmp.680 = 7;
+        %tmp.681 = sub 0 %tmp.680;
+        %tmp.682 = dup %tmp.678;
+        %tmp.683 = aputv %tmp.682 %tmp.679 %tmp.681;
+        %tmp.684 = "EbPhr";
+        %tmp.685 = 7;
+        %tmp.686 = sub 0 %tmp.685;
+        %tmp.687 = dup %tmp.683;
+        %tmp.688 = aputv %tmp.687 %tmp.684 %tmp.686;
+        %tmp.689 = "FbLyd";
+        %tmp.690 = 7;
+        %tmp.691 = sub 0 %tmp.690;
+        %tmp.692 = dup %tmp.688;
+        %tmp.693 = aputv %tmp.692 %tmp.689 %tmp.691;
+        %tmp.694 = "BbLoc";
+        %tmp.695 = 7;
+        %tmp.696 = sub 0 %tmp.695;
+        %tmp.697 = dup %tmp.693;
+        %tmp.698 = aputv %tmp.697 %tmp.694 %tmp.696;
+        lputv %keyAccidentals.5 %tmp.698;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 81 12 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_61_34_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_61_34_stop" ]
+        %numAccidentals.6 = local;
+        %tmp.699 = lgetv %keyAccidentals.5;
+        %tmp.700 = getv function %tmp.699 :get;
+        %tmp.701 = lgetv %self;
+        %tmp.702 = getv %tmp.701 :key;
+        %tmp.703 = invoke %tmp.699 %tmp.700(%tmp.702);
+        lputv %numAccidentals.6 %tmp.703;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 82 12 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_82_12_if_stmt:
+        %tmp.705 = lgetv %numAccidentals.6;
+        %tmp.706 = null;
+        %tmp.707 = eq %tmp.705 %tmp.706;
+        bf %tmp.707 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_82_12_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_82_12_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_82_40_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 83 16 ]
+        %tmp.708 = 0;
+        lputv %numAccidentals.6 %tmp.708;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_82_40_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_82_12_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_82_12_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 85 12 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_85_12_if_stmt:
+        %tmp.710 = lgetv %numAccidentals.6;
+        %tmp.711 = 0;
+        %tmp.712 = ne %tmp.710 %tmp.711;
+        bf %tmp.712 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_85_12_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_85_12_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_85_37_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 86 16 ]
+        %tmp.713 = lgetv %dc;
+        %tmp.714 = getv function %tmp.713 :drawText;
+        %tmp.715 = 2;
+        %tmp.716 = lgetv %dc;
+        %tmp.717 = getv function %tmp.716 :getWidth;
+        %tmp.718 = invoke %tmp.716 %tmp.717();
+        %tmp.719 = mul %tmp.715 %tmp.718;
+        %tmp.720 = 3;
+        %tmp.721 = div %tmp.719 %tmp.720;
+        %tmp.722 = 152;
+        %tmp.723 = getm $.Toybox.Graphics;
+        %tmp.724 = getv %tmp.723 :FONT_NUMBER_MILD;
+        %tmp.725 = lgetv %numAccidentals.6;
+        %tmp.726 = getv function %tmp.725 :abs;
+        %tmp.727 = invoke %tmp.725 %tmp.726();
+        %tmp.728 = getv function %tmp.727 :toString;
+        %tmp.729 = invoke %tmp.727 %tmp.728();
+        %tmp.730 = getm $.Toybox.Graphics;
+        %tmp.731 = getv %tmp.730 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.713 %tmp.714(%tmp.721, %tmp.722, %tmp.724, %tmp.729, %tmp.731);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_85_37_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_85_12_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_85_12_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 88 12 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_88_12_if_stmt:
+        %tmp.733 = lgetv %numAccidentals.6;
+        %tmp.734 = 0;
+        %tmp.735 = gt %tmp.733 %tmp.734;
+        bf %tmp.735 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_88_12_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_88_12_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_88_36_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 89 16 ]
+        %tmp.736 = lgetv %dc;
+        %tmp.737 = getv function %tmp.736 :drawBitmap;
+        %tmp.738 = 151;
+        %tmp.739 = 155;
+        %tmp.740 = getm $.Toybox.WatchUi;
+        %tmp.741 = getv function %tmp.740 :loadResource;
+        %tmp.742 = getm $.Rez.Drawables;
+        %tmp.743 = getv %tmp.742 :Sharp;
+        %tmp.744 = invoke %tmp.740 %tmp.741(%tmp.743);
+        %tmp.745 = as %tmp.744 Graphics.BitmapType;
+        invoke %tmp.736 %tmp.737(%tmp.738, %tmp.739, %tmp.745);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_88_36_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_88_12_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_88_12_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 90 19 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_90_19_if_stmt:
+        %tmp.747 = lgetv %numAccidentals.6;
+        %tmp.748 = 0;
+        %tmp.749 = lt %tmp.747 %tmp.748;
+        bf %tmp.749 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_90_19_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_90_19_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_90_43_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 91 16 ]
+        %tmp.750 = lgetv %dc;
+        %tmp.751 = getv function %tmp.750 :drawBitmap;
+        %tmp.752 = 151;
+        %tmp.753 = 155;
+        %tmp.754 = getm $.Toybox.WatchUi;
+        %tmp.755 = getv function %tmp.754 :loadResource;
+        %tmp.756 = getm $.Rez.Drawables;
+        %tmp.757 = getv %tmp.756 :Flat;
+        %tmp.758 = invoke %tmp.754 %tmp.755(%tmp.757);
+        %tmp.759 = as %tmp.758 Graphics.BitmapType;
+        invoke %tmp.750 %tmp.751(%tmp.752, %tmp.753, %tmp.759);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_90_43_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_90_19_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_90_19_if_false:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_92_19_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 93 16 ]
+        %tmp.760 = lgetv %dc;
+        %tmp.761 = getv function %tmp.760 :drawBitmap;
+        %tmp.762 = 147;
+        %tmp.763 = 155;
+        %tmp.764 = getm $.Toybox.WatchUi;
+        %tmp.765 = getv function %tmp.764 :loadResource;
+        %tmp.766 = getm $.Rez.Drawables;
+        %tmp.767 = getv %tmp.766 :Natural;
+        %tmp.768 = invoke %tmp.764 %tmp.765(%tmp.767);
+        %tmp.769 = as %tmp.768 Graphics.BitmapType;
+        invoke %tmp.760 %tmp.761(%tmp.762, %tmp.763, %tmp.769);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_92_19_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_90_19_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_88_12_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_61_34_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_61_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_61_8_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 98 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_stop" ]
+        %noteArray.7 = local;
+        %tmp.770 = lgetv %self;
+        %tmp.771 = getv %tmp.770 :notes;
+        %tmp.772 = getv function %tmp.771 :toCharArray;
+        %tmp.773 = invoke %tmp.771 %tmp.772();
+        lputv %noteArray.7 %tmp.773;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 99 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_stop" ]
+        %arrayLength.8 = local;
+        %tmp.774 = lgetv %noteArray.7;
+        %tmp.775 = getv function %tmp.774 :size;
+        %tmp.776 = invoke %tmp.774 %tmp.775();
+        lputv %arrayLength.8 %tmp.776;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 102 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_stop" ]
+        %slowPointer.9 = local;
+        %tmp.777 = 0;
+        lputv %slowPointer.9 %tmp.777;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 103 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_stop" ]
+        %fastPointer.10 = local;
+        %tmp.778 = 0;
+        lputv %fastPointer.10 %tmp.778;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 106 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_stop" ]
+        %noteChars.11 = local;
+        %tmp.779 = newa Array<Char> 14;
+        %tmp.780 = 'A';
+        %tmp.781 = dup %tmp.779;
+        %tmp.782 = aputv %tmp.781 0 %tmp.780;
+        %tmp.783 = 'B';
+        %tmp.784 = dup %tmp.782;
+        %tmp.785 = aputv %tmp.784 1 %tmp.783;
+        %tmp.786 = 'C';
+        %tmp.787 = dup %tmp.785;
+        %tmp.788 = aputv %tmp.787 2 %tmp.786;
+        %tmp.789 = 'D';
+        %tmp.790 = dup %tmp.788;
+        %tmp.791 = aputv %tmp.790 3 %tmp.789;
+        %tmp.792 = 'E';
+        %tmp.793 = dup %tmp.791;
+        %tmp.794 = aputv %tmp.793 4 %tmp.792;
+        %tmp.795 = 'F';
+        %tmp.796 = dup %tmp.794;
+        %tmp.797 = aputv %tmp.796 5 %tmp.795;
+        %tmp.798 = 'G';
+        %tmp.799 = dup %tmp.797;
+        %tmp.800 = aputv %tmp.799 6 %tmp.798;
+        %tmp.801 = 'a';
+        %tmp.802 = dup %tmp.800;
+        %tmp.803 = aputv %tmp.802 7 %tmp.801;
+        %tmp.804 = 'b';
+        %tmp.805 = dup %tmp.803;
+        %tmp.806 = aputv %tmp.805 8 %tmp.804;
+        %tmp.807 = 'c';
+        %tmp.808 = dup %tmp.806;
+        %tmp.809 = aputv %tmp.808 9 %tmp.807;
+        %tmp.810 = 'd';
+        %tmp.811 = dup %tmp.809;
+        %tmp.812 = aputv %tmp.811 10 %tmp.810;
+        %tmp.813 = 'e';
+        %tmp.814 = dup %tmp.812;
+        %tmp.815 = aputv %tmp.814 11 %tmp.813;
+        %tmp.816 = 'f';
+        %tmp.817 = dup %tmp.815;
+        %tmp.818 = aputv %tmp.817 12 %tmp.816;
+        %tmp.819 = 'g';
+        %tmp.820 = dup %tmp.818;
+        %tmp.821 = aputv %tmp.820 13 %tmp.819;
+        lputv %noteChars.11 %tmp.821;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 109 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_stop" ]
+        %octaveChars.12 = local;
+        %tmp.822 = newa Array<Char> 2;
+        %tmp.823 = ',';
+        %tmp.824 = dup %tmp.822;
+        %tmp.825 = aputv %tmp.824 0 %tmp.823;
+        %tmp.826 = '\'';
+        %tmp.827 = dup %tmp.825;
+        %tmp.828 = aputv %tmp.827 1 %tmp.826;
+        lputv %octaveChars.12 %tmp.828;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 110 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_stop" ]
+        %multiplierChars.13 = local;
+        %tmp.829 = newa Array<Char> 11;
+        %tmp.830 = '0';
+        %tmp.831 = dup %tmp.829;
+        %tmp.832 = aputv %tmp.831 0 %tmp.830;
+        %tmp.833 = '1';
+        %tmp.834 = dup %tmp.832;
+        %tmp.835 = aputv %tmp.834 1 %tmp.833;
+        %tmp.836 = '2';
+        %tmp.837 = dup %tmp.835;
+        %tmp.838 = aputv %tmp.837 2 %tmp.836;
+        %tmp.839 = '3';
+        %tmp.840 = dup %tmp.838;
+        %tmp.841 = aputv %tmp.840 3 %tmp.839;
+        %tmp.842 = '4';
+        %tmp.843 = dup %tmp.841;
+        %tmp.844 = aputv %tmp.843 4 %tmp.842;
+        %tmp.845 = '5';
+        %tmp.846 = dup %tmp.844;
+        %tmp.847 = aputv %tmp.846 5 %tmp.845;
+        %tmp.848 = '6';
+        %tmp.849 = dup %tmp.847;
+        %tmp.850 = aputv %tmp.849 6 %tmp.848;
+        %tmp.851 = '7';
+        %tmp.852 = dup %tmp.850;
+        %tmp.853 = aputv %tmp.852 7 %tmp.851;
+        %tmp.854 = '8';
+        %tmp.855 = dup %tmp.853;
+        %tmp.856 = aputv %tmp.855 8 %tmp.854;
+        %tmp.857 = '9';
+        %tmp.858 = dup %tmp.856;
+        %tmp.859 = aputv %tmp.858 9 %tmp.857;
+        %tmp.860 = '/';
+        %tmp.861 = dup %tmp.859;
+        %tmp.862 = aputv %tmp.861 10 %tmp.860;
+        lputv %multiplierChars.13 %tmp.862;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 115 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_stop" ]
+        %notePos.14 = local;
+        %tmp.863 = newd Dictionary<Char, Number> 14;
+        %tmp.864 = 'b';
+        %tmp.865 = 24;
+        %tmp.866 = dup %tmp.863;
+        %tmp.867 = aputv %tmp.866 %tmp.864 %tmp.865;
+        %tmp.868 = 'a';
+        %tmp.869 = 30;
+        %tmp.870 = dup %tmp.867;
+        %tmp.871 = aputv %tmp.870 %tmp.868 %tmp.869;
+        %tmp.872 = 'g';
+        %tmp.873 = 36;
+        %tmp.874 = dup %tmp.871;
+        %tmp.875 = aputv %tmp.874 %tmp.872 %tmp.873;
+        %tmp.876 = 'f';
+        %tmp.877 = 42;
+        %tmp.878 = dup %tmp.875;
+        %tmp.879 = aputv %tmp.878 %tmp.876 %tmp.877;
+        %tmp.880 = 'e';
+        %tmp.881 = 48;
+        %tmp.882 = dup %tmp.879;
+        %tmp.883 = aputv %tmp.882 %tmp.880 %tmp.881;
+        %tmp.884 = 'd';
+        %tmp.885 = 54;
+        %tmp.886 = dup %tmp.883;
+        %tmp.887 = aputv %tmp.886 %tmp.884 %tmp.885;
+        %tmp.888 = 'c';
+        %tmp.889 = 60;
+        %tmp.890 = dup %tmp.887;
+        %tmp.891 = aputv %tmp.890 %tmp.888 %tmp.889;
+        %tmp.892 = 'B';
+        %tmp.893 = 66;
+        %tmp.894 = dup %tmp.891;
+        %tmp.895 = aputv %tmp.894 %tmp.892 %tmp.893;
+        %tmp.896 = 'A';
+        %tmp.897 = 72;
+        %tmp.898 = dup %tmp.895;
+        %tmp.899 = aputv %tmp.898 %tmp.896 %tmp.897;
+        %tmp.900 = 'G';
+        %tmp.901 = 78;
+        %tmp.902 = dup %tmp.899;
+        %tmp.903 = aputv %tmp.902 %tmp.900 %tmp.901;
+        %tmp.904 = 'F';
+        %tmp.905 = 84;
+        %tmp.906 = dup %tmp.903;
+        %tmp.907 = aputv %tmp.906 %tmp.904 %tmp.905;
+        %tmp.908 = 'E';
+        %tmp.909 = 90;
+        %tmp.910 = dup %tmp.907;
+        %tmp.911 = aputv %tmp.910 %tmp.908 %tmp.909;
+        %tmp.912 = 'D';
+        %tmp.913 = 96;
+        %tmp.914 = dup %tmp.911;
+        %tmp.915 = aputv %tmp.914 %tmp.912 %tmp.913;
+        %tmp.916 = 'C';
+        %tmp.917 = 102;
+        %tmp.918 = dup %tmp.915;
+        %tmp.919 = aputv %tmp.918 %tmp.916 %tmp.917;
+        lputv %notePos.14 %tmp.919;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 121 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_stop" ]
+        %denUNL.15 = local;
+        %tmp.920 = 8;
+        lputv %denUNL.15 %tmp.920;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 122 8 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_122_8_if_stmt:
+        %tmp.921 = lgetv %self;
+        %tmp.922 = getv %tmp.921 :length;
+        %tmp.923 = getv function %tmp.922 :equals;
+        %tmp.924 = "1/4";
+        %tmp.925 = invoke %tmp.922 %tmp.923(%tmp.924);
+        bf %tmp.925 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_122_8_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_122_8_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_122_39_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 123 12 ]
+        %tmp.926 = 4;
+        lputv %denUNL.15 %tmp.926;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_122_39_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_122_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_122_8_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 124 15 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_124_15_if_stmt:
+        %tmp.927 = lgetv %self;
+        %tmp.928 = getv %tmp.927 :length;
+        %tmp.929 = getv function %tmp.928 :equals;
+        %tmp.930 = "1/16";
+        %tmp.931 = invoke %tmp.928 %tmp.929(%tmp.930);
+        bf %tmp.931 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_124_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_124_15_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_124_47_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 125 12 ]
+        %tmp.932 = 16;
+        lputv %denUNL.15 %tmp.932;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_124_47_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_124_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_124_15_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_122_8_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 129 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_stop" ]
+        %beamGroupNumber.16 = local;
+        %tmp.933 = 1;
+        lputv %beamGroupNumber.16 %tmp.933;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 130 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_stop" ]
+        %prevnoteLengthFloat.17 = local;
+        %tmp.934 = 0;
+        %tmp.935 = getv function %tmp.934 :toFloat;
+        %tmp.936 = invoke %tmp.934 %tmp.935();
+        lputv %prevnoteLengthFloat.17 %tmp.936;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 131 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_stop" ]
+        %noteLengthFloat.18 = local;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 132 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_stop" ]
+        %xPosArray.19 = local;
+        %tmp.937 = newa Array<Number> 1;
+        %tmp.938 = 0;
+        %tmp.939 = dup %tmp.937;
+        %tmp.940 = aputv %tmp.939 0 %tmp.938;
+        lputv %xPosArray.19 %tmp.940;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 133 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_stop" ]
+        %yPosArray.20 = local;
+        %tmp.941 = newa Array<Number> 1;
+        %tmp.942 = 0;
+        %tmp.943 = dup %tmp.941;
+        %tmp.944 = aputv %tmp.943 0 %tmp.942;
+        lputv %yPosArray.20 %tmp.944;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 134 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_stop" ]
+        %noteLengthArray.21 = local;
+        %tmp.945 = newa Array<Float> 1;
+        %tmp.946 = 0;
+        %tmp.947 = getv function %tmp.946 :toFloat;
+        %tmp.948 = invoke %tmp.946 %tmp.947();
+        %tmp.949 = dup %tmp.945;
+        %tmp.950 = aputv %tmp.949 0 %tmp.948;
+        lputv %noteLengthArray.21 %tmp.950;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 135 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_stop" ]
+        %bGNArray.22 = local;
+        %tmp.951 = newa Array<Number> 1;
+        %tmp.952 = 0;
+        %tmp.953 = dup %tmp.951;
+        %tmp.954 = aputv %tmp.953 0 %tmp.952;
+        lputv %bGNArray.22 %tmp.954;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 138 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_stop" ]
+        %tieArray.23 = local;
+        %tmp.955 = newa Array<Boolean> 1;
+        %tmp.956 = false;
+        %tmp.957 = dup %tmp.955;
+        %tmp.958 = aputv %tmp.957 0 %tmp.956;
+        lputv %tieArray.23 %tmp.958;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 141 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_stop" ]
+        %xPos.24 = local;
+        %tmp.959 = 20;
+        %tmp.960 = sub 0 %tmp.959;
+        lputv %xPos.24 %tmp.960;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 144 8 ]
+        while @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_144_8_while_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_144_8_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_144_8_while_test:
+        %tmp.962 = lgetv %fastPointer.10;
+        %tmp.964 = lgetv %arrayLength.8;
+        %tmp.965 = ne %tmp.962 %tmp.964;
+        bf %tmp.965 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_144_8_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_144_8_while_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_144_43_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 147 12 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_147_12_if_stmt:
+        %tmp.966 = self;
+        %tmp.967 = getv function %tmp.966 :contains;
+        %tmp.969 = lgetv %noteChars.11;
+        %tmp.971 = lgetv %noteArray.7;
+        %tmp.973 = lgetv %fastPointer.10;
+        %tmp.974 = agetv %tmp.971 %tmp.973;
+        %tmp.975 = invoke %tmp.966 %tmp.967(%tmp.969, %tmp.974);
+        bf %tmp.975 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_147_12_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_147_12_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_147_61_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 148 16 ]
+        %tmp.977 = lgetv %fastPointer.10;
+        lputv %slowPointer.9 %tmp.977;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 149 16 ]
+        %tmp.979 = lgetv %xPos.24;
+        %tmp.980 = 20;
+        %tmp.981 = add %tmp.979 %tmp.980;
+        lputv %xPos.24 %tmp.981;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 150 16 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_147_61_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_147_61_stop" ]
+        %yPos.25 = local;
+        %tmp.982 = lgetv %notePos.14;
+        %tmp.983 = getv function %tmp.982 :get;
+        %tmp.985 = lgetv %noteArray.7;
+        %tmp.987 = lgetv %fastPointer.10;
+        %tmp.988 = agetv %tmp.985 %tmp.987;
+        %tmp.989 = invoke %tmp.982 %tmp.983(%tmp.988);
+        lputv %yPos.25 %tmp.989;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 151 16 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_151_16_if_stmt:
+        %tmp.991 = lgetv %yPos.25;
+        %tmp.992 = null;
+        %tmp.993 = eq %tmp.991 %tmp.992;
+        bf %tmp.993 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_151_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_151_16_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_151_34_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 152 20 ]
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_144_8_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_151_34_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_151_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_151_16_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 156 16 ]
+        %tmp.996 = lgetv %fastPointer.10;
+        %tmp.997 = add %tmp.996 1;
+        lputv %fastPointer.10 %tmp.997;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 157 16 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_147_61_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_147_61_stop" ]
+        %octaveShift.26 = local;
+        %tmp.998 = 0;
+        lputv %octaveShift.26 %tmp.998;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 158 16 ]
+        while @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_158_16_while_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_158_16_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_158_16_while_test:
+        %tmp.1000 = lgetv %fastPointer.10;
+        %tmp.1002 = lgetv %arrayLength.8;
+        %tmp.1003 = ne %tmp.1000 %tmp.1002;
+        bf %tmp.1003 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_158_16_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_158_16_while_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_158_51_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 159 20 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_159_20_if_stmt:
+        %tmp.1005 = lgetv %noteArray.7;
+        %tmp.1007 = lgetv %fastPointer.10;
+        %tmp.1008 = agetv %tmp.1005 %tmp.1007;
+        %tmp.1009 = ',';
+        %tmp.1010 = eq %tmp.1008 %tmp.1009;
+        bf %tmp.1010 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_159_20_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_159_20_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_159_55_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 160 24 ]
+        %tmp.1013 = lgetv %octaveShift.26;
+        %tmp.1014 = sub %tmp.1013 1;
+        lputv %octaveShift.26 %tmp.1014;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_159_55_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_159_20_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_159_20_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 161 27 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_161_27_if_stmt:
+        %tmp.1016 = lgetv %noteArray.7;
+        %tmp.1018 = lgetv %fastPointer.10;
+        %tmp.1019 = agetv %tmp.1016 %tmp.1018;
+        %tmp.1020 = '\'';
+        %tmp.1021 = eq %tmp.1019 %tmp.1020;
+        bf %tmp.1021 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_161_27_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_161_27_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_161_63_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 162 24 ]
+        %tmp.1024 = lgetv %octaveShift.26;
+        %tmp.1025 = add %tmp.1024 1;
+        lputv %octaveShift.26 %tmp.1025;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_161_63_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_161_27_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_161_27_if_false:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_163_27_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 164 24 ]
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_158_16_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_163_27_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_161_27_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_159_20_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 166 20 ]
+        %tmp.1028 = lgetv %fastPointer.10;
+        %tmp.1029 = add %tmp.1028 1;
+        lputv %fastPointer.10 %tmp.1029;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_158_51_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_158_16_while_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_158_16_while_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 168 16 ]
+        %tmp.1030 = lgetv %yPos.25;
+        %tmp.1031 = 42;
+        %tmp.1033 = lgetv %octaveShift.26;
+        %tmp.1034 = mul %tmp.1031 %tmp.1033;
+        %tmp.1035 = sub %tmp.1030 %tmp.1034;
+        lputv %yPos.25 %tmp.1035;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 171 16 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_171_16_if_stmt:
+        %tmp.1037 = lgetv %slowPointer.9;
+        %tmp.1038 = 0;
+        %tmp.1039 = gt %tmp.1037 %tmp.1038;
+        bf %tmp.1039 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_171_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_171_16_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_171_37_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 172 20 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_172_20_if_stmt:
+        %tmp.1041 = lgetv %noteArray.7;
+        %tmp.1043 = lgetv %slowPointer.9;
+        %tmp.1044 = 1;
+        %tmp.1045 = sub %tmp.1043 %tmp.1044;
+        %tmp.1046 = agetv %tmp.1041 %tmp.1045;
+        %tmp.1047 = '_';
+        %tmp.1048 = eq %tmp.1046 %tmp.1047;
+        bf %tmp.1048 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_172_20_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_172_20_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_172_59_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 173 24 ]
+        %tmp.1049 = lgetv %dc;
+        %tmp.1050 = getv function %tmp.1049 :drawBitmap;
+        %tmp.1052 = lgetv %xPos.24;
+        %tmp.1054 = lgetv %yPos.25;
+        %tmp.1055 = 10;
+        %tmp.1056 = sub %tmp.1054 %tmp.1055;
+        %tmp.1057 = 20;
+        %tmp.1058 = add %tmp.1056 %tmp.1057;
+        %tmp.1059 = getm $.Toybox.WatchUi;
+        %tmp.1060 = getv function %tmp.1059 :loadResource;
+        %tmp.1061 = getm $.Rez.Drawables;
+        %tmp.1062 = getv %tmp.1061 :Flat;
+        %tmp.1063 = invoke %tmp.1059 %tmp.1060(%tmp.1062);
+        %tmp.1064 = as %tmp.1063 Graphics.BitmapType;
+        invoke %tmp.1049 %tmp.1050(%tmp.1052, %tmp.1058, %tmp.1064);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 174 24 ]
+        %tmp.1065 = lgetv %xPos.24;
+        %tmp.1066 = 10;
+        %tmp.1067 = add %tmp.1065 %tmp.1066;
+        lputv %xPos.24 %tmp.1067;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_172_59_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_172_20_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_172_20_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 175 27 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_175_27_if_stmt:
+        %tmp.1069 = lgetv %noteArray.7;
+        %tmp.1071 = lgetv %slowPointer.9;
+        %tmp.1072 = 1;
+        %tmp.1073 = sub %tmp.1071 %tmp.1072;
+        %tmp.1074 = agetv %tmp.1069 %tmp.1073;
+        %tmp.1075 = '^';
+        %tmp.1076 = eq %tmp.1074 %tmp.1075;
+        bf %tmp.1076 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_175_27_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_175_27_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_175_66_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 176 24 ]
+        %tmp.1077 = lgetv %dc;
+        %tmp.1078 = getv function %tmp.1077 :drawBitmap;
+        %tmp.1080 = lgetv %xPos.24;
+        %tmp.1082 = lgetv %yPos.25;
+        %tmp.1083 = 8;
+        %tmp.1084 = sub %tmp.1082 %tmp.1083;
+        %tmp.1085 = 20;
+        %tmp.1086 = add %tmp.1084 %tmp.1085;
+        %tmp.1087 = getm $.Toybox.WatchUi;
+        %tmp.1088 = getv function %tmp.1087 :loadResource;
+        %tmp.1089 = getm $.Rez.Drawables;
+        %tmp.1090 = getv %tmp.1089 :Sharp;
+        %tmp.1091 = invoke %tmp.1087 %tmp.1088(%tmp.1090);
+        %tmp.1092 = as %tmp.1091 Graphics.BitmapType;
+        invoke %tmp.1077 %tmp.1078(%tmp.1080, %tmp.1086, %tmp.1092);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 177 24 ]
+        %tmp.1093 = lgetv %xPos.24;
+        %tmp.1094 = 13;
+        %tmp.1095 = add %tmp.1093 %tmp.1094;
+        lputv %xPos.24 %tmp.1095;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_175_66_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_175_27_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_175_27_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 178 27 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_178_27_if_stmt:
+        %tmp.1097 = lgetv %noteArray.7;
+        %tmp.1099 = lgetv %slowPointer.9;
+        %tmp.1100 = 1;
+        %tmp.1101 = sub %tmp.1099 %tmp.1100;
+        %tmp.1102 = agetv %tmp.1097 %tmp.1101;
+        %tmp.1103 = '=';
+        %tmp.1104 = eq %tmp.1102 %tmp.1103;
+        bf %tmp.1104 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_178_27_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_178_27_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_178_66_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 179 24 ]
+        %tmp.1105 = lgetv %dc;
+        %tmp.1106 = getv function %tmp.1105 :drawBitmap;
+        %tmp.1108 = lgetv %xPos.24;
+        %tmp.1110 = lgetv %yPos.25;
+        %tmp.1111 = 9;
+        %tmp.1112 = sub %tmp.1110 %tmp.1111;
+        %tmp.1113 = 20;
+        %tmp.1114 = add %tmp.1112 %tmp.1113;
+        %tmp.1115 = getm $.Toybox.WatchUi;
+        %tmp.1116 = getv function %tmp.1115 :loadResource;
+        %tmp.1117 = getm $.Rez.Drawables;
+        %tmp.1118 = getv %tmp.1117 :Natural;
+        %tmp.1119 = invoke %tmp.1115 %tmp.1116(%tmp.1118);
+        %tmp.1120 = as %tmp.1119 Graphics.BitmapType;
+        invoke %tmp.1105 %tmp.1106(%tmp.1108, %tmp.1114, %tmp.1120);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 180 24 ]
+        %tmp.1121 = lgetv %xPos.24;
+        %tmp.1122 = 11;
+        %tmp.1123 = add %tmp.1121 %tmp.1122;
+        lputv %xPos.24 %tmp.1123;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_178_66_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_178_27_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_178_27_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_175_27_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_172_20_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_171_37_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_171_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_171_16_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 186 16 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_147_61_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_147_61_stop" ]
+        %multiplierArray.27 = local;
+        %tmp.1124 = newa Array<Char> 1;
+        %tmp.1125 = '*';
+        %tmp.1126 = dup %tmp.1124;
+        %tmp.1127 = aputv %tmp.1126 0 %tmp.1125;
+        lputv %multiplierArray.27 %tmp.1127;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 187 16 ]
+        while @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_187_16_while_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_187_16_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_187_16_while_test:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_187_23_begin:
+        %tmp.1129 = lgetv %fastPointer.10;
+        %tmp.1131 = lgetv %arrayLength.8;
+        %tmp.1132 = ne %tmp.1129 %tmp.1131;
+        %tmp.1133 = dup %tmp.1132;
+        bf %tmp.1133 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_187_53_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_187_53_true:
+        %tmp.1134 = self;
+        %tmp.1135 = getv function %tmp.1134 :contains;
+        %tmp.1137 = lgetv %multiplierChars.13;
+        %tmp.1139 = lgetv %noteArray.7;
+        %tmp.1141 = lgetv %fastPointer.10;
+        %tmp.1142 = agetv %tmp.1139 %tmp.1141;
+        %tmp.1143 = invoke %tmp.1134 %tmp.1135(%tmp.1137, %tmp.1142);
+        %tmp.1144 = and %tmp.1132 %tmp.1143;
+        push %tmp.1144;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_187_53_end:
+        %tmp.1145 = phi [%tmp.1133 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_187_23_begin] [%tmp.1144 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_187_53_true] [%tmp.1145 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_187_53_end];
+        bf %tmp.1145 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_187_16_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_187_16_while_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_187_104_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 188 20 ]
+        %tmp.1146 = lgetv %multiplierArray.27;
+        %tmp.1147 = getv function %tmp.1146 :add;
+        %tmp.1149 = lgetv %noteArray.7;
+        %tmp.1151 = lgetv %fastPointer.10;
+        %tmp.1152 = agetv %tmp.1149 %tmp.1151;
+        invoke %tmp.1146 %tmp.1147(%tmp.1152);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 189 20 ]
+        %tmp.1155 = lgetv %fastPointer.10;
+        %tmp.1156 = add %tmp.1155 1;
+        lputv %fastPointer.10 %tmp.1156;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_187_104_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_187_16_while_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_187_16_while_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 192 16 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_147_61_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_147_61_stop" ]
+        %multiplierArraySize.28 = local;
+        %tmp.1157 = lgetv %multiplierArray.27;
+        %tmp.1158 = getv function %tmp.1157 :size;
+        %tmp.1159 = invoke %tmp.1157 %tmp.1158();
+        lputv %multiplierArraySize.28 %tmp.1159;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 193 16 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_147_61_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_147_61_stop" ]
+        %numMultiplier.29 = local;
+        %tmp.1160 = 1;
+        lputv %numMultiplier.29 %tmp.1160;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 194 16 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_147_61_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_147_61_stop" ]
+        %denMultiplier.30 = local;
+        %tmp.1161 = 2;
+        lputv %denMultiplier.30 %tmp.1161;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 195 16 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_195_16_if_stmt:
+        %tmp.1163 = lgetv %multiplierArraySize.28;
+        %tmp.1164 = 1;
+        %tmp.1165 = eq %tmp.1163 %tmp.1164;
+        bf %tmp.1165 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_195_16_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_195_16_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_195_46_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 196 20 ]
+        %tmp.1166 = 1;
+        lputv %denMultiplier.30 %tmp.1166;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_195_46_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_195_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_195_16_if_false:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_197_23_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 198 20 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_197_23_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_197_23_stop" ]
+        %multiplierString.31 = local;
+        %tmp.1167 = "";
+        lputv %multiplierString.31 %tmp.1167;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 199 20 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_197_23_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_197_23_stop" ]
+        %multiplierChar.32 = local;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 200 20 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_200_20_if_stmt:
+        %tmp.1168 = self;
+        %tmp.1169 = getv function %tmp.1168 :contains;
+        %tmp.1171 = lgetv %multiplierArray.27;
+        %tmp.1172 = '/';
+        %tmp.1173 = invoke %tmp.1168 %tmp.1169(%tmp.1171, %tmp.1172);
+        %tmp.1174 = not %tmp.1173;
+        bf %tmp.1174 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_200_20_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_200_20_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_200_57_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 201 24 ]
+        for @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_201_24_for_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_201_24_for_incr @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_201_24_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_201_24_for_init:
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_201_24_for_begin" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_201_24_for_end" ]
+        %i.33 = local;
+        %tmp.1175 = 1;
+        lputv %i.33 %tmp.1175;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_201_24_for_test:
+        %tmp.1177 = lgetv %i.33;
+        %tmp.1179 = lgetv %multiplierArraySize.28;
+        %tmp.1180 = lt %tmp.1177 %tmp.1179;
+        bf %tmp.1180 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_201_24_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_201_24_for_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_201_70_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 202 28 ]
+        %tmp.1182 = lgetv %multiplierArray.27;
+        %tmp.1184 = lgetv %i.33;
+        %tmp.1185 = agetv %tmp.1182 %tmp.1184;
+        lputv %multiplierChar.32 %tmp.1185;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 203 28 ]
+        %tmp.1186 = lgetv %multiplierString.31;
+        %tmp.1187 = lgetv %multiplierChar.32;
+        %tmp.1188 = getv function %tmp.1187 :toString;
+        %tmp.1189 = invoke %tmp.1187 %tmp.1188();
+        %tmp.1190 = add %tmp.1186 %tmp.1189;
+        lputv %multiplierString.31 %tmp.1190;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_201_70_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_201_24_for_incr:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 201 ]
+        %tmp.1193 = lgetv %i.33;
+        %tmp.1194 = add %tmp.1193 1;
+        lputv %i.33 %tmp.1194;
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_201_24_for_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_201_24_for_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 205 24 ]
+        %tmp.1195 = lgetv %multiplierString.31;
+        %tmp.1196 = getv function %tmp.1195 :toNumber;
+        %tmp.1197 = invoke %tmp.1195 %tmp.1196();
+        lputv %numMultiplier.29 %tmp.1197;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 206 24 ]
+        %tmp.1198 = 1;
+        lputv %denMultiplier.30 %tmp.1198;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_200_57_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_200_20_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_200_20_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 207 27 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_207_27_if_stmt:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_207_31_begin:
+        %tmp.1200 = lgetv %multiplierArray.27;
+        %tmp.1201 = 1;
+        %tmp.1202 = agetv %tmp.1200 %tmp.1201;
+        %tmp.1203 = '/';
+        %tmp.1204 = eq %tmp.1202 %tmp.1203;
+        %tmp.1205 = dup %tmp.1204;
+        bf %tmp.1205 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_208_32_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_208_32_true:
+        %tmp.1207 = lgetv %multiplierArray.27;
+        %tmp.1209 = lgetv %multiplierArraySize.28;
+        %tmp.1210 = 1;
+        %tmp.1211 = sub %tmp.1209 %tmp.1210;
+        %tmp.1212 = agetv %tmp.1207 %tmp.1211;
+        %tmp.1213 = '/';
+        %tmp.1214 = eq %tmp.1212 %tmp.1213;
+        %tmp.1215 = and %tmp.1204 %tmp.1214;
+        push %tmp.1215;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_208_32_end:
+        %tmp.1216 = phi [%tmp.1205 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_207_31_begin] [%tmp.1215 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_208_32_true] [%tmp.1216 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_208_32_end];
+        bf %tmp.1216 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_207_27_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_207_27_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_209_20_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 210 32 ]
+        %tmp.1217 = 2;
+        lputv %denMultiplier.30 %tmp.1217;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 211 32 ]
+        for @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_211_32_for_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_211_32_for_incr @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_211_32_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_211_32_for_init:
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_211_32_for_begin" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_211_32_for_end" ]
+        %i.34 = local;
+        %tmp.1218 = 2;
+        lputv %i.34 %tmp.1218;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_211_32_for_test:
+        %tmp.1220 = lgetv %i.34;
+        %tmp.1222 = lgetv %multiplierArraySize.28;
+        %tmp.1223 = lt %tmp.1220 %tmp.1222;
+        bf %tmp.1223 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_211_32_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_211_32_for_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_211_78_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 212 36 ]
+        %tmp.1224 = lgetv %denMultiplier.30;
+        %tmp.1225 = 2;
+        %tmp.1226 = mul %tmp.1224 %tmp.1225;
+        lputv %denMultiplier.30 %tmp.1226;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_211_78_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_211_32_for_incr:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 211 ]
+        %tmp.1229 = lgetv %i.34;
+        %tmp.1230 = add %tmp.1229 1;
+        lputv %i.34 %tmp.1230;
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_211_32_for_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_211_32_for_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_209_20_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_207_27_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_207_27_if_false:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_214_27_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 216 24 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_214_27_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_214_27_stop" ]
+        %i.35 = local;
+        %tmp.1231 = 1;
+        lputv %i.35 %tmp.1231;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 217 24 ]
+        while @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_217_24_while_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_217_24_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_217_24_while_test:
+        %tmp.1233 = lgetv %multiplierArray.27;
+        %tmp.1235 = lgetv %i.35;
+        %tmp.1236 = agetv %tmp.1233 %tmp.1235;
+        %tmp.1237 = '/';
+        %tmp.1238 = ne %tmp.1236 %tmp.1237;
+        bf %tmp.1238 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_217_24_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_217_24_while_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_217_58_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 218 28 ]
+        %tmp.1240 = lgetv %multiplierArray.27;
+        %tmp.1242 = lgetv %i.35;
+        %tmp.1243 = agetv %tmp.1240 %tmp.1242;
+        lputv %multiplierChar.32 %tmp.1243;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 219 28 ]
+        %tmp.1244 = lgetv %multiplierString.31;
+        %tmp.1245 = lgetv %multiplierChar.32;
+        %tmp.1246 = getv function %tmp.1245 :toString;
+        %tmp.1247 = invoke %tmp.1245 %tmp.1246();
+        %tmp.1248 = add %tmp.1244 %tmp.1247;
+        lputv %multiplierString.31 %tmp.1248;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 220 28 ]
+        %tmp.1251 = lgetv %i.35;
+        %tmp.1252 = add %tmp.1251 1;
+        lputv %i.35 %tmp.1252;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_217_58_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_217_24_while_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_217_24_while_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 222 24 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_222_24_if_stmt:
+        %tmp.1254 = lgetv %multiplierArray.27;
+        %tmp.1255 = 1;
+        %tmp.1256 = agetv %tmp.1254 %tmp.1255;
+        %tmp.1257 = '/';
+        %tmp.1258 = ne %tmp.1256 %tmp.1257;
+        bf %tmp.1258 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_222_24_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_222_24_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_222_55_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 223 28 ]
+        %tmp.1259 = lgetv %multiplierString.31;
+        %tmp.1260 = getv function %tmp.1259 :toNumber;
+        %tmp.1261 = invoke %tmp.1259 %tmp.1260();
+        lputv %numMultiplier.29 %tmp.1261;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_222_55_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_222_24_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_222_24_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 226 24 ]
+        %tmp.1262 = "";
+        lputv %multiplierString.31 %tmp.1262;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 227 24 ]
+        %tmp.1265 = lgetv %i.35;
+        %tmp.1266 = add %tmp.1265 1;
+        lputv %i.35 %tmp.1266;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 228 24 ]
+        while @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_228_24_while_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_228_24_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_228_24_while_test:
+        %tmp.1268 = lgetv %i.35;
+        %tmp.1270 = lgetv %multiplierArraySize.28;
+        %tmp.1271 = ne %tmp.1268 %tmp.1270;
+        bf %tmp.1271 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_228_24_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_228_24_while_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_228_57_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 229 28 ]
+        %tmp.1273 = lgetv %multiplierArray.27;
+        %tmp.1275 = lgetv %i.35;
+        %tmp.1276 = agetv %tmp.1273 %tmp.1275;
+        lputv %multiplierChar.32 %tmp.1276;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 230 28 ]
+        %tmp.1278 = lgetv %multiplierString.31;
+        %tmp.1279 = lgetv %multiplierChar.32;
+        %tmp.1280 = getv function %tmp.1279 :toString;
+        %tmp.1281 = invoke %tmp.1279 %tmp.1280();
+        %tmp.1282 = add %tmp.1278 %tmp.1281;
+        lputv %multiplierString.31 %tmp.1282;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 231 28 ]
+        %tmp.1285 = lgetv %i.35;
+        %tmp.1286 = add %tmp.1285 1;
+        lputv %i.35 %tmp.1286;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 232 28 ]
+        %tmp.1287 = lgetv %multiplierString.31;
+        %tmp.1288 = getv function %tmp.1287 :toNumber;
+        %tmp.1289 = invoke %tmp.1287 %tmp.1288();
+        lputv %denMultiplier.30 %tmp.1289;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_228_57_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_228_24_while_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_228_24_while_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 234 24 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_234_24_if_stmt:
+        %tmp.1291 = lgetv %multiplierArray.27;
+        %tmp.1293 = lgetv %multiplierArraySize.28;
+        %tmp.1294 = 1;
+        %tmp.1295 = sub %tmp.1293 %tmp.1294;
+        %tmp.1296 = agetv %tmp.1291 %tmp.1295;
+        %tmp.1297 = '/';
+        %tmp.1298 = ne %tmp.1296 %tmp.1297;
+        bf %tmp.1298 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_234_24_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_234_24_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_234_77_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 235 28 ]
+        %tmp.1299 = lgetv %multiplierString.31;
+        %tmp.1300 = getv function %tmp.1299 :toNumber;
+        %tmp.1301 = invoke %tmp.1299 %tmp.1300();
+        lputv %denMultiplier.30 %tmp.1301;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_234_77_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_234_24_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_234_24_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_214_27_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_207_27_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_200_20_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_197_23_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_195_16_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 241 16 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_241_16_if_stmt:
+        %tmp.1303 = lgetv %numMultiplier.29;
+        %tmp.1304 = null;
+        %tmp.1305 = eq %tmp.1303 %tmp.1304;
+        bf %tmp.1305 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_241_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_241_16_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_241_43_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 241 44 ]
+        %tmp.1306 = 1;
+        lputv %numMultiplier.29 %tmp.1306;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_241_43_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_241_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_241_16_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 242 16 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_242_16_if_stmt:
+        %tmp.1308 = lgetv %denMultiplier.30;
+        %tmp.1309 = null;
+        %tmp.1310 = eq %tmp.1308 %tmp.1309;
+        bf %tmp.1310 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_242_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_242_16_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_242_43_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 242 44 ]
+        %tmp.1311 = 2;
+        lputv %denMultiplier.30 %tmp.1311;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_242_43_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_242_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_242_16_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 244 16 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_147_61_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_147_61_stop" ]
+        %numGCD.36 = local;
+        %tmp.1312 = 1;
+        lputv %numGCD.36 %tmp.1312;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 245 16 ]
+        while @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_245_16_while_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_245_16_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_245_16_while_test:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_245_23_begin:
+        %tmp.1314 = lgetv %numGCD.36;
+        %tmp.1316 = lgetv %denUNL.15;
+        %tmp.1317 = lt %tmp.1314 %tmp.1316;
+        %tmp.1318 = dup %tmp.1317;
+        bf %tmp.1318 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_245_42_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_245_42_true:
+        %tmp.1320 = lgetv %numMultiplier.29;
+        %tmp.1321 = 2;
+        %tmp.1323 = lgetv %numGCD.36;
+        %tmp.1324 = mul %tmp.1321 %tmp.1323;
+        %tmp.1325 = mod %tmp.1320 %tmp.1324;
+        %tmp.1326 = 0;
+        %tmp.1327 = eq %tmp.1325 %tmp.1326;
+        %tmp.1328 = and %tmp.1317 %tmp.1327;
+        push %tmp.1328;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_245_42_end:
+        %tmp.1329 = phi [%tmp.1318 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_245_23_begin] [%tmp.1328 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_245_42_true] [%tmp.1329 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_245_42_end];
+        bf %tmp.1329 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_245_16_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_245_16_while_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_245_77_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 246 20 ]
+        %tmp.1330 = lgetv %numGCD.36;
+        %tmp.1331 = 2;
+        %tmp.1332 = mul %tmp.1330 %tmp.1331;
+        lputv %numGCD.36 %tmp.1332;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_245_77_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_245_16_while_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_245_16_while_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 248 16 ]
+        %tmp.1333 = lgetv %numMultiplier.29;
+        %tmp.1335 = lgetv %numGCD.36;
+        %tmp.1336 = div %tmp.1333 %tmp.1335;
+        lputv %numMultiplier.29 %tmp.1336;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 249 16 ]
+        %tmp.1337 = lgetv %denMultiplier.30;
+        %tmp.1339 = lgetv %denUNL.15;
+        %tmp.1341 = lgetv %numGCD.36;
+        %tmp.1342 = div %tmp.1339 %tmp.1341;
+        %tmp.1343 = mul %tmp.1337 %tmp.1342;
+        lputv %denMultiplier.30 %tmp.1343;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 250 16 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_147_61_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_147_61_stop" ]
+        %noteLengthString.37 = local;
+        %tmp.1344 = lgetv %numMultiplier.29;
+        %tmp.1345 = getv function %tmp.1344 :format;
+        %tmp.1346 = "%d";
+        %tmp.1347 = invoke %tmp.1344 %tmp.1345(%tmp.1346);
+        %tmp.1348 = "/";
+        %tmp.1349 = add %tmp.1347 %tmp.1348;
+        %tmp.1350 = lgetv %denMultiplier.30;
+        %tmp.1351 = getv function %tmp.1350 :format;
+        %tmp.1352 = "%d";
+        %tmp.1353 = invoke %tmp.1350 %tmp.1351(%tmp.1352);
+        %tmp.1354 = add %tmp.1349 %tmp.1353;
+        lputv %noteLengthString.37 %tmp.1354;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 251 16 ]
+        %tmp.1355 = lgetv %numMultiplier.29;
+        %tmp.1356 = getv function %tmp.1355 :toFloat;
+        %tmp.1357 = invoke %tmp.1355 %tmp.1356();
+        %tmp.1358 = lgetv %denMultiplier.30;
+        %tmp.1359 = getv function %tmp.1358 :toFloat;
+        %tmp.1360 = invoke %tmp.1358 %tmp.1359();
+        %tmp.1361 = div %tmp.1357 %tmp.1360;
+        lputv %noteLengthFloat.18 %tmp.1361;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 254 16 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_254_16_if_stmt:
+        %tmp.1363 = lgetv %noteLengthFloat.18;
+        %tmp.1364 = 0.5;
+        %tmp.1365 = lt %tmp.1363 %tmp.1364;
+        bf %tmp.1365 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_254_16_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_254_16_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_254_43_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 255 20 ]
+        %tmp.1366 = lgetv %dc;
+        %tmp.1367 = getv function %tmp.1366 :drawBitmap;
+        %tmp.1369 = lgetv %xPos.24;
+        %tmp.1371 = lgetv %yPos.25;
+        %tmp.1372 = 20;
+        %tmp.1373 = add %tmp.1371 %tmp.1372;
+        %tmp.1374 = getm $.Toybox.WatchUi;
+        %tmp.1375 = getv function %tmp.1374 :loadResource;
+        %tmp.1376 = getm $.Rez.Drawables;
+        %tmp.1377 = getv %tmp.1376 :NoteheadFill;
+        %tmp.1378 = invoke %tmp.1374 %tmp.1375(%tmp.1377);
+        %tmp.1379 = as %tmp.1378 Graphics.BitmapType;
+        invoke %tmp.1366 %tmp.1367(%tmp.1369, %tmp.1373, %tmp.1379);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_254_43_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_254_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_254_16_if_false:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_256_23_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 257 20 ]
+        %tmp.1380 = lgetv %dc;
+        %tmp.1381 = getv function %tmp.1380 :drawBitmap;
+        %tmp.1383 = lgetv %xPos.24;
+        %tmp.1385 = lgetv %yPos.25;
+        %tmp.1386 = 20;
+        %tmp.1387 = add %tmp.1385 %tmp.1386;
+        %tmp.1388 = getm $.Toybox.WatchUi;
+        %tmp.1389 = getv function %tmp.1388 :loadResource;
+        %tmp.1390 = getm $.Rez.Drawables;
+        %tmp.1391 = getv %tmp.1390 :NoteheadHollow;
+        %tmp.1392 = invoke %tmp.1388 %tmp.1389(%tmp.1391);
+        %tmp.1393 = as %tmp.1392 Graphics.BitmapType;
+        invoke %tmp.1380 %tmp.1381(%tmp.1383, %tmp.1387, %tmp.1393);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_256_23_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_254_16_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 261 16 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_261_16_if_stmt:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_261_20_begin:
+        %tmp.1395 = lgetv %prevnoteLengthFloat.17;
+        %tmp.1396 = 0.25;
+        %tmp.1397 = gte %tmp.1395 %tmp.1396;
+        %tmp.1398 = dup %tmp.1397;
+        bt %tmp.1398 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_261_51_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_261_51_false:
+        %tmp.1400 = lgetv %noteLengthFloat.18;
+        %tmp.1401 = 0.25;
+        %tmp.1402 = gte %tmp.1400 %tmp.1401;
+        %tmp.1403 = or %tmp.1397 %tmp.1402;
+        push %tmp.1403;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_261_51_end:
+        %tmp.1404 = phi [%tmp.1398 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_261_20_begin] [%tmp.1403 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_261_51_false] [%tmp.1404 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_261_51_end];
+        bf %tmp.1404 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_261_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_261_16_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_261_76_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 262 20 ]
+        %tmp.1407 = lgetv %beamGroupNumber.16;
+        %tmp.1408 = add %tmp.1407 1;
+        lputv %beamGroupNumber.16 %tmp.1408;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_261_76_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_261_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_261_16_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 264 16 ]
+        %tmp.1410 = lgetv %noteLengthFloat.18;
+        lputv %prevnoteLengthFloat.17 %tmp.1410;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 265 16 ]
+        %tmp.1411 = lgetv %xPosArray.19;
+        %tmp.1412 = getv function %tmp.1411 :add;
+        %tmp.1414 = lgetv %xPos.24;
+        invoke %tmp.1411 %tmp.1412(%tmp.1414);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 266 16 ]
+        %tmp.1415 = lgetv %yPosArray.20;
+        %tmp.1416 = getv function %tmp.1415 :add;
+        %tmp.1418 = lgetv %yPos.25;
+        invoke %tmp.1415 %tmp.1416(%tmp.1418);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 267 16 ]
+        %tmp.1419 = lgetv %noteLengthArray.21;
+        %tmp.1420 = getv function %tmp.1419 :add;
+        %tmp.1422 = lgetv %noteLengthFloat.18;
+        invoke %tmp.1419 %tmp.1420(%tmp.1422);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 268 16 ]
+        %tmp.1423 = lgetv %bGNArray.22;
+        %tmp.1424 = getv function %tmp.1423 :add;
+        %tmp.1426 = lgetv %beamGroupNumber.16;
+        invoke %tmp.1423 %tmp.1424(%tmp.1426);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 271 16 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_271_16_if_stmt:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_271_20_begin:
+        %tmp.1428 = lgetv %fastPointer.10;
+        %tmp.1430 = lgetv %arrayLength.8;
+        %tmp.1431 = ne %tmp.1428 %tmp.1430;
+        %tmp.1432 = dup %tmp.1431;
+        bf %tmp.1432 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_271_50_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_271_50_true:
+        %tmp.1434 = lgetv %noteArray.7;
+        %tmp.1436 = lgetv %fastPointer.10;
+        %tmp.1437 = agetv %tmp.1434 %tmp.1436;
+        %tmp.1438 = '-';
+        %tmp.1439 = eq %tmp.1437 %tmp.1438;
+        %tmp.1440 = and %tmp.1431 %tmp.1439;
+        push %tmp.1440;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_271_50_end:
+        %tmp.1441 = phi [%tmp.1432 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_271_20_begin] [%tmp.1440 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_271_50_true] [%tmp.1441 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_271_50_end];
+        bf %tmp.1441 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_271_16_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_271_16_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_271_81_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 272 20 ]
+        %tmp.1444 = lgetv %fastPointer.10;
+        %tmp.1445 = add %tmp.1444 1;
+        lputv %fastPointer.10 %tmp.1445;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 273 20 ]
+        %tmp.1446 = lgetv %tieArray.23;
+        %tmp.1447 = getv function %tmp.1446 :add;
+        %tmp.1448 = true;
+        invoke %tmp.1446 %tmp.1447(%tmp.1448);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_271_81_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_271_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_271_16_if_false:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_274_23_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 275 20 ]
+        %tmp.1449 = lgetv %tieArray.23;
+        %tmp.1450 = getv function %tmp.1449 :add;
+        %tmp.1451 = false;
+        invoke %tmp.1449 %tmp.1450(%tmp.1451);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_274_23_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_271_16_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 279 16 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_279_16_if_stmt:
+        %tmp.1453 = lgetv %yPos.25;
+        %tmp.1454 = 30;
+        %tmp.1455 = lte %tmp.1453 %tmp.1454;
+        bf %tmp.1455 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_279_16_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_279_16_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_279_32_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 280 20 ]
+        %tmp.1456 = lgetv %dc;
+        %tmp.1457 = getv function %tmp.1456 :drawBitmap;
+        %tmp.1459 = lgetv %xPos.24;
+        %tmp.1460 = 2;
+        %tmp.1461 = sub %tmp.1459 %tmp.1460;
+        %tmp.1462 = 34;
+        %tmp.1463 = 20;
+        %tmp.1464 = add %tmp.1462 %tmp.1463;
+        %tmp.1465 = getm $.Toybox.WatchUi;
+        %tmp.1466 = getv function %tmp.1465 :loadResource;
+        %tmp.1467 = getm $.Rez.Drawables;
+        %tmp.1468 = getv %tmp.1467 :LedgerLine;
+        %tmp.1469 = invoke %tmp.1465 %tmp.1466(%tmp.1468);
+        %tmp.1470 = as %tmp.1469 Graphics.BitmapType;
+        invoke %tmp.1456 %tmp.1457(%tmp.1461, %tmp.1464, %tmp.1470);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 281 20 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_281_20_if_stmt:
+        %tmp.1472 = lgetv %yPos.25;
+        %tmp.1473 = 18;
+        %tmp.1474 = lte %tmp.1472 %tmp.1473;
+        bf %tmp.1474 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_281_20_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_281_20_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_281_36_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 282 24 ]
+        %tmp.1475 = lgetv %dc;
+        %tmp.1476 = getv function %tmp.1475 :drawBitmap;
+        %tmp.1478 = lgetv %xPos.24;
+        %tmp.1479 = 2;
+        %tmp.1480 = sub %tmp.1478 %tmp.1479;
+        %tmp.1481 = 22;
+        %tmp.1482 = 20;
+        %tmp.1483 = add %tmp.1481 %tmp.1482;
+        %tmp.1484 = getm $.Toybox.WatchUi;
+        %tmp.1485 = getv function %tmp.1484 :loadResource;
+        %tmp.1486 = getm $.Rez.Drawables;
+        %tmp.1487 = getv %tmp.1486 :LedgerLine;
+        %tmp.1488 = invoke %tmp.1484 %tmp.1485(%tmp.1487);
+        %tmp.1489 = as %tmp.1488 Graphics.BitmapType;
+        invoke %tmp.1475 %tmp.1476(%tmp.1480, %tmp.1483, %tmp.1489);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 283 24 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_283_24_if_stmt:
+        %tmp.1491 = lgetv %yPos.25;
+        %tmp.1492 = 6;
+        %tmp.1493 = lte %tmp.1491 %tmp.1492;
+        bf %tmp.1493 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_283_24_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_283_24_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_283_39_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 284 28 ]
+        %tmp.1494 = lgetv %dc;
+        %tmp.1495 = getv function %tmp.1494 :drawBitmap;
+        %tmp.1497 = lgetv %xPos.24;
+        %tmp.1498 = 2;
+        %tmp.1499 = sub %tmp.1497 %tmp.1498;
+        %tmp.1500 = 10;
+        %tmp.1501 = 20;
+        %tmp.1502 = add %tmp.1500 %tmp.1501;
+        %tmp.1503 = getm $.Toybox.WatchUi;
+        %tmp.1504 = getv function %tmp.1503 :loadResource;
+        %tmp.1505 = getm $.Rez.Drawables;
+        %tmp.1506 = getv %tmp.1505 :LedgerLine;
+        %tmp.1507 = invoke %tmp.1503 %tmp.1504(%tmp.1506);
+        %tmp.1508 = as %tmp.1507 Graphics.BitmapType;
+        invoke %tmp.1494 %tmp.1495(%tmp.1499, %tmp.1502, %tmp.1508);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_283_39_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_283_24_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_283_24_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_281_36_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_281_20_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_281_20_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_279_32_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_279_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_279_16_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 287 23 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_287_23_if_stmt:
+        %tmp.1510 = lgetv %yPos.25;
+        %tmp.1511 = 102;
+        %tmp.1512 = gte %tmp.1510 %tmp.1511;
+        bf %tmp.1512 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_287_23_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_287_23_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_287_40_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 288 20 ]
+        %tmp.1513 = lgetv %dc;
+        %tmp.1514 = getv function %tmp.1513 :drawBitmap;
+        %tmp.1516 = lgetv %xPos.24;
+        %tmp.1517 = 2;
+        %tmp.1518 = sub %tmp.1516 %tmp.1517;
+        %tmp.1519 = 106;
+        %tmp.1520 = 20;
+        %tmp.1521 = add %tmp.1519 %tmp.1520;
+        %tmp.1522 = getm $.Toybox.WatchUi;
+        %tmp.1523 = getv function %tmp.1522 :loadResource;
+        %tmp.1524 = getm $.Rez.Drawables;
+        %tmp.1525 = getv %tmp.1524 :LedgerLine;
+        %tmp.1526 = invoke %tmp.1522 %tmp.1523(%tmp.1525);
+        %tmp.1527 = as %tmp.1526 Graphics.BitmapType;
+        invoke %tmp.1513 %tmp.1514(%tmp.1518, %tmp.1521, %tmp.1527);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 289 20 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_289_20_if_stmt:
+        %tmp.1529 = lgetv %yPos.25;
+        %tmp.1530 = 114;
+        %tmp.1531 = gte %tmp.1529 %tmp.1530;
+        bf %tmp.1531 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_289_20_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_289_20_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_289_37_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 290 24 ]
+        %tmp.1532 = lgetv %dc;
+        %tmp.1533 = getv function %tmp.1532 :drawBitmap;
+        %tmp.1535 = lgetv %xPos.24;
+        %tmp.1536 = 2;
+        %tmp.1537 = sub %tmp.1535 %tmp.1536;
+        %tmp.1538 = 118;
+        %tmp.1539 = 20;
+        %tmp.1540 = add %tmp.1538 %tmp.1539;
+        %tmp.1541 = getm $.Toybox.WatchUi;
+        %tmp.1542 = getv function %tmp.1541 :loadResource;
+        %tmp.1543 = getm $.Rez.Drawables;
+        %tmp.1544 = getv %tmp.1543 :LedgerLine;
+        %tmp.1545 = invoke %tmp.1541 %tmp.1542(%tmp.1544);
+        %tmp.1546 = as %tmp.1545 Graphics.BitmapType;
+        invoke %tmp.1532 %tmp.1533(%tmp.1537, %tmp.1540, %tmp.1546);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_289_37_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_289_20_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_289_20_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_287_40_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_287_23_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_287_23_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_279_16_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 295 16 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_295_16_if_stmt:
+        %tmp.1548 = lgetv %numMultiplier.29;
+        %tmp.1549 = 3;
+        %tmp.1550 = eq %tmp.1548 %tmp.1549;
+        bf %tmp.1550 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_295_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_295_16_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_295_40_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 296 20 ]
+        %tmp.1551 = lgetv %dc;
+        %tmp.1552 = getv function %tmp.1551 :drawBitmap;
+        %tmp.1554 = lgetv %xPos.24;
+        %tmp.1555 = 14;
+        %tmp.1556 = add %tmp.1554 %tmp.1555;
+        %tmp.1558 = lgetv %yPos.25;
+        %tmp.1559 = 20;
+        %tmp.1560 = add %tmp.1558 %tmp.1559;
+        %tmp.1561 = getm $.Toybox.WatchUi;
+        %tmp.1562 = getv function %tmp.1561 :loadResource;
+        %tmp.1563 = getm $.Rez.Drawables;
+        %tmp.1564 = getv %tmp.1563 :Dot;
+        %tmp.1565 = invoke %tmp.1561 %tmp.1562(%tmp.1564);
+        %tmp.1566 = as %tmp.1565 Graphics.BitmapType;
+        invoke %tmp.1551 %tmp.1552(%tmp.1556, %tmp.1560, %tmp.1566);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 297 20 ]
+        %tmp.1567 = lgetv %xPos.24;
+        %tmp.1568 = 6;
+        %tmp.1569 = add %tmp.1567 %tmp.1568;
+        lputv %xPos.24 %tmp.1569;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_295_40_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_295_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_295_16_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_147_61_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_147_12_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_147_12_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 301 19 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_301_19_if_stmt:
+        %tmp.1571 = lgetv %noteArray.7;
+        %tmp.1573 = lgetv %fastPointer.10;
+        %tmp.1574 = agetv %tmp.1571 %tmp.1573;
+        %tmp.1575 = '|';
+        %tmp.1576 = eq %tmp.1574 %tmp.1575;
+        bf %tmp.1576 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_301_19_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_301_19_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_301_54_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 302 16 ]
+        %tmp.1577 = lgetv %xPos.24;
+        %tmp.1578 = 20;
+        %tmp.1579 = add %tmp.1577 %tmp.1578;
+        lputv %xPos.24 %tmp.1579;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 303 16 ]
+        %tmp.1582 = lgetv %fastPointer.10;
+        %tmp.1583 = add %tmp.1582 1;
+        lputv %fastPointer.10 %tmp.1583;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 304 16 ]
+        %tmp.1586 = lgetv %beamGroupNumber.16;
+        %tmp.1587 = add %tmp.1586 1;
+        lputv %beamGroupNumber.16 %tmp.1587;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 307 16 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_307_16_if_stmt:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_307_20_begin:
+        %tmp.1589 = lgetv %fastPointer.10;
+        %tmp.1591 = lgetv %arrayLength.8;
+        %tmp.1592 = ne %tmp.1589 %tmp.1591;
+        %tmp.1593 = dup %tmp.1592;
+        bf %tmp.1593 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_307_50_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_307_50_true:
+        %tmp.1595 = lgetv %noteArray.7;
+        %tmp.1597 = lgetv %fastPointer.10;
+        %tmp.1598 = agetv %tmp.1595 %tmp.1597;
+        %tmp.1599 = ':';
+        %tmp.1600 = eq %tmp.1598 %tmp.1599;
+        %tmp.1601 = and %tmp.1592 %tmp.1600;
+        push %tmp.1601;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_307_50_end:
+        %tmp.1602 = phi [%tmp.1593 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_307_20_begin] [%tmp.1601 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_307_50_true] [%tmp.1602 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_307_50_end];
+        bf %tmp.1602 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_307_16_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_307_16_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_307_81_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 308 20 ]
+        %tmp.1603 = lgetv %dc;
+        %tmp.1604 = getv function %tmp.1603 :drawBitmap;
+        %tmp.1606 = lgetv %xPos.24;
+        %tmp.1607 = 66;
+        %tmp.1608 = getm $.Toybox.WatchUi;
+        %tmp.1609 = getv function %tmp.1608 :loadResource;
+        %tmp.1610 = getm $.Rez.Drawables;
+        %tmp.1611 = getv %tmp.1610 :Repeat;
+        %tmp.1612 = invoke %tmp.1608 %tmp.1609(%tmp.1611);
+        %tmp.1613 = as %tmp.1612 Graphics.BitmapType;
+        invoke %tmp.1603 %tmp.1604(%tmp.1606, %tmp.1607, %tmp.1613);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 309 20 ]
+        %tmp.1616 = lgetv %fastPointer.10;
+        %tmp.1617 = add %tmp.1616 1;
+        lputv %fastPointer.10 %tmp.1617;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 310 20 ]
+        %tmp.1618 = lgetv %xPos.24;
+        %tmp.1619 = 4;
+        %tmp.1620 = sub %tmp.1618 %tmp.1619;
+        lputv %xPos.24 %tmp.1620;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_307_81_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_307_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_307_16_if_false:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_313_23_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 314 20 ]
+        %tmp.1621 = lgetv %dc;
+        %tmp.1622 = getv function %tmp.1621 :drawBitmap;
+        %tmp.1624 = lgetv %xPos.24;
+        %tmp.1625 = 66;
+        %tmp.1626 = getm $.Toybox.WatchUi;
+        %tmp.1627 = getv function %tmp.1626 :loadResource;
+        %tmp.1628 = getm $.Rez.Drawables;
+        %tmp.1629 = getv %tmp.1628 :Barline;
+        %tmp.1630 = invoke %tmp.1626 %tmp.1627(%tmp.1629);
+        %tmp.1631 = as %tmp.1630 Graphics.BitmapType;
+        invoke %tmp.1621 %tmp.1622(%tmp.1624, %tmp.1625, %tmp.1631);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 315 20 ]
+        %tmp.1632 = lgetv %xPos.24;
+        %tmp.1633 = 10;
+        %tmp.1634 = sub %tmp.1632 %tmp.1633;
+        lputv %xPos.24 %tmp.1634;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_313_23_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_307_16_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 317 16 ]
+        %tmp.1636 = lgetv %fastPointer.10;
+        lputv %slowPointer.9 %tmp.1636;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_301_54_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_301_19_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_301_19_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 320 19 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_320_19_if_stmt:
+        %tmp.1638 = lgetv %noteArray.7;
+        %tmp.1640 = lgetv %fastPointer.10;
+        %tmp.1641 = agetv %tmp.1638 %tmp.1640;
+        %tmp.1642 = 'z';
+        %tmp.1643 = eq %tmp.1641 %tmp.1642;
+        bf %tmp.1643 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_320_19_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_320_19_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_320_54_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 323 16 ]
+        %tmp.1646 = lgetv %fastPointer.10;
+        %tmp.1647 = add %tmp.1646 1;
+        lputv %fastPointer.10 %tmp.1647;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 324 16 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_320_54_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_320_54_stop" ]
+        %restDenominator.38 = local;
+        %tmp.1649 = lgetv %denUNL.15;
+        lputv %restDenominator.38 %tmp.1649;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 325 16 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_325_16_if_stmt:
+        %tmp.1651 = lgetv %noteArray.7;
+        %tmp.1653 = lgetv %fastPointer.10;
+        %tmp.1654 = agetv %tmp.1651 %tmp.1653;
+        %tmp.1655 = '2';
+        %tmp.1656 = eq %tmp.1654 %tmp.1655;
+        bf %tmp.1656 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_325_16_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_325_16_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_325_51_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 326 20 ]
+        %tmp.1657 = lgetv %restDenominator.38;
+        %tmp.1658 = 2;
+        %tmp.1659 = div %tmp.1657 %tmp.1658;
+        lputv %restDenominator.38 %tmp.1659;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 327 20 ]
+        %tmp.1662 = lgetv %fastPointer.10;
+        %tmp.1663 = add %tmp.1662 1;
+        lputv %fastPointer.10 %tmp.1663;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_325_51_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_325_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_325_16_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 328 23 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_328_23_if_stmt:
+        %tmp.1665 = lgetv %noteArray.7;
+        %tmp.1667 = lgetv %fastPointer.10;
+        %tmp.1668 = agetv %tmp.1665 %tmp.1667;
+        %tmp.1669 = '/';
+        %tmp.1670 = eq %tmp.1668 %tmp.1669;
+        bf %tmp.1670 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_328_23_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_328_23_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_328_58_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 329 20 ]
+        %tmp.1671 = lgetv %restDenominator.38;
+        %tmp.1672 = 2;
+        %tmp.1673 = mul %tmp.1671 %tmp.1672;
+        lputv %restDenominator.38 %tmp.1673;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 330 20 ]
+        %tmp.1676 = lgetv %fastPointer.10;
+        %tmp.1677 = add %tmp.1676 1;
+        lputv %fastPointer.10 %tmp.1677;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_328_58_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_328_23_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_328_23_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 331 23 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_331_23_if_stmt:
+        %tmp.1679 = lgetv %noteArray.7;
+        %tmp.1681 = lgetv %fastPointer.10;
+        %tmp.1682 = agetv %tmp.1679 %tmp.1681;
+        %tmp.1683 = '4';
+        %tmp.1684 = eq %tmp.1682 %tmp.1683;
+        bf %tmp.1684 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_331_23_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_331_23_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_331_58_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 332 20 ]
+        %tmp.1685 = lgetv %restDenominator.38;
+        %tmp.1686 = 4;
+        %tmp.1687 = div %tmp.1685 %tmp.1686;
+        lputv %restDenominator.38 %tmp.1687;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 333 20 ]
+        %tmp.1690 = lgetv %fastPointer.10;
+        %tmp.1691 = add %tmp.1690 1;
+        lputv %fastPointer.10 %tmp.1691;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_331_58_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_331_23_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_331_23_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_328_23_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_325_16_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 337 16 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_337_16_if_stmt:
+        %tmp.1693 = lgetv %restDenominator.38;
+        %tmp.1694 = 4;
+        %tmp.1695 = eq %tmp.1693 %tmp.1694;
+        bf %tmp.1695 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_337_16_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_337_16_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_337_42_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 338 20 ]
+        %tmp.1696 = lgetv %xPos.24;
+        %tmp.1697 = 20;
+        %tmp.1698 = add %tmp.1696 %tmp.1697;
+        lputv %xPos.24 %tmp.1698;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 339 20 ]
+        %tmp.1699 = lgetv %dc;
+        %tmp.1700 = getv function %tmp.1699 :drawBitmap;
+        %tmp.1702 = lgetv %xPos.24;
+        %tmp.1703 = 71;
+        %tmp.1704 = getm $.Toybox.WatchUi;
+        %tmp.1705 = getv function %tmp.1704 :loadResource;
+        %tmp.1706 = getm $.Rez.Drawables;
+        %tmp.1707 = getv %tmp.1706 :CrotchetRest;
+        %tmp.1708 = invoke %tmp.1704 %tmp.1705(%tmp.1707);
+        %tmp.1709 = as %tmp.1708 Graphics.BitmapType;
+        invoke %tmp.1699 %tmp.1700(%tmp.1702, %tmp.1703, %tmp.1709);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_337_42_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_337_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_337_16_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 340 23 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_340_23_if_stmt:
+        %tmp.1711 = lgetv %restDenominator.38;
+        %tmp.1712 = 8;
+        %tmp.1713 = eq %tmp.1711 %tmp.1712;
+        bf %tmp.1713 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_340_23_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_340_23_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_340_49_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 341 20 ]
+        %tmp.1714 = lgetv %xPos.24;
+        %tmp.1715 = 20;
+        %tmp.1716 = add %tmp.1714 %tmp.1715;
+        lputv %xPos.24 %tmp.1716;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 342 20 ]
+        %tmp.1717 = lgetv %dc;
+        %tmp.1718 = getv function %tmp.1717 :drawBitmap;
+        %tmp.1720 = lgetv %xPos.24;
+        %tmp.1721 = 81;
+        %tmp.1722 = getm $.Toybox.WatchUi;
+        %tmp.1723 = getv function %tmp.1722 :loadResource;
+        %tmp.1724 = getm $.Rez.Drawables;
+        %tmp.1725 = getv %tmp.1724 :QuaverRest;
+        %tmp.1726 = invoke %tmp.1722 %tmp.1723(%tmp.1725);
+        %tmp.1727 = as %tmp.1726 Graphics.BitmapType;
+        invoke %tmp.1717 %tmp.1718(%tmp.1720, %tmp.1721, %tmp.1727);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_340_49_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_340_23_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_340_23_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_337_16_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 344 16 ]
+        %tmp.1729 = lgetv %fastPointer.10;
+        lputv %slowPointer.9 %tmp.1729;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_320_54_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_320_19_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_320_19_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 347 19 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_347_19_if_stmt:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_347_23_begin:
+        %tmp.1731 = lgetv %fastPointer.10;
+        %tmp.1732 = 0;
+        %tmp.1733 = eq %tmp.1731 %tmp.1732;
+        %tmp.1734 = dup %tmp.1733;
+        bf %tmp.1734 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_347_43_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_347_43_true:
+        %tmp.1736 = lgetv %noteArray.7;
+        %tmp.1737 = 0;
+        %tmp.1738 = agetv %tmp.1736 %tmp.1737;
+        %tmp.1739 = ' ';
+        %tmp.1740 = eq %tmp.1738 %tmp.1739;
+        %tmp.1741 = and %tmp.1733 %tmp.1740;
+        push %tmp.1741;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_347_43_end:
+        %tmp.1742 = phi [%tmp.1734 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_347_23_begin] [%tmp.1741 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_347_43_true] [%tmp.1742 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_347_43_end];
+        bf %tmp.1742 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_347_19_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_347_19_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_347_64_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 348 16 ]
+        %tmp.1743 = lgetv %xPos.24;
+        %tmp.1744 = 10;
+        %tmp.1745 = add %tmp.1743 %tmp.1744;
+        lputv %xPos.24 %tmp.1745;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 349 16 ]
+        %tmp.1748 = lgetv %fastPointer.10;
+        %tmp.1749 = add %tmp.1748 1;
+        lputv %fastPointer.10 %tmp.1749;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 350 16 ]
+        %tmp.1752 = lgetv %slowPointer.9;
+        %tmp.1753 = add %tmp.1752 1;
+        lputv %slowPointer.9 %tmp.1753;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_347_64_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_347_19_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_347_19_if_false:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_353_19_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 354 16 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_354_16_if_stmt:
+        %tmp.1755 = lgetv %noteArray.7;
+        %tmp.1757 = lgetv %fastPointer.10;
+        %tmp.1758 = agetv %tmp.1755 %tmp.1757;
+        %tmp.1759 = ' ';
+        %tmp.1760 = eq %tmp.1758 %tmp.1759;
+        bf %tmp.1760 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_354_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_354_16_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_354_51_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 355 20 ]
+        %tmp.1763 = lgetv %beamGroupNumber.16;
+        %tmp.1764 = add %tmp.1763 1;
+        lputv %beamGroupNumber.16 %tmp.1764;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_354_51_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_354_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_354_16_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 357 16 ]
+        %tmp.1767 = lgetv %fastPointer.10;
+        %tmp.1768 = add %tmp.1767 1;
+        lputv %fastPointer.10 %tmp.1768;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 358 16 ]
+        %tmp.1771 = lgetv %slowPointer.9;
+        %tmp.1772 = add %tmp.1771 1;
+        lputv %slowPointer.9 %tmp.1772;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_353_19_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_347_19_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_320_19_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_301_19_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_147_12_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_144_43_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_144_8_while_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_144_8_while_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 362 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_stop" ]
+        %numberOfNotes.39 = local;
+        %tmp.1773 = lgetv %xPosArray.19;
+        %tmp.1774 = getv function %tmp.1773 :size;
+        %tmp.1775 = invoke %tmp.1773 %tmp.1774();
+        %tmp.1776 = 1;
+        %tmp.1777 = sub %tmp.1775 %tmp.1776;
+        lputv %numberOfNotes.39 %tmp.1777;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 363 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_stop" ]
+        %stemPosArray.40 = local;
+        %tmp.1778 = newa Array<Number> 1;
+        %tmp.1779 = 0;
+        %tmp.1780 = dup %tmp.1778;
+        %tmp.1781 = aputv %tmp.1780 0 %tmp.1779;
+        lputv %stemPosArray.40 %tmp.1781;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 365 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_stop" ]
+        %beamPosArray.41 = local;
+        %tmp.1782 = newa Array<Number> 1;
+        %tmp.1783 = 0;
+        %tmp.1784 = dup %tmp.1782;
+        %tmp.1785 = aputv %tmp.1784 0 %tmp.1783;
+        lputv %beamPosArray.41 %tmp.1785;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 366 8 ]
+        for @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_366_8_for_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_366_8_for_incr @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_366_8_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_366_8_for_init:
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_366_8_for_begin" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_366_8_for_end" ]
+        %k.42 = local;
+        %tmp.1786 = 1;
+        lputv %k.42 %tmp.1786;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_366_8_for_test:
+        %tmp.1788 = lgetv %k.42;
+        %tmp.1790 = lgetv %numberOfNotes.39;
+        %tmp.1791 = lte %tmp.1788 %tmp.1790;
+        bf %tmp.1791 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_366_8_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_366_8_for_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_366_49_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 367 12 ]
+        %tmp.1792 = lgetv %beamPosArray.41;
+        %tmp.1793 = getv function %tmp.1792 :add;
+        %tmp.1794 = 0;
+        invoke %tmp.1792 %tmp.1793(%tmp.1794);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_366_49_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_366_8_for_incr:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 366 ]
+        %tmp.1797 = lgetv %k.42;
+        %tmp.1798 = add %tmp.1797 1;
+        lputv %k.42 %tmp.1798;
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_366_8_for_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_366_8_for_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 369 8 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_369_8_if_stmt:
+        %tmp.1800 = lgetv %numberOfNotes.39;
+        %tmp.1801 = 0;
+        %tmp.1802 = eq %tmp.1800 %tmp.1801;
+        bf %tmp.1802 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_369_8_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_369_8_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_369_32_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 370 12 ]
+        %tmp.1803 = true;
+        ret %tmp.1803;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_369_32_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_369_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_369_8_if_false:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_371_15_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 373 12 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_371_15_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_371_15_stop" ]
+        %i.43 = local;
+        %tmp.1804 = 1;
+        lputv %i.43 %tmp.1804;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 374 12 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_371_15_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_371_15_stop" ]
+        %j.44 = local;
+        %tmp.1805 = 2;
+        lputv %j.44 %tmp.1805;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 375 12 ]
+        while @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_375_12_while_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_375_12_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_375_12_while_test:
+        %tmp.1807 = lgetv %i.43;
+        %tmp.1809 = lgetv %numberOfNotes.39;
+        %tmp.1810 = 1;
+        %tmp.1811 = add %tmp.1809 %tmp.1810;
+        %tmp.1812 = ne %tmp.1807 %tmp.1811;
+        bf %tmp.1812 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_375_12_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_375_12_while_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_375_43_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 377 16 ]
+        while @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_377_16_while_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_377_16_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_377_16_while_test:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_377_23_begin:
+        %tmp.1814 = lgetv %j.44;
+        %tmp.1816 = lgetv %numberOfNotes.39;
+        %tmp.1817 = 1;
+        %tmp.1818 = add %tmp.1816 %tmp.1817;
+        %tmp.1819 = ne %tmp.1814 %tmp.1818;
+        %tmp.1820 = dup %tmp.1819;
+        bf %tmp.1820 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_377_49_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_377_49_true:
+        %tmp.1822 = lgetv %bGNArray.22;
+        %tmp.1824 = lgetv %j.44;
+        %tmp.1825 = agetv %tmp.1822 %tmp.1824;
+        %tmp.1827 = lgetv %bGNArray.22;
+        %tmp.1829 = lgetv %i.43;
+        %tmp.1830 = agetv %tmp.1827 %tmp.1829;
+        %tmp.1831 = eq %tmp.1825 %tmp.1830;
+        %tmp.1832 = and %tmp.1819 %tmp.1831;
+        push %tmp.1832;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_377_49_end:
+        %tmp.1833 = phi [%tmp.1820 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_377_23_begin] [%tmp.1832 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_377_49_true] [%tmp.1833 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_377_49_end];
+        bf %tmp.1833 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_377_16_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_377_16_while_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_377_77_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 378 20 ]
+        %tmp.1836 = lgetv %j.44;
+        %tmp.1837 = add %tmp.1836 1;
+        lputv %j.44 %tmp.1837;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_377_77_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_377_16_while_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_377_16_while_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 381 16 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_375_43_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_375_43_stop" ]
+        %maxIdx.45 = local;
+        %tmp.1839 = lgetv %i.43;
+        lputv %maxIdx.45 %tmp.1839;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 382 16 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_375_43_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_375_43_stop" ]
+        %maxDisplacement.46 = local;
+        %tmp.1841 = lgetv %yPosArray.20;
+        %tmp.1843 = lgetv %i.43;
+        %tmp.1844 = agetv %tmp.1841 %tmp.1843;
+        %tmp.1845 = 66;
+        %tmp.1846 = sub %tmp.1844 %tmp.1845;
+        %tmp.1847 = getv function %tmp.1846 :abs;
+        %tmp.1848 = invoke %tmp.1846 %tmp.1847();
+        lputv %maxDisplacement.46 %tmp.1848;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 383 16 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_383_16_if_stmt:
+        %tmp.1850 = lgetv %yPosArray.20;
+        %tmp.1852 = lgetv %i.43;
+        %tmp.1853 = agetv %tmp.1850 %tmp.1852;
+        %tmp.1854 = 66;
+        %tmp.1855 = lte %tmp.1853 %tmp.1854;
+        bf %tmp.1855 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_383_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_383_16_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_383_40_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 384 20 ]
+        %tmp.1858 = lgetv %maxDisplacement.46;
+        %tmp.1859 = add %tmp.1858 1;
+        lputv %maxDisplacement.46 %tmp.1859;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_383_40_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_383_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_383_16_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 386 16 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_375_43_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_375_43_stop" ]
+        %curDisplacement.47 = local;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 387 16 ]
+        for @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_387_16_for_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_387_16_for_incr @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_387_16_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_387_16_for_init:
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_387_16_for_begin" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_387_16_for_end" ]
+        %k.48 = local;
+        %tmp.1861 = lgetv %i.43;
+        %tmp.1862 = 1;
+        %tmp.1863 = add %tmp.1861 %tmp.1862;
+        lputv %k.48 %tmp.1863;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_387_16_for_test:
+        %tmp.1865 = lgetv %k.48;
+        %tmp.1867 = lgetv %j.44;
+        %tmp.1868 = lt %tmp.1865 %tmp.1867;
+        bf %tmp.1868 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_387_16_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_387_16_for_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_387_46_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 388 20 ]
+        %tmp.1870 = lgetv %yPosArray.20;
+        %tmp.1872 = lgetv %k.48;
+        %tmp.1873 = agetv %tmp.1870 %tmp.1872;
+        %tmp.1874 = 66;
+        %tmp.1875 = sub %tmp.1873 %tmp.1874;
+        %tmp.1876 = getv function %tmp.1875 :abs;
+        %tmp.1877 = invoke %tmp.1875 %tmp.1876();
+        lputv %curDisplacement.47 %tmp.1877;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 389 20 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_389_20_if_stmt:
+        %tmp.1879 = lgetv %yPosArray.20;
+        %tmp.1881 = lgetv %k.48;
+        %tmp.1882 = agetv %tmp.1879 %tmp.1881;
+        %tmp.1883 = 66;
+        %tmp.1884 = lte %tmp.1882 %tmp.1883;
+        bf %tmp.1884 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_389_20_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_389_20_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_389_44_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 390 24 ]
+        %tmp.1887 = lgetv %curDisplacement.47;
+        %tmp.1888 = add %tmp.1887 1;
+        lputv %curDisplacement.47 %tmp.1888;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_389_44_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_389_20_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_389_20_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 392 20 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_392_20_if_stmt:
+        %tmp.1890 = lgetv %curDisplacement.47;
+        %tmp.1892 = lgetv %maxDisplacement.46;
+        %tmp.1893 = gt %tmp.1890 %tmp.1892;
+        bf %tmp.1893 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_392_20_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_392_20_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_392_59_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 393 24 ]
+        %tmp.1895 = lgetv %curDisplacement.47;
+        lputv %maxDisplacement.46 %tmp.1895;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 394 24 ]
+        %tmp.1897 = lgetv %k.48;
+        lputv %maxIdx.45 %tmp.1897;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_392_59_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_392_20_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_392_20_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_387_46_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_387_16_for_incr:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 387 ]
+        %tmp.1900 = lgetv %k.48;
+        %tmp.1901 = add %tmp.1900 1;
+        lputv %k.48 %tmp.1901;
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_387_16_for_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_387_16_for_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 399 16 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_375_43_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_375_43_stop" ]
+        %upstems.49 = local;
+        %tmp.1902 = false;
+        lputv %upstems.49 %tmp.1902;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 400 16 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_400_16_if_stmt:
+        %tmp.1904 = lgetv %yPosArray.20;
+        %tmp.1906 = lgetv %maxIdx.45;
+        %tmp.1907 = agetv %tmp.1904 %tmp.1906;
+        %tmp.1908 = 66;
+        %tmp.1909 = gt %tmp.1907 %tmp.1908;
+        bf %tmp.1909 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_400_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_400_16_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_400_44_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 401 20 ]
+        %tmp.1910 = true;
+        lputv %upstems.49 %tmp.1910;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_400_44_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_400_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_400_16_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 405 16 ]
+        for @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_405_16_for_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_405_16_for_incr @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_405_16_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_405_16_for_init:
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_405_16_for_begin" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_405_16_for_end" ]
+        %k.50 = local;
+        %tmp.1912 = lgetv %i.43;
+        lputv %k.50 %tmp.1912;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_405_16_for_test:
+        %tmp.1914 = lgetv %k.50;
+        %tmp.1916 = lgetv %j.44;
+        %tmp.1917 = lt %tmp.1914 %tmp.1916;
+        bf %tmp.1917 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_405_16_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_405_16_for_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_405_44_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 406 20 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_406_20_if_stmt:
+        %tmp.1919 = lgetv %tieArray.23;
+        %tmp.1921 = lgetv %k.50;
+        %tmp.1922 = agetv %tmp.1919 %tmp.1921;
+        bf %tmp.1922 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_406_20_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_406_20_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_406_37_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 407 24 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_407_24_if_stmt:
+        %tmp.1924 = lgetv %upstems.49;
+        bf %tmp.1924 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_407_24_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_407_24_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_407_37_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 408 28 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_408_28_if_stmt:
+        %tmp.1926 = lgetv %xPosArray.19;
+        %tmp.1928 = lgetv %k.50;
+        %tmp.1929 = 1;
+        %tmp.1930 = add %tmp.1928 %tmp.1929;
+        %tmp.1931 = agetv %tmp.1926 %tmp.1930;
+        %tmp.1933 = lgetv %xPosArray.19;
+        %tmp.1935 = lgetv %k.50;
+        %tmp.1936 = agetv %tmp.1933 %tmp.1935;
+        %tmp.1937 = sub %tmp.1931 %tmp.1936;
+        %tmp.1938 = 20;
+        %tmp.1939 = lte %tmp.1937 %tmp.1938;
+        bf %tmp.1939 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_408_28_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_408_28_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_408_69_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 409 32 ]
+        %tmp.1940 = lgetv %dc;
+        %tmp.1941 = getv function %tmp.1940 :drawBitmap;
+        %tmp.1943 = lgetv %xPosArray.19;
+        %tmp.1945 = lgetv %k.50;
+        %tmp.1946 = agetv %tmp.1943 %tmp.1945;
+        %tmp.1947 = 7;
+        %tmp.1948 = add %tmp.1946 %tmp.1947;
+        %tmp.1950 = lgetv %yPosArray.20;
+        %tmp.1952 = lgetv %k.50;
+        %tmp.1953 = agetv %tmp.1950 %tmp.1952;
+        %tmp.1954 = 31;
+        %tmp.1955 = add %tmp.1953 %tmp.1954;
+        %tmp.1956 = getm $.Toybox.WatchUi;
+        %tmp.1957 = getv function %tmp.1956 :loadResource;
+        %tmp.1958 = getm $.Rez.Drawables;
+        %tmp.1959 = getv %tmp.1958 :UpstemTie;
+        %tmp.1960 = invoke %tmp.1956 %tmp.1957(%tmp.1959);
+        %tmp.1961 = as %tmp.1960 Graphics.BitmapType;
+        invoke %tmp.1940 %tmp.1941(%tmp.1948, %tmp.1955, %tmp.1961);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_408_69_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_408_28_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_408_28_if_false:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_410_35_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 411 32 ]
+        %tmp.1962 = lgetv %dc;
+        %tmp.1963 = getv function %tmp.1962 :drawBitmap;
+        %tmp.1965 = lgetv %xPosArray.19;
+        %tmp.1967 = lgetv %k.50;
+        %tmp.1968 = agetv %tmp.1965 %tmp.1967;
+        %tmp.1969 = 7;
+        %tmp.1970 = add %tmp.1968 %tmp.1969;
+        %tmp.1972 = lgetv %yPosArray.20;
+        %tmp.1974 = lgetv %k.50;
+        %tmp.1975 = agetv %tmp.1972 %tmp.1974;
+        %tmp.1976 = 31;
+        %tmp.1977 = add %tmp.1975 %tmp.1976;
+        %tmp.1978 = getm $.Toybox.WatchUi;
+        %tmp.1979 = getv function %tmp.1978 :loadResource;
+        %tmp.1980 = getm $.Rez.Drawables;
+        %tmp.1981 = getv %tmp.1980 :UpstemLongTie;
+        %tmp.1982 = invoke %tmp.1978 %tmp.1979(%tmp.1981);
+        %tmp.1983 = as %tmp.1982 Graphics.BitmapType;
+        invoke %tmp.1962 %tmp.1963(%tmp.1970, %tmp.1977, %tmp.1983);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_410_35_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_408_28_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_407_37_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_407_24_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_407_24_if_false:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_414_31_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 415 28 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_415_28_if_stmt:
+        %tmp.1985 = lgetv %xPosArray.19;
+        %tmp.1987 = lgetv %k.50;
+        %tmp.1988 = 1;
+        %tmp.1989 = add %tmp.1987 %tmp.1988;
+        %tmp.1990 = agetv %tmp.1985 %tmp.1989;
+        %tmp.1992 = lgetv %xPosArray.19;
+        %tmp.1994 = lgetv %k.50;
+        %tmp.1995 = agetv %tmp.1992 %tmp.1994;
+        %tmp.1996 = sub %tmp.1990 %tmp.1995;
+        %tmp.1997 = 20;
+        %tmp.1998 = lte %tmp.1996 %tmp.1997;
+        bf %tmp.1998 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_415_28_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_415_28_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_415_69_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 416 32 ]
+        %tmp.1999 = lgetv %dc;
+        %tmp.2000 = getv function %tmp.1999 :drawBitmap;
+        %tmp.2002 = lgetv %xPosArray.19;
+        %tmp.2004 = lgetv %k.50;
+        %tmp.2005 = agetv %tmp.2002 %tmp.2004;
+        %tmp.2006 = 27;
+        %tmp.2007 = add %tmp.2005 %tmp.2006;
+        %tmp.2009 = lgetv %yPosArray.20;
+        %tmp.2011 = lgetv %k.50;
+        %tmp.2012 = agetv %tmp.2009 %tmp.2011;
+        %tmp.2013 = 28;
+        %tmp.2014 = sub %tmp.2012 %tmp.2013;
+        %tmp.2015 = getm $.Toybox.WatchUi;
+        %tmp.2016 = getv function %tmp.2015 :loadResource;
+        %tmp.2017 = getm $.Rez.Drawables;
+        %tmp.2018 = getv %tmp.2017 :DownstemTie;
+        %tmp.2019 = invoke %tmp.2015 %tmp.2016(%tmp.2018);
+        %tmp.2020 = as %tmp.2019 Graphics.BitmapType;
+        invoke %tmp.1999 %tmp.2000(%tmp.2007, %tmp.2014, %tmp.2020);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_415_69_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_415_28_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_415_28_if_false:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_417_35_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 418 32 ]
+        %tmp.2021 = lgetv %dc;
+        %tmp.2022 = getv function %tmp.2021 :drawBitmap;
+        %tmp.2024 = lgetv %xPosArray.19;
+        %tmp.2026 = lgetv %k.50;
+        %tmp.2027 = agetv %tmp.2024 %tmp.2026;
+        %tmp.2028 = 27;
+        %tmp.2029 = add %tmp.2027 %tmp.2028;
+        %tmp.2031 = lgetv %yPosArray.20;
+        %tmp.2033 = lgetv %k.50;
+        %tmp.2034 = agetv %tmp.2031 %tmp.2033;
+        %tmp.2035 = 28;
+        %tmp.2036 = sub %tmp.2034 %tmp.2035;
+        %tmp.2037 = getm $.Toybox.WatchUi;
+        %tmp.2038 = getv function %tmp.2037 :loadResource;
+        %tmp.2039 = getm $.Rez.Drawables;
+        %tmp.2040 = getv %tmp.2039 :DownstemLongTie;
+        %tmp.2041 = invoke %tmp.2037 %tmp.2038(%tmp.2040);
+        %tmp.2042 = as %tmp.2041 Graphics.BitmapType;
+        invoke %tmp.2021 %tmp.2022(%tmp.2029, %tmp.2036, %tmp.2042);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_417_35_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_415_28_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_414_31_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_407_24_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_406_37_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_406_20_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_406_20_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_405_44_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_405_16_for_incr:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 405 ]
+        %tmp.2045 = lgetv %k.50;
+        %tmp.2046 = add %tmp.2045 1;
+        lputv %k.50 %tmp.2046;
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_405_16_for_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_405_16_for_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 424 16 ]
+        %tmp.2047 = self;
+        %tmp.2048 = getv function %tmp.2047 :quavers;
+        %tmp.2050 = lgetv %beamPosArray.41;
+        %tmp.2052 = lgetv %stemPosArray.40;
+        %tmp.2054 = lgetv %i.43;
+        %tmp.2056 = lgetv %j.44;
+        %tmp.2058 = lgetv %xPosArray.19;
+        %tmp.2060 = lgetv %yPosArray.20;
+        %tmp.2062 = lgetv %noteLengthArray.21;
+        %tmp.2064 = lgetv %dc;
+        %tmp.2066 = lgetv %upstems.49;
+        invoke %tmp.2047 %tmp.2048(%tmp.2050, %tmp.2052, %tmp.2054, %tmp.2056, %tmp.2058, %tmp.2060, %tmp.2062, %tmp.2064, %tmp.2066);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 426 16 ]
+        %tmp.2068 = lgetv %j.44;
+        lputv %i.43 %tmp.2068;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 427 16 ]
+        %tmp.2071 = lgetv %j.44;
+        %tmp.2072 = add %tmp.2071 1;
+        lputv %j.44 %tmp.2072;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_375_43_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_375_12_while_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_375_12_while_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_371_15_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_369_8_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc" 431 8 ]
+        %tmp.2073 = true;
+        ret %tmp.2073;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_NoteMap_mc_17_44_stop:
+    }
+}
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\NoteMap.mc"; @line = 1; ]
+<init> {
+}

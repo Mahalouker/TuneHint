@@ -1,0 +1,32 @@
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\unlException.mc"; @line = 1; ]
+import Toybox.Lang;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\unlException.mc"; @line = 3; ]
+class unlException extends Lang.Exception{
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\unlException.mc"; @line = 3; ]
+    <init> {
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\unlException.mc"; @line = 3; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\unlException.mc"; @line = 5; ]
+    function initialize() as Void {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_unlException_mc_5_26_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\unlException.mc" 6 8 ]
+        %tmp.2 = getv ? :Exception;
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_unlException_mc_5_26_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\unlException.mc"; @line = 9; ]
+    function getErrorMessage() as String {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_unlException_mc_9_41_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\unlException.mc" 10 8 ]
+        %tmp.1 = "Unit note length not allowed";
+        ret %tmp.1;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_unlException_mc_9_41_stop:
+    }
+}
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\unlException.mc"; @line = 1; ]
+<init> {
+}

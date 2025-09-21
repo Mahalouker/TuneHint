@@ -1,0 +1,100 @@
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\views\MenuView.mc"; @line = 1; ]
+import Toybox.Lang;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\views\MenuView.mc"; @line = 2; ]
+import Toybox.WatchUi;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\views\MenuView.mc"; @line = 3; ]
+using Toybox.System;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\views\MenuView.mc"; @line = 5; ]
+class MenuView extends WatchUi.BehaviorDelegate{
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\views\MenuView.mc"; @line = 5; ]
+    <init> {
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\views\MenuView.mc"; @line = 5; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\views\MenuView.mc"; @line = 7; ]
+    function initialize() as Void {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_views_MenuView_mc_7_26_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\views\MenuView.mc" 8 8 ]
+        %tmp.2 = getv ? :BehaviorDelegate;
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_views_MenuView_mc_7_26_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\views\MenuView.mc"; @line = 11; ]
+    function onSelect() {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_views_MenuView_mc_11_24_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\views\MenuView.mc" 12 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_views_MenuView_mc_11_24_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_views_MenuView_mc_11_24_stop" ]
+        %menu.1 = local;
+        %tmp.3 = getm $.Toybox.WatchUi;
+        %tmp.4 = getv function ? %tmp.3 :Menu;
+        %tmp.1 = newc %tmp.4 ();
+        lputv %menu.1 %tmp.1;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\views\MenuView.mc" 13 8 ]
+        %tmp.5 = lgetv %menu.1;
+        %tmp.6 = getv function %tmp.5 :setTitle;
+        %tmp.7 = "Tunes";
+        invoke %tmp.5 %tmp.6(%tmp.7);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\views\MenuView.mc" 14 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_views_MenuView_mc_11_24_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_views_MenuView_mc_11_24_stop" ]
+        %currentTune.2 = local;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\views\MenuView.mc" 15 8 ]
+        for @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_views_MenuView_mc_15_8_for_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_views_MenuView_mc_15_8_for_incr @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_views_MenuView_mc_15_8_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_views_MenuView_mc_15_8_for_init:
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_views_MenuView_mc_15_8_for_begin" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_views_MenuView_mc_15_8_for_end" ]
+        %i.3 = local;
+        %tmp.8 = 0;
+        lputv %i.3 %tmp.8;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_views_MenuView_mc_15_8_for_test:
+        %tmp.10 = lgetv %i.3;
+        %tmp.12 = getv ? :nTunes;
+        %tmp.13 = lt %tmp.10 %tmp.12;
+        bf %tmp.13 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_views_MenuView_mc_15_8_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_views_MenuView_mc_15_8_for_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_views_MenuView_mc_15_41_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\views\MenuView.mc" 16 12 ]
+        %tmp.15 = getv ? :tuneArr;
+        %tmp.17 = lgetv %i.3;
+        %tmp.18 = agetv %tmp.15 %tmp.17;
+        lputv %currentTune.2 %tmp.18;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\views\MenuView.mc" 17 12 ]
+        %tmp.19 = lgetv %menu.1;
+        %tmp.20 = getv function %tmp.19 :addItem;
+        %tmp.21 = lgetv %currentTune.2;
+        %tmp.22 = getv %tmp.21 :title;
+        %tmp.23 = lgetv %currentTune.2;
+        %tmp.24 = getv %tmp.23 :sym;
+        invoke %tmp.19 %tmp.20(%tmp.22, %tmp.24);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_views_MenuView_mc_15_41_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_views_MenuView_mc_15_8_for_incr:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\views\MenuView.mc" 15 ]
+        %tmp.27 = lgetv %i.3;
+        %tmp.28 = add %tmp.27 1;
+        lputv %i.3 %tmp.28;
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_views_MenuView_mc_15_8_for_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_views_MenuView_mc_15_8_for_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\views\MenuView.mc" 19 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_views_MenuView_mc_11_24_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_views_MenuView_mc_11_24_stop" ]
+        %delegate.4 = local;
+        %tmp.32 = getv ? :MenuDelegate;
+        %tmp.29 = newc %tmp.32 ();
+        lputv %delegate.4 %tmp.29;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\views\MenuView.mc" 20 8 ]
+        %tmp.33 = getm $.Toybox.WatchUi;
+        %tmp.34 = getv function %tmp.33 :pushView;
+        %tmp.36 = lgetv %menu.1;
+        %tmp.38 = lgetv %delegate.4;
+        %tmp.39 = getm $.Toybox.WatchUi;
+        %tmp.40 = getv %tmp.39 :SLIDE_IMMEDIATE;
+        invoke %tmp.33 %tmp.34(%tmp.36, %tmp.38, %tmp.40);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\views\MenuView.mc" 21 8 ]
+        %tmp.41 = true;
+        ret %tmp.41;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_views_MenuView_mc_11_24_stop:
+    }
+}
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\views\MenuView.mc"; @line = 1; ]
+<init> {
+}

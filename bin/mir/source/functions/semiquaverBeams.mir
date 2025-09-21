@@ -1,0 +1,930 @@
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc"; @line = 1; ]
+import Toybox.Lang;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc"; @line = 2; ]
+import Toybox.Graphics;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc"; @line = 3; ]
+import Toybox.WatchUi;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc"; @line = 4; ]
+import Toybox.Math;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc"; @line = 5; ]
+using Rez.Drawables as :Draw;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc"; @line = 7; ]
+function semiquaverBeams(beamPosArray as Array<Number>, stemPosArray as Array<Number>, i as Number, j as Number, increasing as Boolean, xPosArray as Array<Number>, noteLengthArray as Array<Float>, dc as Dc, upstem as Boolean) as Boolean {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_10_13_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 13 4 ]
+    %tmp.1 = lgetv %beamPosArray;
+    %tmp.3 = lgetv %stemPosArray;
+    %tmp.5 = lgetv %i;
+    %tmp.6 = agetv %tmp.3 %tmp.5;
+    %tmp.8 = lgetv %i;
+    aputv %tmp.1 %tmp.8 %tmp.6;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 14 4 ]
+    %tmp.9 = lgetv %beamPosArray;
+    %tmp.11 = lgetv %stemPosArray;
+    %tmp.13 = lgetv %j;
+    %tmp.14 = 1;
+    %tmp.15 = sub %tmp.13 %tmp.14;
+    %tmp.16 = agetv %tmp.11 %tmp.15;
+    %tmp.18 = lgetv %j;
+    %tmp.19 = 1;
+    %tmp.20 = sub %tmp.18 %tmp.19;
+    aputv %tmp.9 %tmp.20 %tmp.16;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 16 4 ]
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_10_13_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_10_13_stop" ]
+    %incVar.1 = local;
+    %tmp.21 = 1;
+    lputv %incVar.1 %tmp.21;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 17 4 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_17_4_if_stmt:
+    %tmp.23 = lgetv %increasing;
+    %tmp.24 = not %tmp.23;
+    bf %tmp.24 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_17_4_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_17_4_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_17_21_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 18 8 ]
+    %tmp.25 = 1;
+    %tmp.26 = sub 0 %tmp.25;
+    lputv %incVar.1 %tmp.26;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_17_21_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_17_4_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_17_4_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 20 4 ]
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_10_13_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_10_13_stop" ]
+    %steVar.2 = local;
+    %tmp.27 = 1;
+    lputv %steVar.2 %tmp.27;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 21 4 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_21_4_if_stmt:
+    %tmp.29 = lgetv %upstem;
+    %tmp.30 = not %tmp.29;
+    bf %tmp.30 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_21_4_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_21_4_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_21_17_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 22 8 ]
+    %tmp.31 = 1;
+    %tmp.32 = sub 0 %tmp.31;
+    lputv %steVar.2 %tmp.32;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_21_17_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_21_4_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_21_4_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 26 4 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_26_4_if_stmt:
+    %tmp.34 = lgetv %incVar.1;
+    %tmp.36 = lgetv %beamPosArray;
+    %tmp.38 = lgetv %i;
+    %tmp.39 = agetv %tmp.36 %tmp.38;
+    %tmp.41 = lgetv %beamPosArray;
+    %tmp.43 = lgetv %j;
+    %tmp.44 = 1;
+    %tmp.45 = sub %tmp.43 %tmp.44;
+    %tmp.46 = agetv %tmp.41 %tmp.45;
+    %tmp.47 = sub %tmp.39 %tmp.46;
+    %tmp.48 = mul %tmp.34 %tmp.47;
+    %tmp.49 = 24;
+    %tmp.50 = gt %tmp.48 %tmp.49;
+    bf %tmp.50 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_26_4_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_26_4_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_26_62_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 27 8 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_27_8_if_stmt:
+    %tmp.52 = lgetv %incVar.1;
+    %tmp.54 = lgetv %steVar.2;
+    %tmp.55 = mul %tmp.52 %tmp.54;
+    %tmp.56 = 1;
+    %tmp.57 = eq %tmp.55 %tmp.56;
+    bf %tmp.57 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_27_8_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_27_8_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_27_34_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 28 12 ]
+    %tmp.58 = lgetv %beamPosArray;
+    %tmp.60 = lgetv %beamPosArray;
+    %tmp.62 = lgetv %j;
+    %tmp.63 = 1;
+    %tmp.64 = sub %tmp.62 %tmp.63;
+    %tmp.65 = agetv %tmp.60 %tmp.64;
+    %tmp.67 = lgetv %steVar.2;
+    %tmp.68 = 24;
+    %tmp.69 = mul %tmp.67 %tmp.68;
+    %tmp.70 = add %tmp.65 %tmp.69;
+    %tmp.72 = lgetv %i;
+    aputv %tmp.58 %tmp.72 %tmp.70;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_27_34_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_27_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_27_8_if_false:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_29_15_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 30 12 ]
+    %tmp.73 = lgetv %beamPosArray;
+    %tmp.75 = lgetv %beamPosArray;
+    %tmp.77 = lgetv %i;
+    %tmp.78 = agetv %tmp.75 %tmp.77;
+    %tmp.80 = lgetv %steVar.2;
+    %tmp.81 = 24;
+    %tmp.82 = mul %tmp.80 %tmp.81;
+    %tmp.83 = add %tmp.78 %tmp.82;
+    %tmp.85 = lgetv %j;
+    %tmp.86 = 1;
+    %tmp.87 = sub %tmp.85 %tmp.86;
+    aputv %tmp.73 %tmp.87 %tmp.83;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_29_15_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_27_8_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_26_62_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_26_4_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_26_4_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 36 4 ]
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_10_13_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_10_13_stop" ]
+    %m.3 = local;
+    %tmp.89 = lgetv %beamPosArray;
+    %tmp.91 = lgetv %j;
+    %tmp.92 = 1;
+    %tmp.93 = sub %tmp.91 %tmp.92;
+    %tmp.94 = agetv %tmp.89 %tmp.93;
+    %tmp.95 = getv function %tmp.94 :toFloat;
+    %tmp.96 = invoke %tmp.94 %tmp.95();
+    %tmp.98 = lgetv %beamPosArray;
+    %tmp.100 = lgetv %i;
+    %tmp.101 = agetv %tmp.98 %tmp.100;
+    %tmp.102 = getv function %tmp.101 :toFloat;
+    %tmp.103 = invoke %tmp.101 %tmp.102();
+    %tmp.104 = sub %tmp.96 %tmp.103;
+    %tmp.106 = lgetv %xPosArray;
+    %tmp.108 = lgetv %j;
+    %tmp.109 = 1;
+    %tmp.110 = sub %tmp.108 %tmp.109;
+    %tmp.111 = agetv %tmp.106 %tmp.110;
+    %tmp.112 = getv function %tmp.111 :toFloat;
+    %tmp.113 = invoke %tmp.111 %tmp.112();
+    %tmp.115 = lgetv %xPosArray;
+    %tmp.117 = lgetv %i;
+    %tmp.118 = agetv %tmp.115 %tmp.117;
+    %tmp.119 = getv function %tmp.118 :toFloat;
+    %tmp.120 = invoke %tmp.118 %tmp.119();
+    %tmp.121 = sub %tmp.113 %tmp.120;
+    %tmp.122 = div %tmp.104 %tmp.121;
+    lputv %m.3 %tmp.122;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 37 4 ]
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_10_13_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_10_13_stop" ]
+    %beamShift.4 = local;
+    %tmp.123 = 0;
+    lputv %beamShift.4 %tmp.123;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 38 4 ]
+    for @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_38_4_for_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_38_4_for_incr @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_38_4_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_38_4_for_init:
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_38_4_for_begin" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_38_4_for_end" ]
+    %l.5 = local;
+    %tmp.125 = lgetv %i;
+    %tmp.126 = 1;
+    %tmp.127 = add %tmp.125 %tmp.126;
+    lputv %l.5 %tmp.127;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_38_4_for_test:
+    %tmp.129 = lgetv %l.5;
+    %tmp.131 = lgetv %j;
+    %tmp.132 = 2;
+    %tmp.133 = sub %tmp.131 %tmp.132;
+    %tmp.134 = lte %tmp.129 %tmp.133;
+    bf %tmp.134 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_38_4_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_38_4_for_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_38_41_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 39 8 ]
+    %tmp.135 = lgetv %beamPosArray;
+    %tmp.136 = getm $.Toybox.Math;
+    %tmp.137 = getv function %tmp.136 :round;
+    %tmp.139 = lgetv %beamPosArray;
+    %tmp.141 = lgetv %i;
+    %tmp.142 = agetv %tmp.139 %tmp.141;
+    %tmp.144 = lgetv %m.3;
+    %tmp.146 = lgetv %xPosArray;
+    %tmp.148 = lgetv %l.5;
+    %tmp.149 = agetv %tmp.146 %tmp.148;
+    %tmp.151 = lgetv %xPosArray;
+    %tmp.153 = lgetv %i;
+    %tmp.154 = agetv %tmp.151 %tmp.153;
+    %tmp.155 = sub %tmp.149 %tmp.154;
+    %tmp.156 = mul %tmp.144 %tmp.155;
+    %tmp.157 = add %tmp.142 %tmp.156;
+    %tmp.158 = invoke %tmp.136 %tmp.137(%tmp.157);
+    %tmp.159 = getv function %tmp.158 :toNumber;
+    %tmp.160 = invoke %tmp.158 %tmp.159();
+    %tmp.162 = lgetv %l.5;
+    aputv %tmp.135 %tmp.162 %tmp.160;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 40 8 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_40_8_if_stmt:
+    %tmp.164 = lgetv %steVar.2;
+    %tmp.166 = lgetv %beamPosArray;
+    %tmp.168 = lgetv %l.5;
+    %tmp.169 = agetv %tmp.166 %tmp.168;
+    %tmp.171 = lgetv %stemPosArray;
+    %tmp.173 = lgetv %l.5;
+    %tmp.174 = agetv %tmp.171 %tmp.173;
+    %tmp.175 = sub %tmp.169 %tmp.174;
+    %tmp.176 = mul %tmp.164 %tmp.175;
+    %tmp.178 = lgetv %beamShift.4;
+    %tmp.179 = gt %tmp.176 %tmp.178;
+    bf %tmp.179 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_40_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_40_8_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_40_72_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 41 12 ]
+    %tmp.181 = lgetv %steVar.2;
+    %tmp.183 = lgetv %beamPosArray;
+    %tmp.185 = lgetv %l.5;
+    %tmp.186 = agetv %tmp.183 %tmp.185;
+    %tmp.188 = lgetv %stemPosArray;
+    %tmp.190 = lgetv %l.5;
+    %tmp.191 = agetv %tmp.188 %tmp.190;
+    %tmp.192 = sub %tmp.186 %tmp.191;
+    %tmp.193 = mul %tmp.181 %tmp.192;
+    lputv %beamShift.4 %tmp.193;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_40_72_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_40_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_40_8_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_38_41_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_38_4_for_incr:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 38 ]
+    %tmp.196 = lgetv %l.5;
+    %tmp.197 = add %tmp.196 1;
+    lputv %l.5 %tmp.197;
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_38_4_for_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_38_4_for_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 46 4 ]
+    for @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_46_4_for_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_46_4_for_incr @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_46_4_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_46_4_for_init:
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_46_4_for_begin" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_46_4_for_end" ]
+    %l.6 = local;
+    %tmp.199 = lgetv %i;
+    lputv %l.6 %tmp.199;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_46_4_for_test:
+    %tmp.201 = lgetv %l.6;
+    %tmp.203 = lgetv %j;
+    %tmp.204 = lt %tmp.201 %tmp.203;
+    bf %tmp.204 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_46_4_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_46_4_for_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_46_32_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 47 8 ]
+    %tmp.205 = lgetv %beamPosArray;
+    %tmp.206 = lgetv %beamPosArray;
+    %tmp.208 = lgetv %l.6;
+    %tmp.209 = agetv %tmp.206 %tmp.208;
+    %tmp.211 = lgetv %steVar.2;
+    %tmp.213 = lgetv %beamShift.4;
+    %tmp.214 = mul %tmp.211 %tmp.213;
+    %tmp.215 = sub %tmp.209 %tmp.214;
+    %tmp.217 = lgetv %l.6;
+    aputv %tmp.205 %tmp.217 dup %tmp.215;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 48 8 ]
+    %tmp.218 = lgetv %dc;
+    %tmp.219 = getv function %tmp.218 :drawBitmap;
+    %tmp.221 = lgetv %xPosArray;
+    %tmp.223 = lgetv %l.6;
+    %tmp.224 = agetv %tmp.221 %tmp.223;
+    %tmp.225 = 5;
+    %tmp.226 = add %tmp.224 %tmp.225;
+    %tmp.228 = lgetv %steVar.2;
+    %tmp.229 = 5;
+    %tmp.230 = mul %tmp.228 %tmp.229;
+    %tmp.231 = add %tmp.226 %tmp.230;
+    %tmp.233 = lgetv %beamPosArray;
+    %tmp.235 = lgetv %l.6;
+    %tmp.236 = agetv %tmp.233 %tmp.235;
+    %tmp.237 = 20;
+    %tmp.238 = add %tmp.236 %tmp.237;
+    %tmp.239 = getm $.Toybox.WatchUi;
+    %tmp.240 = getv function %tmp.239 :loadResource;
+    %tmp.241 = getm $.Rez.Drawables;
+    %tmp.242 = getv %tmp.241 :Stem;
+    %tmp.243 = invoke %tmp.239 %tmp.240(%tmp.242);
+    %tmp.244 = as %tmp.243 Graphics.BitmapType;
+    invoke %tmp.218 %tmp.219(%tmp.231, %tmp.238, %tmp.244);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 49 8 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_49_8_if_stmt:
+    %tmp.246 = lgetv %steVar.2;
+    %tmp.248 = lgetv %stemPosArray;
+    %tmp.250 = lgetv %l.6;
+    %tmp.251 = agetv %tmp.248 %tmp.250;
+    %tmp.253 = lgetv %beamPosArray;
+    %tmp.255 = lgetv %l.6;
+    %tmp.256 = agetv %tmp.253 %tmp.255;
+    %tmp.257 = sub %tmp.251 %tmp.256;
+    %tmp.258 = mul %tmp.246 %tmp.257;
+    %tmp.259 = 39;
+    %tmp.260 = gt %tmp.258 %tmp.259;
+    bf %tmp.260 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_49_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_49_8_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_49_63_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 50 12 ]
+    %tmp.261 = lgetv %dc;
+    %tmp.262 = getv function %tmp.261 :drawBitmap;
+    %tmp.264 = lgetv %xPosArray;
+    %tmp.266 = lgetv %l.6;
+    %tmp.267 = agetv %tmp.264 %tmp.266;
+    %tmp.268 = 5;
+    %tmp.269 = add %tmp.267 %tmp.268;
+    %tmp.271 = lgetv %steVar.2;
+    %tmp.272 = 5;
+    %tmp.273 = mul %tmp.271 %tmp.272;
+    %tmp.274 = add %tmp.269 %tmp.273;
+    %tmp.276 = lgetv %beamPosArray;
+    %tmp.278 = lgetv %l.6;
+    %tmp.279 = agetv %tmp.276 %tmp.278;
+    %tmp.280 = 59;
+    %tmp.281 = add %tmp.279 %tmp.280;
+    %tmp.282 = getm $.Toybox.WatchUi;
+    %tmp.283 = getv function %tmp.282 :loadResource;
+    %tmp.284 = getm $.Rez.Drawables;
+    %tmp.285 = getv %tmp.284 :Stem;
+    %tmp.286 = invoke %tmp.282 %tmp.283(%tmp.285);
+    %tmp.287 = as %tmp.286 Graphics.BitmapType;
+    invoke %tmp.261 %tmp.262(%tmp.274, %tmp.281, %tmp.287);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_49_63_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_49_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_49_8_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_46_32_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_46_4_for_incr:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 46 ]
+    %tmp.290 = lgetv %l.6;
+    %tmp.291 = add %tmp.290 1;
+    lputv %l.6 %tmp.291;
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_46_4_for_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_46_4_for_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 54 4 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_54_4_if_stmt:
+    %tmp.293 = lgetv %increasing;
+    %tmp.294 = not %tmp.293;
+    bf %tmp.294 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_54_4_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_54_4_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_54_21_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 55 8 ]
+    %tmp.295 = 0;
+    lputv %incVar.1 %tmp.295;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_54_21_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_54_4_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_54_4_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 57 4 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_57_4_if_stmt:
+    %tmp.297 = lgetv %upstem;
+    %tmp.298 = not %tmp.297;
+    bf %tmp.298 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_57_4_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_57_4_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_57_17_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 58 8 ]
+    %tmp.299 = 0;
+    lputv %steVar.2 %tmp.299;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_57_17_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_57_4_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_57_4_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 61 4 ]
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_10_13_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_10_13_stop" ]
+    %xShift.7 = local;
+    %tmp.300 = 11;
+    %tmp.302 = lgetv %steVar.2;
+    %tmp.303 = mul %tmp.300 %tmp.302;
+    %tmp.304 = 2;
+    %tmp.306 = lgetv %steVar.2;
+    %tmp.307 = mul %tmp.304 %tmp.306;
+    %tmp.308 = 1;
+    %tmp.309 = sub %tmp.307 %tmp.308;
+    %tmp.311 = lgetv %incVar.1;
+    %tmp.312 = mul %tmp.309 %tmp.311;
+    %tmp.313 = sub %tmp.303 %tmp.312;
+    lputv %xShift.7 %tmp.313;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 62 4 ]
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_10_13_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_10_13_stop" ]
+    %yShift.8 = local;
+    %tmp.314 = 52;
+    %tmp.315 = 32;
+    %tmp.317 = lgetv %steVar.2;
+    %tmp.318 = mul %tmp.315 %tmp.317;
+    %tmp.319 = sub %tmp.314 %tmp.318;
+    lputv %yShift.8 %tmp.319;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 63 4 ]
+    for @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_63_4_for_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_63_4_for_incr @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_63_4_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_63_4_for_init:
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_63_4_for_begin" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_63_4_for_end" ]
+    %yDelta.9 = local;
+    %tmp.320 = 0;
+    lputv %yDelta.9 %tmp.320;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_63_4_for_test:
+    %tmp.322 = lgetv %yDelta.9;
+    %tmp.323 = 7;
+    %tmp.324 = lt %tmp.322 %tmp.323;
+    bf %tmp.324 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_63_4_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_63_4_for_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_63_47_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 64 8 ]
+    %tmp.325 = lgetv %dc;
+    %tmp.326 = getv function %tmp.325 :drawLine;
+    %tmp.328 = lgetv %xPosArray;
+    %tmp.330 = lgetv %i;
+    %tmp.331 = agetv %tmp.328 %tmp.330;
+    %tmp.333 = lgetv %xShift.7;
+    %tmp.334 = add %tmp.331 %tmp.333;
+    %tmp.336 = lgetv %beamPosArray;
+    %tmp.338 = lgetv %i;
+    %tmp.339 = agetv %tmp.336 %tmp.338;
+    %tmp.341 = lgetv %yShift.8;
+    %tmp.342 = add %tmp.339 %tmp.341;
+    %tmp.344 = lgetv %yDelta.9;
+    %tmp.345 = add %tmp.342 %tmp.344;
+    %tmp.347 = lgetv %xPosArray;
+    %tmp.349 = lgetv %j;
+    %tmp.350 = 1;
+    %tmp.351 = sub %tmp.349 %tmp.350;
+    %tmp.352 = agetv %tmp.347 %tmp.351;
+    %tmp.354 = lgetv %xShift.7;
+    %tmp.355 = add %tmp.352 %tmp.354;
+    %tmp.357 = lgetv %beamPosArray;
+    %tmp.359 = lgetv %j;
+    %tmp.360 = 1;
+    %tmp.361 = sub %tmp.359 %tmp.360;
+    %tmp.362 = agetv %tmp.357 %tmp.361;
+    %tmp.364 = lgetv %yShift.8;
+    %tmp.365 = add %tmp.362 %tmp.364;
+    %tmp.367 = lgetv %yDelta.9;
+    %tmp.368 = add %tmp.365 %tmp.367;
+    invoke %tmp.325 %tmp.326(%tmp.334, %tmp.345, %tmp.355, %tmp.368);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_63_47_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_63_4_for_incr:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 63 ]
+    %tmp.371 = lgetv %yDelta.9;
+    %tmp.372 = add %tmp.371 1;
+    lputv %yDelta.9 %tmp.372;
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_63_4_for_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_63_4_for_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 68 4 ]
+    %tmp.373 = 43;
+    %tmp.374 = 14;
+    %tmp.376 = lgetv %steVar.2;
+    %tmp.377 = mul %tmp.374 %tmp.376;
+    %tmp.378 = sub %tmp.373 %tmp.377;
+    lputv %yShift.8 %tmp.378;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 70 4 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_70_4_if_stmt:
+    %tmp.380 = lgetv %noteLengthArray;
+    %tmp.382 = lgetv %i;
+    %tmp.383 = agetv %tmp.380 %tmp.382;
+    %tmp.384 = 0.0625;
+    %tmp.385 = getv function %tmp.384 :toFloat;
+    %tmp.386 = invoke %tmp.384 %tmp.385();
+    %tmp.387 = eq %tmp.383 %tmp.386;
+    bf %tmp.387 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_70_4_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_70_4_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_70_48_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 71 8 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_71_8_if_stmt:
+    %tmp.389 = lgetv %noteLengthArray;
+    %tmp.391 = lgetv %i;
+    %tmp.392 = 1;
+    %tmp.393 = add %tmp.391 %tmp.392;
+    %tmp.394 = agetv %tmp.389 %tmp.393;
+    %tmp.395 = 0.0625;
+    %tmp.396 = getv function %tmp.395 :toFloat;
+    %tmp.397 = invoke %tmp.395 %tmp.396();
+    %tmp.398 = ne %tmp.394 %tmp.397;
+    bf %tmp.398 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_71_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_71_8_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_71_54_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 72 12 ]
+    for @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_72_12_for_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_72_12_for_incr @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_72_12_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_72_12_for_init:
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_72_12_for_begin" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_72_12_for_end" ]
+    %yDelta.10 = local;
+    %tmp.399 = 0;
+    lputv %yDelta.10 %tmp.399;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_72_12_for_test:
+    %tmp.401 = lgetv %yDelta.10;
+    %tmp.402 = 7;
+    %tmp.403 = lt %tmp.401 %tmp.402;
+    bf %tmp.403 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_72_12_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_72_12_for_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_72_55_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 73 16 ]
+    %tmp.404 = lgetv %dc;
+    %tmp.405 = getv function %tmp.404 :drawLine;
+    %tmp.407 = lgetv %xPosArray;
+    %tmp.409 = lgetv %i;
+    %tmp.410 = agetv %tmp.407 %tmp.409;
+    %tmp.412 = lgetv %xShift.7;
+    %tmp.413 = add %tmp.410 %tmp.412;
+    %tmp.415 = lgetv %beamPosArray;
+    %tmp.417 = lgetv %i;
+    %tmp.418 = agetv %tmp.415 %tmp.417;
+    %tmp.420 = lgetv %yShift.8;
+    %tmp.421 = add %tmp.418 %tmp.420;
+    %tmp.423 = lgetv %yDelta.10;
+    %tmp.424 = add %tmp.421 %tmp.423;
+    %tmp.426 = lgetv %xPosArray;
+    %tmp.428 = lgetv %i;
+    %tmp.429 = agetv %tmp.426 %tmp.428;
+    %tmp.431 = lgetv %xPosArray;
+    %tmp.433 = lgetv %i;
+    %tmp.434 = 1;
+    %tmp.435 = add %tmp.433 %tmp.434;
+    %tmp.436 = agetv %tmp.431 %tmp.435;
+    %tmp.437 = add %tmp.429 %tmp.436;
+    %tmp.438 = 2;
+    %tmp.439 = div %tmp.437 %tmp.438;
+    %tmp.441 = lgetv %xShift.7;
+    %tmp.442 = add %tmp.439 %tmp.441;
+    %tmp.444 = lgetv %beamPosArray;
+    %tmp.446 = lgetv %i;
+    %tmp.447 = agetv %tmp.444 %tmp.446;
+    %tmp.449 = lgetv %beamPosArray;
+    %tmp.451 = lgetv %i;
+    %tmp.452 = 1;
+    %tmp.453 = add %tmp.451 %tmp.452;
+    %tmp.454 = agetv %tmp.449 %tmp.453;
+    %tmp.455 = add %tmp.447 %tmp.454;
+    %tmp.456 = 2;
+    %tmp.457 = div %tmp.455 %tmp.456;
+    %tmp.459 = lgetv %yShift.8;
+    %tmp.460 = add %tmp.457 %tmp.459;
+    %tmp.462 = lgetv %yDelta.10;
+    %tmp.463 = add %tmp.460 %tmp.462;
+    invoke %tmp.404 %tmp.405(%tmp.413, %tmp.424, %tmp.442, %tmp.463);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_72_55_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_72_12_for_incr:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 72 ]
+    %tmp.466 = lgetv %yDelta.10;
+    %tmp.467 = add %tmp.466 1;
+    lputv %yDelta.10 %tmp.467;
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_72_12_for_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_72_12_for_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_71_54_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_71_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_71_8_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_70_48_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_70_4_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_70_4_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 80 4 ]
+    for @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_80_4_for_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_80_4_for_incr @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_80_4_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_80_4_for_init:
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_80_4_for_begin" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_80_4_for_end" ]
+    %l.11 = local;
+    %tmp.469 = lgetv %i;
+    %tmp.470 = 1;
+    %tmp.471 = add %tmp.469 %tmp.470;
+    lputv %l.11 %tmp.471;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_80_4_for_test:
+    %tmp.473 = lgetv %l.11;
+    %tmp.475 = lgetv %j;
+    %tmp.476 = 2;
+    %tmp.477 = sub %tmp.475 %tmp.476;
+    %tmp.478 = lte %tmp.473 %tmp.477;
+    bf %tmp.478 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_80_4_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_80_4_for_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_80_37_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 81 8 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_81_8_if_stmt:
+    %tmp.480 = lgetv %noteLengthArray;
+    %tmp.482 = lgetv %l.11;
+    %tmp.483 = agetv %tmp.480 %tmp.482;
+    %tmp.484 = 0.0625;
+    %tmp.485 = getv function %tmp.484 :toFloat;
+    %tmp.486 = invoke %tmp.484 %tmp.485();
+    %tmp.487 = eq %tmp.483 %tmp.486;
+    bf %tmp.487 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_81_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_81_8_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_81_52_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 82 12 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_82_12_if_stmt:
+    %tmp.489 = lgetv %noteLengthArray;
+    %tmp.491 = lgetv %l.11;
+    %tmp.492 = 1;
+    %tmp.493 = sub %tmp.491 %tmp.492;
+    %tmp.494 = agetv %tmp.489 %tmp.493;
+    %tmp.495 = 0.0625;
+    %tmp.496 = getv function %tmp.495 :toFloat;
+    %tmp.497 = invoke %tmp.495 %tmp.496();
+    %tmp.498 = eq %tmp.494 %tmp.497;
+    bf %tmp.498 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_82_12_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_82_12_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_82_58_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 83 16 ]
+    for @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_83_16_for_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_83_16_for_incr @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_83_16_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_83_16_for_init:
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_83_16_for_begin" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_83_16_for_end" ]
+    %yDelta.12 = local;
+    %tmp.499 = 0;
+    lputv %yDelta.12 %tmp.499;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_83_16_for_test:
+    %tmp.501 = lgetv %yDelta.12;
+    %tmp.502 = 7;
+    %tmp.503 = lt %tmp.501 %tmp.502;
+    bf %tmp.503 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_83_16_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_83_16_for_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_83_59_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 84 20 ]
+    %tmp.504 = lgetv %dc;
+    %tmp.505 = getv function %tmp.504 :drawLine;
+    %tmp.507 = lgetv %xPosArray;
+    %tmp.509 = lgetv %l.11;
+    %tmp.510 = 1;
+    %tmp.511 = sub %tmp.509 %tmp.510;
+    %tmp.512 = agetv %tmp.507 %tmp.511;
+    %tmp.514 = lgetv %xShift.7;
+    %tmp.515 = add %tmp.512 %tmp.514;
+    %tmp.517 = lgetv %beamPosArray;
+    %tmp.519 = lgetv %l.11;
+    %tmp.520 = 1;
+    %tmp.521 = sub %tmp.519 %tmp.520;
+    %tmp.522 = agetv %tmp.517 %tmp.521;
+    %tmp.524 = lgetv %yShift.8;
+    %tmp.525 = add %tmp.522 %tmp.524;
+    %tmp.527 = lgetv %yDelta.12;
+    %tmp.528 = add %tmp.525 %tmp.527;
+    %tmp.530 = lgetv %xPosArray;
+    %tmp.532 = lgetv %l.11;
+    %tmp.533 = agetv %tmp.530 %tmp.532;
+    %tmp.535 = lgetv %xShift.7;
+    %tmp.536 = add %tmp.533 %tmp.535;
+    %tmp.538 = lgetv %beamPosArray;
+    %tmp.540 = lgetv %l.11;
+    %tmp.541 = agetv %tmp.538 %tmp.540;
+    %tmp.543 = lgetv %yShift.8;
+    %tmp.544 = add %tmp.541 %tmp.543;
+    %tmp.546 = lgetv %yDelta.12;
+    %tmp.547 = add %tmp.544 %tmp.546;
+    invoke %tmp.504 %tmp.505(%tmp.515, %tmp.528, %tmp.536, %tmp.547);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_83_59_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_83_16_for_incr:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 83 ]
+    %tmp.550 = lgetv %yDelta.12;
+    %tmp.551 = add %tmp.550 1;
+    lputv %yDelta.12 %tmp.551;
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_83_16_for_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_83_16_for_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_82_58_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_82_12_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_82_12_if_false:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_87_19_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 88 16 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_88_16_if_stmt:
+    %tmp.553 = lgetv %noteLengthArray;
+    %tmp.555 = lgetv %l.11;
+    %tmp.556 = 1;
+    %tmp.557 = add %tmp.555 %tmp.556;
+    %tmp.558 = agetv %tmp.553 %tmp.557;
+    %tmp.559 = 0.0625;
+    %tmp.560 = getv function %tmp.559 :toFloat;
+    %tmp.561 = invoke %tmp.559 %tmp.560();
+    %tmp.562 = ne %tmp.558 %tmp.561;
+    bf %tmp.562 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_88_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_88_16_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_88_62_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 89 20 ]
+    for @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_89_20_for_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_89_20_for_incr @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_89_20_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_89_20_for_init:
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_89_20_for_begin" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_89_20_for_end" ]
+    %yDelta.13 = local;
+    %tmp.563 = 0;
+    lputv %yDelta.13 %tmp.563;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_89_20_for_test:
+    %tmp.565 = lgetv %yDelta.13;
+    %tmp.566 = 7;
+    %tmp.567 = lt %tmp.565 %tmp.566;
+    bf %tmp.567 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_89_20_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_89_20_for_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_89_63_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 90 24 ]
+    %tmp.568 = lgetv %dc;
+    %tmp.569 = getv function %tmp.568 :drawLine;
+    %tmp.571 = lgetv %xPosArray;
+    %tmp.573 = lgetv %l.11;
+    %tmp.574 = 1;
+    %tmp.575 = sub %tmp.573 %tmp.574;
+    %tmp.576 = agetv %tmp.571 %tmp.575;
+    %tmp.578 = lgetv %xPosArray;
+    %tmp.580 = lgetv %l.11;
+    %tmp.581 = agetv %tmp.578 %tmp.580;
+    %tmp.582 = add %tmp.576 %tmp.581;
+    %tmp.583 = 2;
+    %tmp.584 = div %tmp.582 %tmp.583;
+    %tmp.586 = lgetv %xShift.7;
+    %tmp.587 = add %tmp.584 %tmp.586;
+    %tmp.589 = lgetv %beamPosArray;
+    %tmp.591 = lgetv %l.11;
+    %tmp.592 = 1;
+    %tmp.593 = sub %tmp.591 %tmp.592;
+    %tmp.594 = agetv %tmp.589 %tmp.593;
+    %tmp.596 = lgetv %beamPosArray;
+    %tmp.598 = lgetv %l.11;
+    %tmp.599 = agetv %tmp.596 %tmp.598;
+    %tmp.600 = add %tmp.594 %tmp.599;
+    %tmp.601 = 2;
+    %tmp.602 = div %tmp.600 %tmp.601;
+    %tmp.604 = lgetv %yShift.8;
+    %tmp.605 = add %tmp.602 %tmp.604;
+    %tmp.607 = lgetv %yDelta.13;
+    %tmp.608 = add %tmp.605 %tmp.607;
+    %tmp.610 = lgetv %xPosArray;
+    %tmp.612 = lgetv %l.11;
+    %tmp.613 = agetv %tmp.610 %tmp.612;
+    %tmp.615 = lgetv %xShift.7;
+    %tmp.616 = add %tmp.613 %tmp.615;
+    %tmp.618 = lgetv %beamPosArray;
+    %tmp.620 = lgetv %l.11;
+    %tmp.621 = agetv %tmp.618 %tmp.620;
+    %tmp.623 = lgetv %yShift.8;
+    %tmp.624 = add %tmp.621 %tmp.623;
+    %tmp.626 = lgetv %yDelta.13;
+    %tmp.627 = add %tmp.624 %tmp.626;
+    invoke %tmp.568 %tmp.569(%tmp.587, %tmp.608, %tmp.616, %tmp.627);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_89_63_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_89_20_for_incr:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 89 ]
+    %tmp.630 = lgetv %yDelta.13;
+    %tmp.631 = add %tmp.630 1;
+    lputv %yDelta.13 %tmp.631;
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_89_20_for_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_89_20_for_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_88_62_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_88_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_88_16_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_87_19_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_82_12_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_81_52_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_81_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_81_8_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_80_37_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_80_4_for_incr:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 80 ]
+    %tmp.634 = lgetv %l.11;
+    %tmp.635 = add %tmp.634 1;
+    lputv %l.11 %tmp.635;
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_80_4_for_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_80_4_for_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 99 4 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_99_4_if_stmt:
+    %tmp.637 = lgetv %noteLengthArray;
+    %tmp.639 = lgetv %j;
+    %tmp.640 = 1;
+    %tmp.641 = sub %tmp.639 %tmp.640;
+    %tmp.642 = agetv %tmp.637 %tmp.641;
+    %tmp.643 = 0.0625;
+    %tmp.644 = getv function %tmp.643 :toFloat;
+    %tmp.645 = invoke %tmp.643 %tmp.644();
+    %tmp.646 = eq %tmp.642 %tmp.645;
+    bf %tmp.646 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_99_4_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_99_4_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_99_50_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 100 8 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_100_8_if_stmt:
+    %tmp.648 = lgetv %noteLengthArray;
+    %tmp.650 = lgetv %j;
+    %tmp.651 = 2;
+    %tmp.652 = sub %tmp.650 %tmp.651;
+    %tmp.653 = agetv %tmp.648 %tmp.652;
+    %tmp.654 = 0.0625;
+    %tmp.655 = getv function %tmp.654 :toFloat;
+    %tmp.656 = invoke %tmp.654 %tmp.655();
+    %tmp.657 = eq %tmp.653 %tmp.656;
+    bf %tmp.657 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_100_8_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_100_8_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_100_54_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 101 12 ]
+    for @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_101_12_for_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_101_12_for_incr @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_101_12_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_101_12_for_init:
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_101_12_for_begin" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_101_12_for_end" ]
+    %yDelta.14 = local;
+    %tmp.658 = 0;
+    lputv %yDelta.14 %tmp.658;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_101_12_for_test:
+    %tmp.660 = lgetv %yDelta.14;
+    %tmp.661 = 7;
+    %tmp.662 = lt %tmp.660 %tmp.661;
+    bf %tmp.662 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_101_12_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_101_12_for_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_101_55_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 102 16 ]
+    %tmp.663 = lgetv %dc;
+    %tmp.664 = getv function %tmp.663 :drawLine;
+    %tmp.666 = lgetv %xPosArray;
+    %tmp.668 = lgetv %j;
+    %tmp.669 = 2;
+    %tmp.670 = sub %tmp.668 %tmp.669;
+    %tmp.671 = agetv %tmp.666 %tmp.670;
+    %tmp.673 = lgetv %xShift.7;
+    %tmp.674 = add %tmp.671 %tmp.673;
+    %tmp.676 = lgetv %beamPosArray;
+    %tmp.678 = lgetv %j;
+    %tmp.679 = 2;
+    %tmp.680 = sub %tmp.678 %tmp.679;
+    %tmp.681 = agetv %tmp.676 %tmp.680;
+    %tmp.683 = lgetv %yShift.8;
+    %tmp.684 = add %tmp.681 %tmp.683;
+    %tmp.686 = lgetv %yDelta.14;
+    %tmp.687 = add %tmp.684 %tmp.686;
+    %tmp.689 = lgetv %xPosArray;
+    %tmp.691 = lgetv %j;
+    %tmp.692 = 1;
+    %tmp.693 = sub %tmp.691 %tmp.692;
+    %tmp.694 = agetv %tmp.689 %tmp.693;
+    %tmp.696 = lgetv %xShift.7;
+    %tmp.697 = add %tmp.694 %tmp.696;
+    %tmp.699 = lgetv %beamPosArray;
+    %tmp.701 = lgetv %j;
+    %tmp.702 = 1;
+    %tmp.703 = sub %tmp.701 %tmp.702;
+    %tmp.704 = agetv %tmp.699 %tmp.703;
+    %tmp.706 = lgetv %yShift.8;
+    %tmp.707 = add %tmp.704 %tmp.706;
+    %tmp.709 = lgetv %yDelta.14;
+    %tmp.710 = add %tmp.707 %tmp.709;
+    invoke %tmp.663 %tmp.664(%tmp.674, %tmp.687, %tmp.697, %tmp.710);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_101_55_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_101_12_for_incr:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 101 ]
+    %tmp.713 = lgetv %yDelta.14;
+    %tmp.714 = add %tmp.713 1;
+    lputv %yDelta.14 %tmp.714;
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_101_12_for_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_101_12_for_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_100_54_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_100_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_100_8_if_false:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_106_15_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 107 12 ]
+    for @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_107_12_for_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_107_12_for_incr @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_107_12_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_107_12_for_init:
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_107_12_for_begin" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_107_12_for_end" ]
+    %yDelta.15 = local;
+    %tmp.715 = 0;
+    lputv %yDelta.15 %tmp.715;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_107_12_for_test:
+    %tmp.717 = lgetv %yDelta.15;
+    %tmp.718 = 7;
+    %tmp.719 = lt %tmp.717 %tmp.718;
+    bf %tmp.719 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_107_12_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_107_12_for_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_107_55_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 108 16 ]
+    %tmp.720 = lgetv %dc;
+    %tmp.721 = getv function %tmp.720 :drawLine;
+    %tmp.723 = lgetv %xPosArray;
+    %tmp.725 = lgetv %j;
+    %tmp.726 = 2;
+    %tmp.727 = sub %tmp.725 %tmp.726;
+    %tmp.728 = agetv %tmp.723 %tmp.727;
+    %tmp.730 = lgetv %xPosArray;
+    %tmp.732 = lgetv %j;
+    %tmp.733 = 1;
+    %tmp.734 = sub %tmp.732 %tmp.733;
+    %tmp.735 = agetv %tmp.730 %tmp.734;
+    %tmp.736 = add %tmp.728 %tmp.735;
+    %tmp.737 = 2;
+    %tmp.738 = div %tmp.736 %tmp.737;
+    %tmp.740 = lgetv %xShift.7;
+    %tmp.741 = add %tmp.738 %tmp.740;
+    %tmp.743 = lgetv %beamPosArray;
+    %tmp.745 = lgetv %j;
+    %tmp.746 = 2;
+    %tmp.747 = sub %tmp.745 %tmp.746;
+    %tmp.748 = agetv %tmp.743 %tmp.747;
+    %tmp.750 = lgetv %beamPosArray;
+    %tmp.752 = lgetv %j;
+    %tmp.753 = 1;
+    %tmp.754 = sub %tmp.752 %tmp.753;
+    %tmp.755 = agetv %tmp.750 %tmp.754;
+    %tmp.756 = add %tmp.748 %tmp.755;
+    %tmp.757 = 2;
+    %tmp.758 = div %tmp.756 %tmp.757;
+    %tmp.760 = lgetv %yShift.8;
+    %tmp.761 = add %tmp.758 %tmp.760;
+    %tmp.763 = lgetv %yDelta.15;
+    %tmp.764 = add %tmp.761 %tmp.763;
+    %tmp.766 = lgetv %xPosArray;
+    %tmp.768 = lgetv %j;
+    %tmp.769 = 1;
+    %tmp.770 = sub %tmp.768 %tmp.769;
+    %tmp.771 = agetv %tmp.766 %tmp.770;
+    %tmp.773 = lgetv %xShift.7;
+    %tmp.774 = add %tmp.771 %tmp.773;
+    %tmp.776 = lgetv %beamPosArray;
+    %tmp.778 = lgetv %j;
+    %tmp.779 = 1;
+    %tmp.780 = sub %tmp.778 %tmp.779;
+    %tmp.781 = agetv %tmp.776 %tmp.780;
+    %tmp.783 = lgetv %yShift.8;
+    %tmp.784 = add %tmp.781 %tmp.783;
+    %tmp.786 = lgetv %yDelta.15;
+    %tmp.787 = add %tmp.784 %tmp.786;
+    invoke %tmp.720 %tmp.721(%tmp.741, %tmp.764, %tmp.774, %tmp.787);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_107_55_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_107_12_for_incr:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 107 ]
+    %tmp.790 = lgetv %yDelta.15;
+    %tmp.791 = add %tmp.790 1;
+    lputv %yDelta.15 %tmp.791;
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_107_12_for_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_107_12_for_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_106_15_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_100_8_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_99_50_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_99_4_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_99_4_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc" 114 4 ]
+    %tmp.792 = true;
+    ret %tmp.792;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_semiquaverBeams_mc_10_13_stop:
+}
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\semiquaverBeams.mc"; @line = 1; ]
+<init> {
+}

@@ -1,0 +1,661 @@
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc"; @line = 1; ]
+import Toybox.Lang;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc"; @line = 2; ]
+import Toybox.Graphics;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc"; @line = 3; ]
+import Toybox.WatchUi;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc"; @line = 4; ]
+using Rez.Drawables as :Draw;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc"; @line = 7; ]
+function beamsHor(stemPosArray as Array<Number>, i as Number, j as Number, xPosArray as Array<Number>, noteLengthArray as Array<Float>, dc as Dc, upstem as Boolean) as Boolean {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_10_13_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 12 4 ]
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_10_13_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_10_13_stop" ]
+    %steVar.1 = local;
+    %tmp.1 = 1;
+    lputv %steVar.1 %tmp.1;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 13 4 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_13_4_if_stmt:
+    %tmp.3 = lgetv %upstem;
+    %tmp.4 = not %tmp.3;
+    bf %tmp.4 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_13_4_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_13_4_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_13_17_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 14 8 ]
+    %tmp.5 = 1;
+    %tmp.6 = sub 0 %tmp.5;
+    lputv %steVar.1 %tmp.6;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_13_17_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_13_4_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_13_4_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 18 4 ]
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_10_13_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_10_13_stop" ]
+    %stemPosExt.2 = local;
+    %tmp.8 = lgetv %stemPosArray;
+    %tmp.10 = lgetv %i;
+    %tmp.11 = agetv %tmp.8 %tmp.10;
+    lputv %stemPosExt.2 %tmp.11;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 19 4 ]
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_10_13_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_10_13_stop" ]
+    %l.3 = local;
+    %tmp.13 = lgetv %i;
+    %tmp.14 = 1;
+    %tmp.15 = add %tmp.13 %tmp.14;
+    lputv %l.3 %tmp.15;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 20 4 ]
+    while @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_20_4_while_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_20_4_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_20_4_while_test:
+    %tmp.17 = lgetv %l.3;
+    %tmp.19 = lgetv %j;
+    %tmp.20 = lt %tmp.17 %tmp.19;
+    bf %tmp.20 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_20_4_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_20_4_while_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_20_18_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 21 8 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_21_8_if_stmt:
+    %tmp.22 = lgetv %steVar.1;
+    %tmp.24 = lgetv %stemPosArray;
+    %tmp.26 = lgetv %l.3;
+    %tmp.27 = agetv %tmp.24 %tmp.26;
+    %tmp.28 = mul %tmp.22 %tmp.27;
+    %tmp.30 = lgetv %steVar.1;
+    %tmp.32 = lgetv %stemPosExt.2;
+    %tmp.33 = mul %tmp.30 %tmp.32;
+    %tmp.34 = lt %tmp.28 %tmp.33;
+    bf %tmp.34 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_21_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_21_8_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_21_60_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 22 12 ]
+    %tmp.36 = lgetv %stemPosArray;
+    %tmp.38 = lgetv %l.3;
+    %tmp.39 = agetv %tmp.36 %tmp.38;
+    lputv %stemPosExt.2 %tmp.39;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_21_60_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_21_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_21_8_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 24 8 ]
+    %tmp.42 = lgetv %l.3;
+    %tmp.43 = add %tmp.42 1;
+    lputv %l.3 %tmp.43;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_20_18_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_20_4_while_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_20_4_while_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 28 4 ]
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_10_13_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_10_13_stop" ]
+    %xShift.4 = local;
+    %tmp.44 = 5;
+    %tmp.45 = 5;
+    %tmp.47 = lgetv %steVar.1;
+    %tmp.48 = mul %tmp.45 %tmp.47;
+    %tmp.49 = add %tmp.44 %tmp.48;
+    lputv %xShift.4 %tmp.49;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 29 4 ]
+    %tmp.51 = lgetv %i;
+    lputv %l.3 %tmp.51;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 30 4 ]
+    while @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_30_4_while_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_30_4_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_30_4_while_test:
+    %tmp.53 = lgetv %l.3;
+    %tmp.55 = lgetv %j;
+    %tmp.56 = lt %tmp.53 %tmp.55;
+    bf %tmp.56 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_30_4_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_30_4_while_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_30_18_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 31 8 ]
+    %tmp.57 = lgetv %dc;
+    %tmp.58 = getv function %tmp.57 :drawBitmap;
+    %tmp.60 = lgetv %xPosArray;
+    %tmp.62 = lgetv %l.3;
+    %tmp.63 = agetv %tmp.60 %tmp.62;
+    %tmp.65 = lgetv %xShift.4;
+    %tmp.66 = add %tmp.63 %tmp.65;
+    %tmp.68 = lgetv %stemPosExt.2;
+    %tmp.69 = 20;
+    %tmp.70 = add %tmp.68 %tmp.69;
+    %tmp.71 = getm $.Toybox.WatchUi;
+    %tmp.72 = getv function %tmp.71 :loadResource;
+    %tmp.73 = getm $.Rez.Drawables;
+    %tmp.74 = getv %tmp.73 :Stem;
+    %tmp.75 = invoke %tmp.71 %tmp.72(%tmp.74);
+    %tmp.76 = as %tmp.75 Graphics.BitmapType;
+    invoke %tmp.57 %tmp.58(%tmp.66, %tmp.70, %tmp.76);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 32 8 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_32_8_if_stmt:
+    %tmp.78 = lgetv %steVar.1;
+    %tmp.80 = lgetv %stemPosArray;
+    %tmp.82 = lgetv %l.3;
+    %tmp.83 = agetv %tmp.80 %tmp.82;
+    %tmp.85 = lgetv %stemPosExt.2;
+    %tmp.86 = sub %tmp.83 %tmp.85;
+    %tmp.87 = mul %tmp.78 %tmp.86;
+    %tmp.88 = 39;
+    %tmp.89 = gt %tmp.87 %tmp.88;
+    bf %tmp.89 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_32_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_32_8_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_32_58_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 33 12 ]
+    %tmp.90 = lgetv %dc;
+    %tmp.91 = getv function %tmp.90 :drawBitmap;
+    %tmp.93 = lgetv %xPosArray;
+    %tmp.95 = lgetv %l.3;
+    %tmp.96 = agetv %tmp.93 %tmp.95;
+    %tmp.98 = lgetv %xShift.4;
+    %tmp.99 = add %tmp.96 %tmp.98;
+    %tmp.101 = lgetv %stemPosExt.2;
+    %tmp.102 = 20;
+    %tmp.103 = add %tmp.101 %tmp.102;
+    %tmp.104 = 39;
+    %tmp.106 = lgetv %steVar.1;
+    %tmp.107 = mul %tmp.104 %tmp.106;
+    %tmp.108 = add %tmp.103 %tmp.107;
+    %tmp.109 = getm $.Toybox.WatchUi;
+    %tmp.110 = getv function %tmp.109 :loadResource;
+    %tmp.111 = getm $.Rez.Drawables;
+    %tmp.112 = getv %tmp.111 :Stem;
+    %tmp.113 = invoke %tmp.109 %tmp.110(%tmp.112);
+    %tmp.114 = as %tmp.113 Graphics.BitmapType;
+    invoke %tmp.90 %tmp.91(%tmp.99, %tmp.108, %tmp.114);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_32_58_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_32_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_32_8_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 35 8 ]
+    %tmp.117 = lgetv %l.3;
+    %tmp.118 = add %tmp.117 1;
+    lputv %l.3 %tmp.118;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_30_18_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_30_4_while_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_30_4_while_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 41 4 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_41_4_if_stmt:
+    %tmp.120 = lgetv %upstem;
+    %tmp.121 = not %tmp.120;
+    bf %tmp.121 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_41_4_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_41_4_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_41_17_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 42 8 ]
+    %tmp.122 = 0;
+    lputv %steVar.1 %tmp.122;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_41_17_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_41_4_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_41_4_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 44 4 ]
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_10_13_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_10_13_stop" ]
+    %yShift.5 = local;
+    %tmp.123 = 52;
+    %tmp.124 = 32;
+    %tmp.126 = lgetv %steVar.1;
+    %tmp.127 = mul %tmp.124 %tmp.126;
+    %tmp.128 = sub %tmp.123 %tmp.127;
+    lputv %yShift.5 %tmp.128;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 45 4 ]
+    for @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_45_4_for_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_45_4_for_incr @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_45_4_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_45_4_for_init:
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_45_4_for_begin" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_45_4_for_end" ]
+    %yDelta.6 = local;
+    %tmp.129 = 0;
+    lputv %yDelta.6 %tmp.129;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_45_4_for_test:
+    %tmp.131 = lgetv %yDelta.6;
+    %tmp.132 = 7;
+    %tmp.133 = lt %tmp.131 %tmp.132;
+    bf %tmp.133 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_45_4_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_45_4_for_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_45_47_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 46 8 ]
+    %tmp.134 = lgetv %dc;
+    %tmp.135 = getv function %tmp.134 :drawLine;
+    %tmp.137 = lgetv %xPosArray;
+    %tmp.139 = lgetv %i;
+    %tmp.140 = agetv %tmp.137 %tmp.139;
+    %tmp.142 = lgetv %xShift.4;
+    %tmp.143 = add %tmp.140 %tmp.142;
+    %tmp.145 = lgetv %stemPosExt.2;
+    %tmp.147 = lgetv %yShift.5;
+    %tmp.148 = add %tmp.145 %tmp.147;
+    %tmp.150 = lgetv %yDelta.6;
+    %tmp.151 = add %tmp.148 %tmp.150;
+    %tmp.153 = lgetv %xPosArray;
+    %tmp.155 = lgetv %j;
+    %tmp.156 = 1;
+    %tmp.157 = sub %tmp.155 %tmp.156;
+    %tmp.158 = agetv %tmp.153 %tmp.157;
+    %tmp.160 = lgetv %xShift.4;
+    %tmp.161 = add %tmp.158 %tmp.160;
+    %tmp.163 = lgetv %stemPosExt.2;
+    %tmp.165 = lgetv %yShift.5;
+    %tmp.166 = add %tmp.163 %tmp.165;
+    %tmp.168 = lgetv %yDelta.6;
+    %tmp.169 = add %tmp.166 %tmp.168;
+    invoke %tmp.134 %tmp.135(%tmp.143, %tmp.151, %tmp.161, %tmp.169);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_45_47_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_45_4_for_incr:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 45 ]
+    %tmp.172 = lgetv %yDelta.6;
+    %tmp.173 = add %tmp.172 1;
+    lputv %yDelta.6 %tmp.173;
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_45_4_for_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_45_4_for_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 50 5 ]
+    %tmp.174 = 43;
+    %tmp.175 = 14;
+    %tmp.177 = lgetv %steVar.1;
+    %tmp.178 = mul %tmp.175 %tmp.177;
+    %tmp.179 = sub %tmp.174 %tmp.178;
+    lputv %yShift.5 %tmp.179;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 52 4 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_52_4_if_stmt:
+    %tmp.181 = lgetv %noteLengthArray;
+    %tmp.183 = lgetv %i;
+    %tmp.184 = agetv %tmp.181 %tmp.183;
+    %tmp.185 = 0.0625;
+    %tmp.186 = getv function %tmp.185 :toFloat;
+    %tmp.187 = invoke %tmp.185 %tmp.186();
+    %tmp.188 = eq %tmp.184 %tmp.187;
+    bf %tmp.188 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_52_4_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_52_4_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_52_48_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 53 8 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_53_8_if_stmt:
+    %tmp.190 = lgetv %noteLengthArray;
+    %tmp.192 = lgetv %i;
+    %tmp.193 = 1;
+    %tmp.194 = add %tmp.192 %tmp.193;
+    %tmp.195 = agetv %tmp.190 %tmp.194;
+    %tmp.196 = 0.0625;
+    %tmp.197 = getv function %tmp.196 :toFloat;
+    %tmp.198 = invoke %tmp.196 %tmp.197();
+    %tmp.199 = ne %tmp.195 %tmp.198;
+    bf %tmp.199 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_53_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_53_8_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_53_54_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 54 12 ]
+    for @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_54_12_for_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_54_12_for_incr @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_54_12_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_54_12_for_init:
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_54_12_for_begin" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_54_12_for_end" ]
+    %yDelta.7 = local;
+    %tmp.200 = 0;
+    lputv %yDelta.7 %tmp.200;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_54_12_for_test:
+    %tmp.202 = lgetv %yDelta.7;
+    %tmp.203 = 7;
+    %tmp.204 = lt %tmp.202 %tmp.203;
+    bf %tmp.204 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_54_12_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_54_12_for_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_54_55_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 55 16 ]
+    %tmp.205 = lgetv %dc;
+    %tmp.206 = getv function %tmp.205 :drawLine;
+    %tmp.208 = lgetv %xPosArray;
+    %tmp.210 = lgetv %i;
+    %tmp.211 = agetv %tmp.208 %tmp.210;
+    %tmp.213 = lgetv %xShift.4;
+    %tmp.214 = add %tmp.211 %tmp.213;
+    %tmp.216 = lgetv %stemPosExt.2;
+    %tmp.218 = lgetv %yShift.5;
+    %tmp.219 = add %tmp.216 %tmp.218;
+    %tmp.221 = lgetv %yDelta.7;
+    %tmp.222 = add %tmp.219 %tmp.221;
+    %tmp.224 = lgetv %xPosArray;
+    %tmp.226 = lgetv %i;
+    %tmp.227 = agetv %tmp.224 %tmp.226;
+    %tmp.229 = lgetv %xPosArray;
+    %tmp.231 = lgetv %i;
+    %tmp.232 = 1;
+    %tmp.233 = add %tmp.231 %tmp.232;
+    %tmp.234 = agetv %tmp.229 %tmp.233;
+    %tmp.235 = add %tmp.227 %tmp.234;
+    %tmp.236 = 2;
+    %tmp.237 = div %tmp.235 %tmp.236;
+    %tmp.239 = lgetv %xShift.4;
+    %tmp.240 = add %tmp.237 %tmp.239;
+    %tmp.242 = lgetv %stemPosExt.2;
+    %tmp.244 = lgetv %yShift.5;
+    %tmp.245 = add %tmp.242 %tmp.244;
+    %tmp.247 = lgetv %yDelta.7;
+    %tmp.248 = add %tmp.245 %tmp.247;
+    invoke %tmp.205 %tmp.206(%tmp.214, %tmp.222, %tmp.240, %tmp.248);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_54_55_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_54_12_for_incr:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 54 ]
+    %tmp.251 = lgetv %yDelta.7;
+    %tmp.252 = add %tmp.251 1;
+    lputv %yDelta.7 %tmp.252;
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_54_12_for_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_54_12_for_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_53_54_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_53_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_53_8_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_52_48_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_52_4_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_52_4_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 63 4 ]
+    for @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_63_4_for_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_63_4_for_incr @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_63_4_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_63_4_for_init:
+    %tmp.254 = lgetv %i;
+    %tmp.255 = 1;
+    %tmp.256 = add %tmp.254 %tmp.255;
+    lputv %l.3 %tmp.256;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_63_4_for_test:
+    %tmp.258 = lgetv %l.3;
+    %tmp.260 = lgetv %j;
+    %tmp.261 = 2;
+    %tmp.262 = sub %tmp.260 %tmp.261;
+    %tmp.263 = lte %tmp.258 %tmp.262;
+    bf %tmp.263 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_63_4_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_63_4_for_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_63_33_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 64 8 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_64_8_if_stmt:
+    %tmp.265 = lgetv %noteLengthArray;
+    %tmp.267 = lgetv %l.3;
+    %tmp.268 = agetv %tmp.265 %tmp.267;
+    %tmp.269 = 0.0625;
+    %tmp.270 = getv function %tmp.269 :toFloat;
+    %tmp.271 = invoke %tmp.269 %tmp.270();
+    %tmp.272 = eq %tmp.268 %tmp.271;
+    bf %tmp.272 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_64_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_64_8_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_64_52_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 65 12 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_65_12_if_stmt:
+    %tmp.274 = lgetv %noteLengthArray;
+    %tmp.276 = lgetv %l.3;
+    %tmp.277 = 1;
+    %tmp.278 = sub %tmp.276 %tmp.277;
+    %tmp.279 = agetv %tmp.274 %tmp.278;
+    %tmp.280 = 0.0625;
+    %tmp.281 = getv function %tmp.280 :toFloat;
+    %tmp.282 = invoke %tmp.280 %tmp.281();
+    %tmp.283 = eq %tmp.279 %tmp.282;
+    bf %tmp.283 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_65_12_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_65_12_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_65_58_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 66 16 ]
+    for @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_66_16_for_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_66_16_for_incr @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_66_16_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_66_16_for_init:
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_66_16_for_begin" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_66_16_for_end" ]
+    %yDelta.8 = local;
+    %tmp.284 = 0;
+    lputv %yDelta.8 %tmp.284;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_66_16_for_test:
+    %tmp.286 = lgetv %yDelta.8;
+    %tmp.287 = 7;
+    %tmp.288 = lt %tmp.286 %tmp.287;
+    bf %tmp.288 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_66_16_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_66_16_for_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_66_59_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 67 20 ]
+    %tmp.289 = lgetv %dc;
+    %tmp.290 = getv function %tmp.289 :drawLine;
+    %tmp.292 = lgetv %xPosArray;
+    %tmp.294 = lgetv %l.3;
+    %tmp.295 = 1;
+    %tmp.296 = sub %tmp.294 %tmp.295;
+    %tmp.297 = agetv %tmp.292 %tmp.296;
+    %tmp.299 = lgetv %xShift.4;
+    %tmp.300 = add %tmp.297 %tmp.299;
+    %tmp.302 = lgetv %stemPosExt.2;
+    %tmp.304 = lgetv %yShift.5;
+    %tmp.305 = add %tmp.302 %tmp.304;
+    %tmp.307 = lgetv %yDelta.8;
+    %tmp.308 = add %tmp.305 %tmp.307;
+    %tmp.310 = lgetv %xPosArray;
+    %tmp.312 = lgetv %l.3;
+    %tmp.313 = agetv %tmp.310 %tmp.312;
+    %tmp.315 = lgetv %xShift.4;
+    %tmp.316 = add %tmp.313 %tmp.315;
+    %tmp.318 = lgetv %stemPosExt.2;
+    %tmp.320 = lgetv %yShift.5;
+    %tmp.321 = add %tmp.318 %tmp.320;
+    %tmp.323 = lgetv %yDelta.8;
+    %tmp.324 = add %tmp.321 %tmp.323;
+    invoke %tmp.289 %tmp.290(%tmp.300, %tmp.308, %tmp.316, %tmp.324);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_66_59_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_66_16_for_incr:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 66 ]
+    %tmp.327 = lgetv %yDelta.8;
+    %tmp.328 = add %tmp.327 1;
+    lputv %yDelta.8 %tmp.328;
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_66_16_for_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_66_16_for_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_65_58_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_65_12_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_65_12_if_false:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_70_19_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 71 16 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_71_16_if_stmt:
+    %tmp.330 = lgetv %noteLengthArray;
+    %tmp.332 = lgetv %l.3;
+    %tmp.333 = 1;
+    %tmp.334 = add %tmp.332 %tmp.333;
+    %tmp.335 = agetv %tmp.330 %tmp.334;
+    %tmp.336 = 0.0625;
+    %tmp.337 = getv function %tmp.336 :toFloat;
+    %tmp.338 = invoke %tmp.336 %tmp.337();
+    %tmp.339 = ne %tmp.335 %tmp.338;
+    bf %tmp.339 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_71_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_71_16_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_71_62_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 72 20 ]
+    for @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_72_20_for_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_72_20_for_incr @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_72_20_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_72_20_for_init:
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_72_20_for_begin" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_72_20_for_end" ]
+    %yDelta.9 = local;
+    %tmp.340 = 0;
+    lputv %yDelta.9 %tmp.340;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_72_20_for_test:
+    %tmp.342 = lgetv %yDelta.9;
+    %tmp.343 = 7;
+    %tmp.344 = lt %tmp.342 %tmp.343;
+    bf %tmp.344 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_72_20_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_72_20_for_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_72_63_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 73 24 ]
+    %tmp.345 = lgetv %dc;
+    %tmp.346 = getv function %tmp.345 :drawLine;
+    %tmp.348 = lgetv %xPosArray;
+    %tmp.350 = lgetv %l.3;
+    %tmp.351 = 1;
+    %tmp.352 = sub %tmp.350 %tmp.351;
+    %tmp.353 = agetv %tmp.348 %tmp.352;
+    %tmp.355 = lgetv %xPosArray;
+    %tmp.357 = lgetv %l.3;
+    %tmp.358 = agetv %tmp.355 %tmp.357;
+    %tmp.359 = add %tmp.353 %tmp.358;
+    %tmp.360 = 2;
+    %tmp.361 = div %tmp.359 %tmp.360;
+    %tmp.363 = lgetv %xShift.4;
+    %tmp.364 = add %tmp.361 %tmp.363;
+    %tmp.366 = lgetv %stemPosExt.2;
+    %tmp.368 = lgetv %yShift.5;
+    %tmp.369 = add %tmp.366 %tmp.368;
+    %tmp.371 = lgetv %yDelta.9;
+    %tmp.372 = add %tmp.369 %tmp.371;
+    %tmp.374 = lgetv %xPosArray;
+    %tmp.376 = lgetv %l.3;
+    %tmp.377 = agetv %tmp.374 %tmp.376;
+    %tmp.379 = lgetv %xShift.4;
+    %tmp.380 = add %tmp.377 %tmp.379;
+    %tmp.382 = lgetv %stemPosExt.2;
+    %tmp.384 = lgetv %yShift.5;
+    %tmp.385 = add %tmp.382 %tmp.384;
+    %tmp.387 = lgetv %yDelta.9;
+    %tmp.388 = add %tmp.385 %tmp.387;
+    invoke %tmp.345 %tmp.346(%tmp.364, %tmp.372, %tmp.380, %tmp.388);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_72_63_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_72_20_for_incr:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 72 ]
+    %tmp.391 = lgetv %yDelta.9;
+    %tmp.392 = add %tmp.391 1;
+    lputv %yDelta.9 %tmp.392;
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_72_20_for_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_72_20_for_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_71_62_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_71_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_71_16_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_70_19_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_65_12_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_64_52_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_64_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_64_8_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_63_33_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_63_4_for_incr:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 63 ]
+    %tmp.395 = lgetv %l.3;
+    %tmp.396 = add %tmp.395 1;
+    lputv %l.3 %tmp.396;
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_63_4_for_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_63_4_for_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 82 4 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_82_4_if_stmt:
+    %tmp.398 = lgetv %noteLengthArray;
+    %tmp.400 = lgetv %j;
+    %tmp.401 = 1;
+    %tmp.402 = sub %tmp.400 %tmp.401;
+    %tmp.403 = agetv %tmp.398 %tmp.402;
+    %tmp.404 = 0.0625;
+    %tmp.405 = getv function %tmp.404 :toFloat;
+    %tmp.406 = invoke %tmp.404 %tmp.405();
+    %tmp.407 = eq %tmp.403 %tmp.406;
+    bf %tmp.407 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_82_4_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_82_4_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_82_50_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 83 8 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_83_8_if_stmt:
+    %tmp.409 = lgetv %noteLengthArray;
+    %tmp.411 = lgetv %j;
+    %tmp.412 = 2;
+    %tmp.413 = sub %tmp.411 %tmp.412;
+    %tmp.414 = agetv %tmp.409 %tmp.413;
+    %tmp.415 = 0.0625;
+    %tmp.416 = getv function %tmp.415 :toFloat;
+    %tmp.417 = invoke %tmp.415 %tmp.416();
+    %tmp.418 = eq %tmp.414 %tmp.417;
+    bf %tmp.418 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_83_8_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_83_8_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_83_54_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 84 12 ]
+    for @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_84_12_for_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_84_12_for_incr @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_84_12_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_84_12_for_init:
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_84_12_for_begin" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_84_12_for_end" ]
+    %yDelta.10 = local;
+    %tmp.419 = 0;
+    lputv %yDelta.10 %tmp.419;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_84_12_for_test:
+    %tmp.421 = lgetv %yDelta.10;
+    %tmp.422 = 7;
+    %tmp.423 = lt %tmp.421 %tmp.422;
+    bf %tmp.423 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_84_12_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_84_12_for_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_84_55_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 85 16 ]
+    %tmp.424 = lgetv %dc;
+    %tmp.425 = getv function %tmp.424 :drawLine;
+    %tmp.427 = lgetv %xPosArray;
+    %tmp.429 = lgetv %j;
+    %tmp.430 = 2;
+    %tmp.431 = sub %tmp.429 %tmp.430;
+    %tmp.432 = agetv %tmp.427 %tmp.431;
+    %tmp.434 = lgetv %xShift.4;
+    %tmp.435 = add %tmp.432 %tmp.434;
+    %tmp.437 = lgetv %stemPosExt.2;
+    %tmp.439 = lgetv %yShift.5;
+    %tmp.440 = add %tmp.437 %tmp.439;
+    %tmp.442 = lgetv %yDelta.10;
+    %tmp.443 = add %tmp.440 %tmp.442;
+    %tmp.445 = lgetv %xPosArray;
+    %tmp.447 = lgetv %j;
+    %tmp.448 = 1;
+    %tmp.449 = sub %tmp.447 %tmp.448;
+    %tmp.450 = agetv %tmp.445 %tmp.449;
+    %tmp.452 = lgetv %xShift.4;
+    %tmp.453 = add %tmp.450 %tmp.452;
+    %tmp.455 = lgetv %stemPosExt.2;
+    %tmp.457 = lgetv %yShift.5;
+    %tmp.458 = add %tmp.455 %tmp.457;
+    %tmp.460 = lgetv %yDelta.10;
+    %tmp.461 = add %tmp.458 %tmp.460;
+    invoke %tmp.424 %tmp.425(%tmp.435, %tmp.443, %tmp.453, %tmp.461);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_84_55_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_84_12_for_incr:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 84 ]
+    %tmp.464 = lgetv %yDelta.10;
+    %tmp.465 = add %tmp.464 1;
+    lputv %yDelta.10 %tmp.465;
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_84_12_for_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_84_12_for_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_83_54_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_83_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_83_8_if_false:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_88_15_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 89 12 ]
+    for @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_89_12_for_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_89_12_for_incr @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_89_12_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_89_12_for_init:
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_89_12_for_begin" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_89_12_for_end" ]
+    %yDelta.11 = local;
+    %tmp.466 = 0;
+    lputv %yDelta.11 %tmp.466;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_89_12_for_test:
+    %tmp.468 = lgetv %yDelta.11;
+    %tmp.469 = 7;
+    %tmp.470 = lt %tmp.468 %tmp.469;
+    bf %tmp.470 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_89_12_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_89_12_for_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_89_55_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 90 16 ]
+    %tmp.471 = lgetv %dc;
+    %tmp.472 = getv function %tmp.471 :drawLine;
+    %tmp.474 = lgetv %xPosArray;
+    %tmp.476 = lgetv %j;
+    %tmp.477 = 2;
+    %tmp.478 = sub %tmp.476 %tmp.477;
+    %tmp.479 = agetv %tmp.474 %tmp.478;
+    %tmp.481 = lgetv %xPosArray;
+    %tmp.483 = lgetv %j;
+    %tmp.484 = 1;
+    %tmp.485 = sub %tmp.483 %tmp.484;
+    %tmp.486 = agetv %tmp.481 %tmp.485;
+    %tmp.487 = add %tmp.479 %tmp.486;
+    %tmp.488 = 2;
+    %tmp.489 = div %tmp.487 %tmp.488;
+    %tmp.491 = lgetv %xShift.4;
+    %tmp.492 = add %tmp.489 %tmp.491;
+    %tmp.494 = lgetv %stemPosExt.2;
+    %tmp.496 = lgetv %yShift.5;
+    %tmp.497 = add %tmp.494 %tmp.496;
+    %tmp.499 = lgetv %yDelta.11;
+    %tmp.500 = add %tmp.497 %tmp.499;
+    %tmp.502 = lgetv %xPosArray;
+    %tmp.504 = lgetv %j;
+    %tmp.505 = 1;
+    %tmp.506 = sub %tmp.504 %tmp.505;
+    %tmp.507 = agetv %tmp.502 %tmp.506;
+    %tmp.509 = lgetv %xShift.4;
+    %tmp.510 = add %tmp.507 %tmp.509;
+    %tmp.512 = lgetv %stemPosExt.2;
+    %tmp.514 = lgetv %yShift.5;
+    %tmp.515 = add %tmp.512 %tmp.514;
+    %tmp.517 = lgetv %yDelta.11;
+    %tmp.518 = add %tmp.515 %tmp.517;
+    invoke %tmp.471 %tmp.472(%tmp.492, %tmp.500, %tmp.510, %tmp.518);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_89_55_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_89_12_for_incr:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 89 ]
+    %tmp.521 = lgetv %yDelta.11;
+    %tmp.522 = add %tmp.521 1;
+    lputv %yDelta.11 %tmp.522;
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_89_12_for_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_89_12_for_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_88_15_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_83_8_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_82_50_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_82_4_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_82_4_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc" 96 4 ]
+    %tmp.523 = true;
+    ret %tmp.523;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_beamsHor_mc_10_13_stop:
+}
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\beamsHor.mc"; @line = 1; ]
+<init> {
+}

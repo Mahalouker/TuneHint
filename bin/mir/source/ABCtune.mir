@@ -1,0 +1,47 @@
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\ABCtune.mc"; @line = 1; ]
+import Toybox.System;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\ABCtune.mc"; @line = 2; ]
+import Toybox.Lang;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\ABCtune.mc"; @line = 4; ]
+class ABCtune{
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\ABCtune.mc"; @line = 4; ]
+    <init> {
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\ABCtune.mc"; @line = 4; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\ABCtune.mc"; @line = 5; @position = 8; ]
+    var title as String;
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\ABCtune.mc"; @line = 6; @position = 8; ]
+    var metre as String;
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\ABCtune.mc"; @line = 7; @position = 8; ]
+    var length as String;
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\ABCtune.mc"; @line = 8; @position = 8; ]
+    var key as String;
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\ABCtune.mc"; @line = 9; @position = 8; ]
+    var notes as String;
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\ABCtune.mc"; @line = 10; ]
+    function initialize(T as String, M as String, L as String, K as String, N as String) as Void {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_ABCtune_mc_12_6_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\ABCtune.mc" 13 8 ]
+        %tmp.2 = lgetv %T;
+        putv self :title %tmp.2;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\ABCtune.mc" 14 8 ]
+        %tmp.4 = lgetv %M;
+        putv self :metre %tmp.4;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\ABCtune.mc" 15 8 ]
+        %tmp.6 = lgetv %L;
+        putv self :length %tmp.6;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\ABCtune.mc" 16 8 ]
+        %tmp.8 = lgetv %K;
+        putv self :key %tmp.8;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\ABCtune.mc" 17 8 ]
+        %tmp.10 = lgetv %N;
+        putv self :notes %tmp.10;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_ABCtune_mc_12_6_stop:
+    }
+}
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\ABCtune.mc"; @line = 1; ]
+<init> {
+}

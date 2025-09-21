@@ -1,0 +1,253 @@
+[ @file = "Rez.mc"; @line = 1; ]
+module Rez {
+    [ @file = "Rez.mc"; @line = 1; ]
+    <init> {
+    }
+    [ @file = "Rez.mc"; @line = 2; ]
+    module Drawables {
+        [ @file = "Rez.mc"; @line = 2; ]
+        <init> {
+        }
+        [ @file = "Rez.mc"; @line = 3; ]
+        import Toybox.Lang;
+        [ @file = "Rez.mc"; @line = 4; @position = 19; initialized = true; ]
+        var TuneBackground as Symbol;
+        [ @file = "Rez.mc"; @line = 5; @position = 19; initialized = true; ]
+        var Barline as Symbol;
+        [ @file = "Rez.mc"; @line = 6; @position = 19; initialized = true; ]
+        var NoteheadFill as Symbol;
+        [ @file = "Rez.mc"; @line = 7; @position = 19; initialized = true; ]
+        var NoteheadHollow as Symbol;
+        [ @file = "Rez.mc"; @line = 8; @position = 19; initialized = true; ]
+        var LedgerLine as Symbol;
+        [ @file = "Rez.mc"; @line = 9; @position = 19; initialized = true; ]
+        var Dot as Symbol;
+        [ @file = "Rez.mc"; @line = 10; @position = 19; initialized = true; ]
+        var Flat as Symbol;
+        [ @file = "Rez.mc"; @line = 11; @position = 19; initialized = true; ]
+        var Sharp as Symbol;
+        [ @file = "Rez.mc"; @line = 12; @position = 19; initialized = true; ]
+        var Natural as Symbol;
+        [ @file = "Rez.mc"; @line = 13; @position = 19; initialized = true; ]
+        var Stem as Symbol;
+        [ @file = "Rez.mc"; @line = 14; @position = 19; initialized = true; ]
+        var QuaverFlagUp as Symbol;
+        [ @file = "Rez.mc"; @line = 15; @position = 19; initialized = true; ]
+        var QuaverFlagDown as Symbol;
+        [ @file = "Rez.mc"; @line = 16; @position = 19; initialized = true; ]
+        var SemiquaverFlagUp as Symbol;
+        [ @file = "Rez.mc"; @line = 17; @position = 19; initialized = true; ]
+        var SemiquaverFlagDown as Symbol;
+        [ @file = "Rez.mc"; @line = 18; @position = 19; initialized = true; ]
+        var QuaverRest as Symbol;
+        [ @file = "Rez.mc"; @line = 19; @position = 19; initialized = true; ]
+        var CrotchetRest as Symbol;
+        [ @file = "Rez.mc"; @line = 20; @position = 19; initialized = true; ]
+        var UpstemTie as Symbol;
+        [ @file = "Rez.mc"; @line = 21; @position = 19; initialized = true; ]
+        var DownstemTie as Symbol;
+        [ @file = "Rez.mc"; @line = 22; @position = 19; initialized = true; ]
+        var UpstemLongTie as Symbol;
+        [ @file = "Rez.mc"; @line = 23; @position = 19; initialized = true; ]
+        var DownstemLongTie as Symbol;
+        [ @file = "Rez.mc"; @line = 24; @position = 19; initialized = true; ]
+        var TwoFour as Symbol;
+        [ @file = "Rez.mc"; @line = 25; @position = 19; initialized = true; ]
+        var ThreeFour as Symbol;
+        [ @file = "Rez.mc"; @line = 26; @position = 19; initialized = true; ]
+        var FourFour as Symbol;
+        [ @file = "Rez.mc"; @line = 27; @position = 19; initialized = true; ]
+        var SixEight as Symbol;
+        [ @file = "Rez.mc"; @line = 28; @position = 19; initialized = true; ]
+        var SevenEight as Symbol;
+        [ @file = "Rez.mc"; @line = 29; @position = 19; initialized = true; ]
+        var NineEight as Symbol;
+        [ @file = "Rez.mc"; @line = 30; @position = 19; initialized = true; ]
+        var id_tunehint_icon_big as Symbol;
+        [ @file = "Rez.mc"; @line = 31; @position = 19; initialized = true; ]
+        var LauncherIcon as Symbol;
+    }
+    [ @file = "Rez.mc"; @line = 33; ]
+    module Fonts {
+        [ @file = "Rez.mc"; @line = 33; ]
+        <init> {
+        }
+    }
+    [ @file = "Rez.mc"; @line = 35; ]
+    module JsonData {
+        [ @file = "Rez.mc"; @line = 35; ]
+        <init> {
+        }
+    }
+    [ @file = "Rez.mc"; @line = 37; ]
+    module Layouts {
+        [ @file = "Rez.mc"; @line = 37; ]
+        <init> {
+        }
+        [ @file = "Rez.mc"; @line = 38; ]
+        import Toybox.Lang;
+        [ @file = "Rez.mc"; @line = 39; ]
+        using Toybox.WatchUi;
+        [ @file = "Rez.mc"; @line = 40; ]
+        using Toybox.WatchUi as :Ui;
+        [ @file = "Rez.mc"; @line = 41; ]
+        using Toybox.Graphics;
+        [ @file = "Rez.mc"; @line = 42; ]
+        using Toybox.Graphics as :Gfx;
+        [ @file = "Rez.mc"; @line = 44; ]
+        function HomeLayout(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
+Rez_mc_44_70_start:
+[ "Rez.mc" 46 0 ]
+            [ "Rez_mc_44_70_start" "Rez_mc_44_70_stop" ]
+            %rez_cmp_local_text_1685436980.1 = local;
+            %tmp.3 = getm $.Toybox.WatchUi;
+            %tmp.4 = getv function ? %tmp.3 :Text;
+            %tmp.5 = newd 6;
+            %tmp.7 = const :color;
+            %tmp.8 = getm $.Toybox.Graphics;
+            %tmp.9 = getv %tmp.8 :COLOR_WHITE;
+            %tmp.10 = dup %tmp.5;
+            %tmp.11 = aputv %tmp.10 %tmp.7 %tmp.9;
+            %tmp.13 = const :locX;
+            %tmp.14 = 215;
+            %tmp.15 = 0.5;
+            %tmp.16 = mul %tmp.14 %tmp.15;
+            %tmp.17 = dup %tmp.11;
+            %tmp.18 = aputv %tmp.17 %tmp.13 %tmp.16;
+            %tmp.20 = const :locY;
+            %tmp.21 = 15;
+            %tmp.22 = dup %tmp.18;
+            %tmp.23 = aputv %tmp.22 %tmp.20 %tmp.21;
+            %tmp.25 = const :text;
+            %tmp.26 = "CUCB Folder";
+            %tmp.27 = dup %tmp.23;
+            %tmp.28 = aputv %tmp.27 %tmp.25 %tmp.26;
+            %tmp.30 = const :justification;
+            %tmp.31 = getm $.Toybox.Graphics;
+            %tmp.32 = getv %tmp.31 :TEXT_JUSTIFY_CENTER;
+            %tmp.33 = dup %tmp.28;
+            %tmp.34 = aputv %tmp.33 %tmp.30 %tmp.32;
+            %tmp.36 = const :font;
+            %tmp.37 = getm $.Toybox.Graphics;
+            %tmp.38 = getv %tmp.37 :FONT_MEDIUM;
+            %tmp.39 = dup %tmp.34;
+            %tmp.40 = aputv %tmp.39 %tmp.36 %tmp.38;
+            %tmp.1 = newc %tmp.4 (%tmp.40);
+            lputv %rez_cmp_local_text_1685436980.1 %tmp.1;
+[ "Rez.mc" 47 0 ]
+            [ "Rez_mc_44_70_start" "Rez_mc_44_70_stop" ]
+            %rez_cmp_local_bitmap_id_tunehint_icon_big.2 = local;
+            %tmp.43 = getm $.Toybox.WatchUi;
+            %tmp.44 = getv function ? %tmp.43 :Bitmap;
+            %tmp.45 = newd 4;
+            %tmp.47 = const :identifier;
+            %tmp.48 = "id_tunehint_icon_big";
+            %tmp.49 = dup %tmp.45;
+            %tmp.50 = aputv %tmp.49 %tmp.47 %tmp.48;
+            %tmp.52 = const :rezId;
+            %tmp.53 = getm $;
+            %tmp.54 = getv %tmp.53 :Rez;
+            %tmp.55 = getv %tmp.54 :Drawables;
+            %tmp.56 = getv %tmp.55 :id_tunehint_icon_big;
+            %tmp.57 = dup %tmp.50;
+            %tmp.58 = aputv %tmp.57 %tmp.52 %tmp.56;
+            %tmp.60 = const :locX;
+            %tmp.61 = getm $.Toybox.WatchUi;
+            %tmp.62 = getv %tmp.61 :LAYOUT_HALIGN_CENTER;
+            %tmp.63 = dup %tmp.58;
+            %tmp.64 = aputv %tmp.63 %tmp.60 %tmp.62;
+            %tmp.66 = const :locY;
+            %tmp.67 = getm $.Toybox.WatchUi;
+            %tmp.68 = getv %tmp.67 :LAYOUT_VALIGN_CENTER;
+            %tmp.69 = dup %tmp.64;
+            %tmp.70 = aputv %tmp.69 %tmp.66 %tmp.68;
+            %tmp.41 = newc %tmp.44 (%tmp.70);
+            lputv %rez_cmp_local_bitmap_id_tunehint_icon_big.2 %tmp.41;
+[ "Rez.mc" 48 0 ]
+            %tmp.71 = lgetv %rez_cmp_local_bitmap_id_tunehint_icon_big.2;
+            %tmp.72 = getv function %tmp.71 :setLocation;
+            %tmp.73 = 215;
+            %tmp.74 = lgetv %rez_cmp_local_bitmap_id_tunehint_icon_big.2;
+            %tmp.75 = getv %tmp.74 :width;
+            %tmp.76 = sub %tmp.73 %tmp.75;
+            %tmp.77 = 0.5;
+            %tmp.78 = mul %tmp.76 %tmp.77;
+            %tmp.79 = 180;
+            %tmp.80 = lgetv %rez_cmp_local_bitmap_id_tunehint_icon_big.2;
+            %tmp.81 = getv %tmp.80 :height;
+            %tmp.82 = sub %tmp.79 %tmp.81;
+            %tmp.83 = 0.5;
+            %tmp.84 = mul %tmp.82 %tmp.83;
+            invoke %tmp.71 %tmp.72(%tmp.78, %tmp.84);
+[ "Rez.mc" 49 0 ]
+            [ "Rez_mc_44_70_start" "Rez_mc_44_70_stop" ]
+            %rez_cmp_local_text_1871450619.3 = local;
+            %tmp.87 = getm $.Toybox.WatchUi;
+            %tmp.88 = getv function ? %tmp.87 :Text;
+            %tmp.89 = newd 6;
+            %tmp.91 = const :color;
+            %tmp.92 = getm $.Toybox.Graphics;
+            %tmp.93 = getv %tmp.92 :COLOR_LT_GRAY;
+            %tmp.94 = dup %tmp.89;
+            %tmp.95 = aputv %tmp.94 %tmp.91 %tmp.93;
+            %tmp.97 = const :locX;
+            %tmp.98 = 215;
+            %tmp.99 = 0.5;
+            %tmp.100 = mul %tmp.98 %tmp.99;
+            %tmp.101 = dup %tmp.95;
+            %tmp.102 = aputv %tmp.101 %tmp.97 %tmp.100;
+            %tmp.104 = const :locY;
+            %tmp.105 = 140;
+            %tmp.106 = dup %tmp.102;
+            %tmp.107 = aputv %tmp.106 %tmp.104 %tmp.105;
+            %tmp.109 = const :text;
+            %tmp.110 = "Press Select";
+            %tmp.111 = dup %tmp.107;
+            %tmp.112 = aputv %tmp.111 %tmp.109 %tmp.110;
+            %tmp.114 = const :justification;
+            %tmp.115 = getm $.Toybox.Graphics;
+            %tmp.116 = getv %tmp.115 :TEXT_JUSTIFY_CENTER;
+            %tmp.117 = dup %tmp.112;
+            %tmp.118 = aputv %tmp.117 %tmp.114 %tmp.116;
+            %tmp.120 = const :font;
+            %tmp.121 = getm $.Toybox.Graphics;
+            %tmp.122 = getv %tmp.121 :FONT_MEDIUM;
+            %tmp.123 = dup %tmp.118;
+            %tmp.124 = aputv %tmp.123 %tmp.120 %tmp.122;
+            %tmp.85 = newc %tmp.88 (%tmp.124);
+            lputv %rez_cmp_local_text_1871450619.3 %tmp.85;
+[ "Rez.mc" 51 8 ]
+            %tmp.125 = newa Array<WatchUi.Drawable> 3;
+            %tmp.127 = lgetv %rez_cmp_local_text_1685436980.1;
+            %tmp.128 = dup %tmp.125;
+            %tmp.129 = aputv %tmp.128 0 %tmp.127;
+            %tmp.131 = lgetv %rez_cmp_local_bitmap_id_tunehint_icon_big.2;
+            %tmp.132 = dup %tmp.129;
+            %tmp.133 = aputv %tmp.132 1 %tmp.131;
+            %tmp.135 = lgetv %rez_cmp_local_text_1871450619.3;
+            %tmp.136 = dup %tmp.133;
+            %tmp.137 = aputv %tmp.136 2 %tmp.135;
+            ret %tmp.137;
+Rez_mc_44_70_stop:
+        }
+    }
+    [ @file = "Rez.mc"; @line = 56; ]
+    module Menus {
+        [ @file = "Rez.mc"; @line = 56; ]
+        <init> {
+        }
+    }
+    [ @file = "Rez.mc"; @line = 58; ]
+    module Strings {
+        [ @file = "Rez.mc"; @line = 58; ]
+        <init> {
+        }
+        [ @file = "Rez.mc"; @line = 59; ]
+        import Toybox.Lang;
+        [ @file = "Rez.mc"; @line = 60; @position = 19; initialized = true; ]
+        var AppName as Symbol;
+    }
+}
+[ @file = "Rez.mc"; @line = 1; ]
+<init> {
+}

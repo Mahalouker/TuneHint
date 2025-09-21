@@ -1,0 +1,30 @@
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\newBitmap.mc"; @line = 1; ]
+import Toybox.Lang;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\newBitmap.mc"; @line = 2; ]
+import Toybox.WatchUi;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\newBitmap.mc"; @line = 5; ]
+function newBitmap(drawableId as Symbol, x as Number, y as Number) as WatchUi.Bitmap {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_newBitmap_mc_6_22_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\newBitmap.mc" 8 4 ]
+    %tmp.3 = getm $.Toybox.WatchUi;
+    %tmp.4 = getv function ? %tmp.3 :Bitmap;
+    %tmp.5 = newd 3;
+    %tmp.7 = const :rezId;
+    %tmp.9 = lgetv %drawableId;
+    %tmp.10 = dup %tmp.5;
+    %tmp.11 = aputv %tmp.10 %tmp.7 %tmp.9;
+    %tmp.13 = const :locX;
+    %tmp.15 = lgetv %x;
+    %tmp.16 = dup %tmp.11;
+    %tmp.17 = aputv %tmp.16 %tmp.13 %tmp.15;
+    %tmp.19 = const :locY;
+    %tmp.21 = lgetv %y;
+    %tmp.22 = dup %tmp.17;
+    %tmp.23 = aputv %tmp.22 %tmp.19 %tmp.21;
+    %tmp.1 = newc %tmp.4 (%tmp.23);
+    ret %tmp.1;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_functions_newBitmap_mc_6_22_stop:
+}
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\functions\newBitmap.mc"; @line = 1; ]
+<init> {
+}

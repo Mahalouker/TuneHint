@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+<manifest filename="C:\Users\thoma\OneDrive\Desktop\TuneHint\manifest.xml"/>
+<pcToLineNum>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\tunes.mc" id="1" lineNum="25" parent="globals" pc="268435460" symbol="&lt;init&gt;"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintApp.mc" id="6" lineNum="26" parent="globals" pc="268435521" symbol="getApp"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintApp.mc" id="6" lineNum="27" parent="globals" pc="268435531" symbol="getApp"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintDelegate.mc" id="7" lineNum="19" parent="globals/TuneHintDelegate" pc="268435547" symbol="&lt;init&gt;"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintDelegate.mc" id="8" lineNum="24" parent="globals/TuneHintDelegate" pc="268435566" symbol="onMenu"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintDelegate.mc" id="8" lineNum="25" parent="globals/TuneHintDelegate" pc="268435570" symbol="onMenu"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintDelegate.mc" id="8" lineNum="27" parent="globals/TuneHintDelegate" pc="268435598" symbol="onMenu"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintDelegate.mc" id="8" lineNum="26" parent="globals/TuneHintDelegate" pc="268435598" symbol="onMenu"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintDelegate.mc" id="8" lineNum="28" parent="globals/TuneHintDelegate" pc="268435615" symbol="onMenu"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintDelegate.mc" id="8" lineNum="29" parent="globals/TuneHintDelegate" pc="268435637" symbol="onMenu"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintDelegate.mc" id="8" lineNum="30" parent="globals/TuneHintDelegate" pc="268435659" symbol="onMenu"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintDelegate.mc" id="8" lineNum="31" parent="globals/TuneHintDelegate" pc="268435681" symbol="onMenu"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintDelegate.mc" id="8" lineNum="32" parent="globals/TuneHintDelegate" pc="268435709" symbol="onMenu"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintDelegate.mc" id="8" lineNum="33" parent="globals/TuneHintDelegate" pc="268435734" symbol="onMenu"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintDelegate.mc" id="9" lineNum="20" parent="globals/TuneHintDelegate" pc="268435737" symbol="initialize"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintDelegate.mc" id="9" lineNum="21" parent="globals/TuneHintDelegate" pc="268435739" symbol="initialize"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintView.mc" id="10" lineNum="4" parent="globals/TuneHintView" pc="268435758" symbol="&lt;init&gt;"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintView.mc" id="12" lineNum="11" parent="globals/TuneHintView" pc="268435777" symbol="onLayout"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintView.mc" id="12" lineNum="12" parent="globals/TuneHintView" pc="268435779" symbol="onLayout"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintView.mc" id="13" lineNum="6" parent="globals/TuneHintView" pc="268435821" symbol="initialize"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintView.mc" id="13" lineNum="7" parent="globals/TuneHintView" pc="268435823" symbol="initialize"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintView.mc" id="15" lineNum="22" parent="globals/TuneHintView" pc="268435842" symbol="onUpdate"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintView.mc" id="15" lineNum="24" parent="globals/TuneHintView" pc="268435844" symbol="onUpdate"/>
+<entry filename="Rez.mc" id="16" lineNum="1" parent="globals/Rez" pc="268435865" symbol="&lt;init&gt;"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintApp.mc" id="17" lineNum="5" parent="globals/TuneHintApp" pc="268435884" symbol="&lt;init&gt;"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintApp.mc" id="18" lineNum="12" parent="globals/TuneHintApp" pc="268435903" symbol="onStart"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintApp.mc" id="19" lineNum="20" parent="globals/TuneHintApp" pc="268435906" symbol="getInitialView"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintApp.mc" id="19" lineNum="21" parent="globals/TuneHintApp" pc="268435908" symbol="getInitialView"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintApp.mc" id="20" lineNum="7" parent="globals/TuneHintApp" pc="268435983" symbol="initialize"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintApp.mc" id="20" lineNum="8" parent="globals/TuneHintApp" pc="268435985" symbol="initialize"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintApp.mc" id="21" lineNum="16" parent="globals/TuneHintApp" pc="268436004" symbol="onStop"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\tunes.mc" id="22" lineNum="10" parent="globals/abctune" pc="268436007" symbol="initialize"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\tunes.mc" id="22" lineNum="11" parent="globals/abctune" pc="268436009" symbol="initialize"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\tunes.mc" id="22" lineNum="12" parent="globals/abctune" pc="268436019" symbol="initialize"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\tunes.mc" id="22" lineNum="13" parent="globals/abctune" pc="268436029" symbol="initialize"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\tunes.mc" id="22" lineNum="14" parent="globals/abctune" pc="268436039" symbol="initialize"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\tunes.mc" id="22" lineNum="15" parent="globals/abctune" pc="268436049" symbol="initialize"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\tunes.mc" id="22" lineNum="16" parent="globals/abctune" pc="268436059" symbol="initialize"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\tunes.mc" id="23" lineNum="19" parent="globals/abctune" pc="268436070" symbol="getT"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\tunes.mc" id="23" lineNum="20" parent="globals/abctune" pc="268436072" symbol="getT"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintDelegate.mc" id="24" lineNum="5" parent="globals/MenuViewDelegate" pc="268436081" symbol="&lt;init&gt;"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintDelegate.mc" id="25" lineNum="10" parent="globals/MenuViewDelegate" pc="268436100" symbol="onMenuItem"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintDelegate.mc" id="25" lineNum="11" parent="globals/MenuViewDelegate" pc="268436102" symbol="onMenuItem"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintDelegate.mc" id="25" lineNum="12" parent="globals/MenuViewDelegate" pc="268436113" symbol="onMenuItem"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintDelegate.mc" id="25" lineNum="13" parent="globals/MenuViewDelegate" pc="268436137" symbol="onMenuItem"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintDelegate.mc" id="25" lineNum="14" parent="globals/MenuViewDelegate" pc="268436148" symbol="onMenuItem"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintDelegate.mc" id="26" lineNum="6" parent="globals/MenuViewDelegate" pc="268436173" symbol="initialize"/>
+<entry filename="C:\\Users\\thoma\\OneDrive\\Desktop\\TuneHint\\source\\TuneHintDelegate.mc" id="26" lineNum="7" parent="globals/MenuViewDelegate" pc="268436175" symbol="initialize"/>
+<entry filename="Rez.mc" id="27" lineNum="18" parent="globals/Rez/Layouts" pc="268436194" symbol="MainLayout"/>
+<entry filename="Rez.mc" id="27" lineNum="20" parent="globals/Rez/Layouts" pc="268436206" symbol="MainLayout"/>
+<entry filename="Rez.mc" id="27" lineNum="21" parent="globals/Rez/Layouts" pc="268436350" symbol="MainLayout"/>
+<entry filename="Rez.mc" id="27" lineNum="22" parent="globals/Rez/Layouts" pc="268436455" symbol="MainLayout"/>
+<entry filename="Rez.mc" id="27" lineNum="24" parent="globals/Rez/Layouts" pc="268436492" symbol="MainLayout"/>
+</pcToLineNum>
+<symbolTable>
+<entry id="8388639" module="true" symbol="Graphics"/>
+<entry id="8389346" symbol="text"/>
+<entry field="true" id="19" symbol="tuneType"/>
+<entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+<entry id="25" symbol="one"/>
+<entry id="7" module="true" symbol="globals/Rez/Menus"/>
+<entry id="13" object="true" symbol="abctune"/>
+<entry id="10" object="true" symbol="TuneHintApp"/>
+<entry id="17" method="true" symbol="getT"/>
+<entry id="22" method="true" symbol="MainLayout"/>
+<entry id="27" symbol="three"/>
+<entry field="true" id="8388611" module="true" symbol="Toybox"/>
+<entry id="26" symbol="two"/>
+<entry field="true" id="23" symbol="AppName"/>
+<entry id="8" module="true" symbol="globals/Rez/Strings"/>
+<entry id="8389080" method="true" symbol="onMenu"/>
+<entry id="8388772" module="true" object="true" symbol="Fonts"/>
+<entry id="8389345" symbol="rezId"/>
+<entry field="true" id="8388795" method="true" symbol="length"/>
+<entry id="8388648" module="true" symbol="WatchUi"/>
+<entry id="2" module="true" symbol="globals/Rez"/>
+<entry id="8389124" method="true" symbol="onUpdate"/>
+<entry field="true" id="8389065" symbol="locY"/>
+<entry field="true" id="8389064" symbol="locX"/>
+<entry id="8388771" module="true" object="true" symbol="Drawables"/>
+<entry id="8389348" symbol="font"/>
+<entry id="29" symbol="item_2"/>
+<entry id="28" symbol="item_1"/>
+<entry id="16" module="true" symbol="Menus"/>
+<entry id="8389275" method="true" symbol="getApp"/>
+<entry id="6" module="true" symbol="globals/Rez/Layouts"/>
+<entry id="8389122" method="true" symbol="onLayout"/>
+<entry field="true" id="8389063" symbol="identifier"/>
+<entry id="8389349" symbol="justification"/>
+<entry id="5" module="true" symbol="globals/Rez/JsonData"/>
+<entry field="true" id="24" symbol="welcome"/>
+<entry id="3" module="true" symbol="globals/Rez/Drawables"/>
+<entry id="8388644" module="true" symbol="System"/>
+<entry id="8388769" module="true" object="true" symbol="Rez"/>
+<entry field="true" id="14" symbol="amorous"/>
+<entry id="8388640" module="true" symbol="Lang"/>
+<entry id="8390088" module="true" object="true" symbol="JsonData"/>
+<entry id="9" object="true" symbol="MenuViewDelegate"/>
+<entry field="true" id="18" symbol="metre"/>
+<entry field="true" id="20" symbol="LauncherIcon"/>
+<entry id="8388610" symbol="statics"/>
+<entry id="8389123" method="true" symbol="onShow"/>
+<entry field="true" id="8390522" symbol="key"/>
+<entry id="8389350" module="true" symbol="globals"/>
+<entry id="8388770" module="true" object="true" symbol="Strings"/>
+<entry id="8388702" method="true" symbol="initialize"/>
+<entry id="8389279" method="true" symbol="onStart"/>
+<entry field="true" id="21" symbol="homepage_icon"/>
+<entry id="11" object="true" symbol="TuneHintDelegate"/>
+<entry id="8389280" method="true" symbol="getInitialView"/>
+<entry id="8389281" method="true" symbol="onStop"/>
+<entry id="8389109" method="true" symbol="onMenuItem"/>
+<entry id="8389347" symbol="color"/>
+<entry id="12" object="true" symbol="TuneHintView"/>
+<entry id="15" module="true" symbol="Layouts"/>
+<entry field="true" id="8391581" symbol="notes"/>
+<entry id="4" module="true" symbol="globals/Rez/Fonts"/>
+<entry id="8389125" method="true" symbol="onHide"/>
+<entry id="8388635" module="true" symbol="Application"/>
+<entry field="true" id="8389642" symbol="title"/>
+</symbolTable>
+<localVars>
+<entry endPc="268435736" name="menu" stackId="1" startPc="268435570"/>
+<entry endPc="268435736" name="delegate" stackId="2" startPc="268435570"/>
+<entry arg="true" endPc="268435820" name="dc" stackId="1" startPc="268435777"/>
+<entry arg="true" endPc="268435864" name="dc" stackId="1" startPc="268435842"/>
+<entry arg="true" endPc="268436069" name="T" stackId="1" startPc="268436007"/>
+<entry arg="true" endPc="268436069" name="R" stackId="2" startPc="268436007"/>
+<entry arg="true" endPc="268436069" name="M" stackId="3" startPc="268436007"/>
+<entry arg="true" endPc="268436069" name="L" stackId="4" startPc="268436007"/>
+<entry arg="true" endPc="268436069" name="K" stackId="5" startPc="268436007"/>
+<entry arg="true" endPc="268436069" name="N" stackId="6" startPc="268436007"/>
+<entry arg="true" endPc="268436172" name="item" stackId="1" startPc="268436100"/>
+<entry arg="true" endPc="268436518" name="dc" stackId="1" startPc="268436194"/>
+<entry endPc="268436518" name="rez_cmp_local_text_type_title" stackId="2" startPc="268436206"/>
+<entry endPc="268436518" name="rez_cmp_local_bitmap_homepage_icon" stackId="3" startPc="268436206"/>
+</localVars>
+<annotations>
+<annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+<annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="homepage_icon"/>
+<annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="welcome"/>
+<annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+</annotations>
+<dataEntryOffsetMappings>
+<dataEntry label="globals" offset="87" parentId="" symbolId="globals" type="module"/>
+<dataEntry label="globals/TuneHintDelegate" offset="552" parentId="globals" symbolId="TuneHintDelegate" type="class"/>
+<dataEntry label="globals/TuneHintView" offset="607" parentId="globals" symbolId="TuneHintView" type="class"/>
+<dataEntry label="globals/Rez" offset="686" parentId="globals" symbolId="Rez" type="module"/>
+<dataEntry label="globals/TuneHintApp" offset="765" parentId="globals" symbolId="TuneHintApp" type="class"/>
+<dataEntry label="globals/abctune" offset="836" parentId="globals" symbolId="abctune" type="class"/>
+<dataEntry label="globals/MenuViewDelegate" offset="939" parentId="globals" symbolId="MenuViewDelegate" type="class"/>
+<dataEntry label="globals/Rez/Drawables" offset="994" parentId="Rez" symbolId="Drawables" type="module"/>
+<dataEntry label="globals/Rez/Layouts" offset="1041" parentId="Rez" symbolId="Layouts" type="module"/>
+<dataEntry label="globals/Rez/Menus" offset="1080" parentId="Rez" symbolId="Menus" type="module"/>
+<dataEntry label="globals/Rez/Fonts" offset="1111" parentId="Rez" symbolId="Fonts" type="module"/>
+<dataEntry label="globals/Rez/Strings" offset="1142" parentId="Rez" symbolId="Strings" type="module"/>
+<dataEntry label="globals/Rez/JsonData" offset="1189" parentId="Rez" symbolId="JsonData" type="module"/>
+</dataEntryOffsetMappings>
+<functions>
+<functionEntry accessMode="public" endPc="268435546" name="getApp" startPc="268435521">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435565" name="&lt;init&gt;" parent="TuneHintDelegate" startPc="268435547">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435736" name="onMenu" parent="TuneHintDelegate" startPc="268435566">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435757" name="initialize" parent="TuneHintDelegate" startPc="268435737">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435776" name="&lt;init&gt;" parent="TuneHintView" startPc="268435758">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="onShow" parent="TuneHintView">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435820" name="onLayout" parent="TuneHintView" startPc="268435777">
+<param id="dc"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435841" name="initialize" parent="TuneHintView" startPc="268435821">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="onHide" parent="TuneHintView">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435864" name="onUpdate" parent="TuneHintView" startPc="268435842">
+<param id="dc"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435883" name="&lt;init&gt;" parent="Rez" startPc="268435865">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435902" name="&lt;init&gt;" parent="TuneHintApp" startPc="268435884">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435905" name="onStart" parent="TuneHintApp" startPc="268435903">
+<param id="state"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435982" name="getInitialView" parent="TuneHintApp" startPc="268435906">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268436003" name="initialize" parent="TuneHintApp" startPc="268435983">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268436006" name="onStop" parent="TuneHintApp" startPc="268436004">
+<param id="state"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="&lt;init&gt;" parent="abctune">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268436069" name="initialize" parent="abctune" startPc="268436007">
+<param id="T"/>
+<param id="R"/>
+<param id="M"/>
+<param id="L"/>
+<param id="K"/>
+<param id="N"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268436080" name="getT" parent="abctune" startPc="268436070">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268436099" name="&lt;init&gt;" parent="MenuViewDelegate" startPc="268436081">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268436172" name="onMenuItem" parent="MenuViewDelegate" startPc="268436100">
+<param id="item"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268436193" name="initialize" parent="MenuViewDelegate" startPc="268436173">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="&lt;init&gt;" parent="Layouts">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="&lt;init&gt;" parent="Menus">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="&lt;init&gt;" parent="Fonts">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="&lt;init&gt;" parent="JsonData">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268436518" name="MainLayout" parent="Layouts" startPc="268436194">
+<param id="dc"/>
+<documentation/>
+</functionEntry>
+</functions>
+</debugInfo>

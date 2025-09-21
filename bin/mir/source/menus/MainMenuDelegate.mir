@@ -1,0 +1,32 @@
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\menus\MainMenuDelegate.mc"; @line = 1; ]
+import Toybox.WatchUi;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\menus\MainMenuDelegate.mc"; @line = 3; ]
+class MainMenuViewDelegate extends WatchUi.Menu2InputDelegate{
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\menus\MainMenuDelegate.mc"; @line = 3; ]
+    <init> {
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\menus\MainMenuDelegate.mc"; @line = 3; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\menus\MainMenuDelegate.mc"; @line = 4; @position = 16; ]
+    private
+    var _mainMenuView as View;
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\menus\MainMenuDelegate.mc"; @line = 7; ]
+    function initialize() as Void {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_menus_MainMenuDelegate_mc_7_26_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\menus\MainMenuDelegate.mc" 8 8 ]
+        %tmp.4 = getv ? :MainMenu;
+        %tmp.1 = newc %tmp.4 ();
+        %tmp.5 = as %tmp.1 MainMenu;
+        putv self :_mainMenuView %tmp.5;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\menus\MainMenuDelegate.mc" 9 8 ]
+        %tmp.7 = getv ? :Menu2InputDelegate;
+        %tmp.8 = getv function %tmp.7 :initialize;
+        invoke %tmp.7 %tmp.8();
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_menus_MainMenuDelegate_mc_7_26_stop:
+    }
+}
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\menus\MainMenuDelegate.mc"; @line = 1; ]
+<init> {
+}

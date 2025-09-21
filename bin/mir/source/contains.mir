@@ -1,0 +1,72 @@
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\contains.mc"; @line = 1; ]
+import Toybox.Lang;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\contains.mc"; @line = 4; ]
+function contains(array as Array<Char>, element as Char) as Boolean {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_4_68_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\contains.mc" 6 4 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_6_4_if_stmt:
+    %tmp.2 = lgetv %array;
+    %tmp.3 = null;
+    %tmp.4 = eq %tmp.2 %tmp.3;
+    bf %tmp.4 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_6_4_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_6_4_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_6_23_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\contains.mc" 7 8 ]
+    %tmp.5 = false;
+    ret %tmp.5;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_6_23_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_6_4_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_6_4_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\contains.mc" 10 4 ]
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_4_68_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_4_68_stop" ]
+    %length.1 = local;
+    %tmp.6 = lgetv %array;
+    %tmp.7 = getv function %tmp.6 :size;
+    %tmp.8 = invoke %tmp.6 %tmp.7();
+    lputv %length.1 %tmp.8;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\contains.mc" 11 4 ]
+    for @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_11_4_for_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_11_4_for_incr @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_11_4_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_11_4_for_init:
+    [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_11_4_for_begin" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_11_4_for_end" ]
+    %i.2 = local;
+    %tmp.9 = 0;
+    lputv %i.2 %tmp.9;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_11_4_for_test:
+    %tmp.11 = lgetv %i.2;
+    %tmp.13 = lgetv %length.1;
+    %tmp.14 = lt %tmp.11 %tmp.13;
+    bf %tmp.14 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_11_4_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_11_4_for_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_11_37_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\contains.mc" 12 8 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_12_8_if_stmt:
+    %tmp.16 = lgetv %array;
+    %tmp.18 = lgetv %i.2;
+    %tmp.19 = agetv %tmp.16 %tmp.18;
+    %tmp.21 = lgetv %element;
+    %tmp.22 = eq %tmp.19 %tmp.21;
+    bf %tmp.22 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_12_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_12_8_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_12_33_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\contains.mc" 13 12 ]
+    %tmp.23 = true;
+    ret %tmp.23;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_12_33_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_12_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_12_8_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_11_37_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_11_4_for_incr:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\contains.mc" 11 ]
+    %tmp.26 = lgetv %i.2;
+    %tmp.27 = add %tmp.26 1;
+    lputv %i.2 %tmp.27;
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_11_4_for_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_11_4_for_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\contains.mc" 17 4 ]
+    %tmp.28 = false;
+    ret %tmp.28;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_contains_mc_4_68_stop:
+}
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\contains.mc"; @line = 1; ]
+<init> {
+}

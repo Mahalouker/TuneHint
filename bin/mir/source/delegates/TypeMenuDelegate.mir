@@ -1,0 +1,904 @@
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc"; @line = 1; ]
+import Toybox.Lang;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc"; @line = 2; ]
+import Toybox.WatchUi;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc"; @line = 3; ]
+using Toybox.System;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc"; @line = 5; @position = 4; ]
+var typeSymbol as Symbol = :defaultSymbol;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc"; @line = 6; @position = 4; ]
+var setSymbols as Array<Symbol>;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc"; @line = 7; @position = 4; ]
+var setNames as Array<String>;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc"; @line = 9; ]
+class TypeMenuDelegate extends WatchUi.MenuInputDelegate{
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc"; @line = 9; ]
+    <init> {
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc"; @line = 9; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc"; @line = 11; ]
+    function initialize() as Void {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_11_26_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 12 8 ]
+        %tmp.2 = getv ? :MenuInputDelegate;
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_11_26_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc"; @line = 15; ]
+    function onMenuItem(item) {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_15_30_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 16 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_15_30_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_15_30_stop" ]
+        %menu.1 = local;
+        %tmp.3 = getm $.Toybox.WatchUi;
+        %tmp.4 = getv function ? %tmp.3 :Menu;
+        %tmp.1 = newc %tmp.4 ();
+        lputv %menu.1 %tmp.1;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 17 8 ]
+        %tmp.6 = lgetv %item;
+        putv self :typeSymbol %tmp.6;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 19 8 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_19_8_if_stmt:
+        %tmp.8 = getv ? :typeSymbol;
+        %tmp.10 = const :jig32;
+        %tmp.11 = eq %tmp.8 %tmp.10;
+        bf %tmp.11 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_19_8_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_19_8_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_19_34_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 20 12 ]
+        %tmp.12 = self;
+        %tmp.13 = getv function %tmp.12 :set32Jigs;
+        invoke %tmp.12 %tmp.13();
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 21 12 ]
+        %tmp.14 = lgetv %menu.1;
+        %tmp.15 = getv function %tmp.14 :setTitle;
+        %tmp.16 = "32 Jigs";
+        invoke %tmp.14 %tmp.15(%tmp.16);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_19_34_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_19_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_19_8_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 22 15 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_22_15_if_stmt:
+        %tmp.18 = getv ? :typeSymbol;
+        %tmp.20 = const :reel32;
+        %tmp.21 = eq %tmp.18 %tmp.20;
+        bf %tmp.21 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_22_15_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_22_15_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_22_42_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 23 12 ]
+        %tmp.22 = self;
+        %tmp.23 = getv function %tmp.22 :set32Reels;
+        invoke %tmp.22 %tmp.23();
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 24 12 ]
+        %tmp.24 = lgetv %menu.1;
+        %tmp.25 = getv function %tmp.24 :setTitle;
+        %tmp.26 = "32 Reels";
+        invoke %tmp.24 %tmp.25(%tmp.26);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_22_42_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_22_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_22_15_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 25 15 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_25_15_if_stmt:
+        %tmp.28 = getv ? :typeSymbol;
+        %tmp.30 = const :jig48;
+        %tmp.31 = eq %tmp.28 %tmp.30;
+        bf %tmp.31 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_25_15_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_25_15_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_25_41_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 26 12 ]
+        %tmp.32 = self;
+        %tmp.33 = getv function %tmp.32 :set48Jigs;
+        invoke %tmp.32 %tmp.33();
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 27 12 ]
+        %tmp.34 = lgetv %menu.1;
+        %tmp.35 = getv function %tmp.34 :setTitle;
+        %tmp.36 = "48 Jigs";
+        invoke %tmp.34 %tmp.35(%tmp.36);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_25_41_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_25_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_25_15_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 28 15 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_28_15_if_stmt:
+        %tmp.38 = getv ? :typeSymbol;
+        %tmp.40 = const :reel48;
+        %tmp.41 = eq %tmp.38 %tmp.40;
+        bf %tmp.41 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_28_15_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_28_15_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_28_42_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 29 12 ]
+        %tmp.42 = self;
+        %tmp.43 = getv function %tmp.42 :set48Reels;
+        invoke %tmp.42 %tmp.43();
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 30 12 ]
+        %tmp.44 = lgetv %menu.1;
+        %tmp.45 = getv function %tmp.44 :setTitle;
+        %tmp.46 = "48 Reels";
+        invoke %tmp.44 %tmp.45(%tmp.46);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_28_42_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_28_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_28_15_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 31 15 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_31_15_if_stmt:
+        %tmp.48 = getv ? :typeSymbol;
+        %tmp.50 = const :slipjig;
+        %tmp.51 = eq %tmp.48 %tmp.50;
+        bf %tmp.51 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_31_15_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_31_15_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_31_43_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 32 12 ]
+        %tmp.52 = self;
+        %tmp.53 = getv function %tmp.52 :setSlipJigs;
+        invoke %tmp.52 %tmp.53();
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 33 12 ]
+        %tmp.54 = lgetv %menu.1;
+        %tmp.55 = getv function %tmp.54 :setTitle;
+        %tmp.56 = "Slip Jigs";
+        invoke %tmp.54 %tmp.55(%tmp.56);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_31_43_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_31_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_31_15_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 34 15 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_34_15_if_stmt:
+        %tmp.58 = getv ? :typeSymbol;
+        %tmp.60 = const :polka;
+        %tmp.61 = eq %tmp.58 %tmp.60;
+        bf %tmp.61 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_34_15_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_34_15_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_34_41_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 35 12 ]
+        %tmp.62 = self;
+        %tmp.63 = getv function %tmp.62 :setPolkas;
+        invoke %tmp.62 %tmp.63();
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 36 12 ]
+        %tmp.64 = lgetv %menu.1;
+        %tmp.65 = getv function %tmp.64 :setTitle;
+        %tmp.66 = "Polkas";
+        invoke %tmp.64 %tmp.65(%tmp.66);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_34_41_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_34_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_34_15_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 37 15 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_37_15_if_stmt:
+        %tmp.68 = getv ? :typeSymbol;
+        %tmp.70 = const :hornpipe;
+        %tmp.71 = eq %tmp.68 %tmp.70;
+        bf %tmp.71 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_37_15_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_37_15_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_37_44_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 38 12 ]
+        %tmp.72 = self;
+        %tmp.73 = getv function %tmp.72 :setHornpipes;
+        invoke %tmp.72 %tmp.73();
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 39 12 ]
+        %tmp.74 = lgetv %menu.1;
+        %tmp.75 = getv function %tmp.74 :setTitle;
+        %tmp.76 = "Hornpipes";
+        invoke %tmp.74 %tmp.75(%tmp.76);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_37_44_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_37_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_37_15_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 40 15 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_40_15_if_stmt:
+        %tmp.78 = getv ? :typeSymbol;
+        %tmp.80 = const :waltz;
+        %tmp.81 = eq %tmp.78 %tmp.80;
+        bf %tmp.81 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_40_15_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_40_15_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_40_41_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 41 12 ]
+        %tmp.82 = self;
+        %tmp.83 = getv function %tmp.82 :setWaltzes;
+        invoke %tmp.82 %tmp.83();
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 42 12 ]
+        %tmp.84 = lgetv %menu.1;
+        %tmp.85 = getv function %tmp.84 :setTitle;
+        %tmp.86 = "Waltzes";
+        invoke %tmp.84 %tmp.85(%tmp.86);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_40_41_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_40_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_40_15_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 43 15 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_43_15_if_stmt:
+        %tmp.88 = getv ? :typeSymbol;
+        %tmp.90 = const :march;
+        %tmp.91 = eq %tmp.88 %tmp.90;
+        bf %tmp.91 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_43_15_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_43_15_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_43_41_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 44 12 ]
+        %tmp.92 = self;
+        %tmp.93 = getv function %tmp.92 :setMarches;
+        invoke %tmp.92 %tmp.93();
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 45 12 ]
+        %tmp.94 = lgetv %menu.1;
+        %tmp.95 = getv function %tmp.94 :setTitle;
+        %tmp.96 = "Marches";
+        invoke %tmp.94 %tmp.95(%tmp.96);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_43_41_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_43_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_43_15_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 46 15 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_46_15_if_stmt:
+        %tmp.98 = getv ? :typeSymbol;
+        %tmp.100 = const :special;
+        %tmp.101 = eq %tmp.98 %tmp.100;
+        bf %tmp.101 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_46_15_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_46_15_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_46_43_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 47 12 ]
+        %tmp.102 = self;
+        %tmp.103 = getv function %tmp.102 :setSpecial;
+        invoke %tmp.102 %tmp.103();
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 48 12 ]
+        %tmp.104 = lgetv %menu.1;
+        %tmp.105 = getv function %tmp.104 :setTitle;
+        %tmp.106 = "Special Sets";
+        invoke %tmp.104 %tmp.105(%tmp.106);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_46_43_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_46_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_46_15_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 49 15 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_49_15_if_stmt:
+        %tmp.108 = getv ? :typeSymbol;
+        %tmp.110 = const :showjig;
+        %tmp.111 = eq %tmp.108 %tmp.110;
+        bf %tmp.111 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_49_15_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_49_15_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_49_43_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 50 12 ]
+        %tmp.112 = self;
+        %tmp.113 = getv function %tmp.112 :setShowJigs;
+        invoke %tmp.112 %tmp.113();
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 51 12 ]
+        %tmp.114 = lgetv %menu.1;
+        %tmp.115 = getv function %tmp.114 :setTitle;
+        %tmp.116 = "Show Jigs";
+        invoke %tmp.114 %tmp.115(%tmp.116);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_49_43_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_49_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_49_15_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 52 15 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_52_15_if_stmt:
+        %tmp.118 = getv ? :typeSymbol;
+        %tmp.120 = const :showreel;
+        %tmp.121 = eq %tmp.118 %tmp.120;
+        bf %tmp.121 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_52_15_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_52_15_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_52_44_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 53 12 ]
+        %tmp.122 = self;
+        %tmp.123 = getv function %tmp.122 :setShowReels;
+        invoke %tmp.122 %tmp.123();
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 54 12 ]
+        %tmp.124 = lgetv %menu.1;
+        %tmp.125 = getv function %tmp.124 :setTitle;
+        %tmp.126 = "Show Reels";
+        invoke %tmp.124 %tmp.125(%tmp.126);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_52_44_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_52_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_52_15_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 55 15 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_55_15_if_stmt:
+        %tmp.128 = getv ? :typeSymbol;
+        %tmp.130 = const :air;
+        %tmp.131 = eq %tmp.128 %tmp.130;
+        bf %tmp.131 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_55_15_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_55_15_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_55_39_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 56 12 ]
+        %tmp.132 = self;
+        %tmp.133 = getv function %tmp.132 :setAirs;
+        invoke %tmp.132 %tmp.133();
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 57 12 ]
+        %tmp.134 = lgetv %menu.1;
+        %tmp.135 = getv function %tmp.134 :setTitle;
+        %tmp.136 = "Airs";
+        invoke %tmp.134 %tmp.135(%tmp.136);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_55_39_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_55_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_55_15_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 58 15 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_58_15_if_stmt:
+        %tmp.138 = getv ? :typeSymbol;
+        %tmp.140 = const :song;
+        %tmp.141 = eq %tmp.138 %tmp.140;
+        bf %tmp.141 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_58_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_58_15_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_58_40_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 59 12 ]
+        %tmp.142 = self;
+        %tmp.143 = getv function %tmp.142 :setSongs;
+        invoke %tmp.142 %tmp.143();
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 60 12 ]
+        %tmp.144 = lgetv %menu.1;
+        %tmp.145 = getv function %tmp.144 :setTitle;
+        %tmp.146 = "Song";
+        invoke %tmp.144 %tmp.145(%tmp.146);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_58_40_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_58_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_58_15_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_55_15_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_52_15_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_49_15_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_46_15_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_43_15_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_40_15_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_37_15_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_34_15_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_31_15_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_28_15_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_25_15_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_22_15_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_19_8_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 63 8 ]
+        for @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_63_8_for_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_63_8_for_incr @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_63_8_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_63_8_for_init:
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_63_8_for_begin" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_63_8_for_end" ]
+        %i.2 = local;
+        %tmp.147 = 0;
+        lputv %i.2 %tmp.147;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_63_8_for_test:
+        %tmp.149 = lgetv %i.2;
+        %tmp.151 = getv ? :setSymbols;
+        %tmp.152 = getv function %tmp.151 :size;
+        %tmp.153 = invoke %tmp.151 %tmp.152();
+        %tmp.154 = lt %tmp.149 %tmp.153;
+        bf %tmp.154 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_63_8_for_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_63_8_for_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_63_52_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 64 12 ]
+        %tmp.155 = lgetv %menu.1;
+        %tmp.156 = getv function %tmp.155 :addItem;
+        %tmp.158 = getv ? :setNames;
+        %tmp.160 = lgetv %i.2;
+        %tmp.161 = agetv %tmp.158 %tmp.160;
+        %tmp.163 = getv ? :setSymbols;
+        %tmp.165 = lgetv %i.2;
+        %tmp.166 = agetv %tmp.163 %tmp.165;
+        invoke %tmp.155 %tmp.156(%tmp.161, %tmp.166);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_63_52_stop:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_63_8_for_incr:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 63 ]
+        %tmp.169 = lgetv %i.2;
+        %tmp.170 = add %tmp.169 1;
+        lputv %i.2 %tmp.170;
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_63_8_for_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_63_8_for_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 66 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_15_30_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_15_30_stop" ]
+        %delegate.3 = local;
+        %tmp.174 = getv ? :SetMenuDelegate;
+        %tmp.171 = newc %tmp.174 ();
+        lputv %delegate.3 %tmp.171;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 67 8 ]
+        %tmp.175 = getm $.Toybox.WatchUi;
+        %tmp.176 = getv function %tmp.175 :pushView;
+        %tmp.178 = lgetv %menu.1;
+        %tmp.180 = lgetv %delegate.3;
+        %tmp.181 = getm $.Toybox.WatchUi;
+        %tmp.182 = getv %tmp.181 :SLIDE_IMMEDIATE;
+        invoke %tmp.175 %tmp.176(%tmp.178, %tmp.180, %tmp.182);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_15_30_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc"; @line = 70; ]
+    function set32Jigs() as Void {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_70_33_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 71 8 ]
+        %tmp.1 = newa Array<Symbol> 12;
+        %tmp.3 = const :Carol;
+        %tmp.4 = dup %tmp.1;
+        %tmp.5 = aputv %tmp.4 0 %tmp.3;
+        %tmp.7 = const :Cat;
+        %tmp.8 = dup %tmp.5;
+        %tmp.9 = aputv %tmp.8 1 %tmp.7;
+        %tmp.11 = const :Cumberland;
+        %tmp.12 = dup %tmp.9;
+        %tmp.13 = aputv %tmp.12 2 %tmp.11;
+        %tmp.15 = const :Rainbow;
+        %tmp.16 = dup %tmp.13;
+        %tmp.17 = aputv %tmp.16 3 %tmp.15;
+        %tmp.19 = const :Flora;
+        %tmp.20 = dup %tmp.17;
+        %tmp.21 = aputv %tmp.20 4 %tmp.19;
+        %tmp.23 = const :Irish;
+        %tmp.24 = dup %tmp.21;
+        %tmp.25 = aputv %tmp.24 5 %tmp.23;
+        %tmp.27 = const :Old;
+        %tmp.28 = dup %tmp.25;
+        %tmp.29 = aputv %tmp.28 6 %tmp.27;
+        %tmp.31 = const :Rory;
+        %tmp.32 = dup %tmp.29;
+        %tmp.33 = aputv %tmp.32 7 %tmp.31;
+        %tmp.35 = const :Soundcheck;
+        %tmp.36 = dup %tmp.33;
+        %tmp.37 = aputv %tmp.36 8 %tmp.35;
+        %tmp.39 = const :Dragon;
+        %tmp.40 = dup %tmp.37;
+        %tmp.41 = aputv %tmp.40 9 %tmp.39;
+        %tmp.43 = const :Knife;
+        %tmp.44 = dup %tmp.41;
+        %tmp.45 = aputv %tmp.44 10 %tmp.43;
+        %tmp.47 = const :Star;
+        %tmp.48 = dup %tmp.45;
+        %tmp.49 = aputv %tmp.48 11 %tmp.47;
+        putv self :setSymbols %tmp.49;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 74 8 ]
+        %tmp.50 = newa Array<String> 12;
+        %tmp.51 = "Carol Gibson's";
+        %tmp.52 = dup %tmp.50;
+        %tmp.53 = aputv %tmp.52 0 %tmp.51;
+        %tmp.54 = "Cat that Ate the Candle";
+        %tmp.55 = dup %tmp.53;
+        %tmp.56 = aputv %tmp.55 1 %tmp.54;
+        %tmp.57 = "Cumberland Set";
+        %tmp.58 = dup %tmp.56;
+        %tmp.59 = aputv %tmp.58 2 %tmp.57;
+        %tmp.60 = "Dance Above the Rainbow";
+        %tmp.61 = dup %tmp.59;
+        %tmp.62 = aputv %tmp.61 3 %tmp.60;
+        %tmp.63 = "Flora MacAulay's";
+        %tmp.64 = dup %tmp.62;
+        %tmp.65 = aputv %tmp.64 4 %tmp.63;
+        %tmp.66 = "Irish Jigs";
+        %tmp.67 = dup %tmp.65;
+        %tmp.68 = aputv %tmp.67 5 %tmp.66;
+        %tmp.69 = "Old Favourite";
+        %tmp.70 = dup %tmp.68;
+        %tmp.71 = aputv %tmp.70 6 %tmp.69;
+        %tmp.72 = "Rory Gallagher's";
+        %tmp.73 = dup %tmp.71;
+        %tmp.74 = aputv %tmp.73 7 %tmp.72;
+        %tmp.75 = "Soundcheck Jigs";
+        %tmp.76 = dup %tmp.74;
+        %tmp.77 = aputv %tmp.76 8 %tmp.75;
+        %tmp.78 = "Muckin' out the Dragon";
+        %tmp.79 = dup %tmp.77;
+        %tmp.80 = aputv %tmp.79 9 %tmp.78;
+        %tmp.81 = "Pull the Knife";
+        %tmp.82 = dup %tmp.80;
+        %tmp.83 = aputv %tmp.82 10 %tmp.81;
+        %tmp.84 = "Star Hunters";
+        %tmp.85 = dup %tmp.83;
+        %tmp.86 = aputv %tmp.85 11 %tmp.84;
+        putv self :setNames %tmp.86;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_70_33_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc"; @line = 81; ]
+    function set32Reels() as Void {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_81_34_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 82 8 ]
+        %tmp.1 = newa Array<Symbol> 9;
+        %tmp.3 = const :Double;
+        %tmp.4 = dup %tmp.1;
+        %tmp.5 = aputv %tmp.4 0 %tmp.3;
+        %tmp.7 = const :Clocks;
+        %tmp.8 = dup %tmp.5;
+        %tmp.9 = aputv %tmp.8 1 %tmp.7;
+        %tmp.11 = const :English;
+        %tmp.12 = dup %tmp.9;
+        %tmp.13 = aputv %tmp.12 2 %tmp.11;
+        %tmp.15 = const :Irish;
+        %tmp.16 = dup %tmp.13;
+        %tmp.17 = aputv %tmp.16 3 %tmp.15;
+        %tmp.19 = const :Scots1;
+        %tmp.20 = dup %tmp.17;
+        %tmp.21 = aputv %tmp.20 4 %tmp.19;
+        %tmp.23 = const :Scots5;
+        %tmp.24 = dup %tmp.21;
+        %tmp.25 = aputv %tmp.24 5 %tmp.23;
+        %tmp.27 = const :Molecule;
+        %tmp.28 = dup %tmp.25;
+        %tmp.29 = aputv %tmp.28 6 %tmp.27;
+        %tmp.31 = const :ShetReels;
+        %tmp.32 = dup %tmp.29;
+        %tmp.33 = aputv %tmp.32 7 %tmp.31;
+        %tmp.35 = const :Transatlantic;
+        %tmp.36 = dup %tmp.33;
+        %tmp.37 = aputv %tmp.36 8 %tmp.35;
+        putv self :setSymbols %tmp.37;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 85 8 ]
+        %tmp.38 = newa Array<String> 9;
+        %tmp.39 = "Double Flats";
+        %tmp.40 = dup %tmp.38;
+        %tmp.41 = aputv %tmp.40 0 %tmp.39;
+        %tmp.42 = "Killin' Clocks";
+        %tmp.43 = dup %tmp.41;
+        %tmp.44 = aputv %tmp.43 1 %tmp.42;
+        %tmp.45 = "Mostly English Reels";
+        %tmp.46 = dup %tmp.44;
+        %tmp.47 = aputv %tmp.46 2 %tmp.45;
+        %tmp.48 = "Mostly Irish Reels";
+        %tmp.49 = dup %tmp.47;
+        %tmp.50 = aputv %tmp.49 3 %tmp.48;
+        %tmp.51 = "Scottish Reels 1";
+        %tmp.52 = dup %tmp.50;
+        %tmp.53 = aputv %tmp.52 4 %tmp.51;
+        %tmp.54 = "Scottish Reels 5";
+        %tmp.55 = dup %tmp.53;
+        %tmp.56 = aputv %tmp.55 5 %tmp.54;
+        %tmp.57 = "Shetland Molecule";
+        %tmp.58 = dup %tmp.56;
+        %tmp.59 = aputv %tmp.58 6 %tmp.57;
+        %tmp.60 = "Shetland Reels";
+        %tmp.61 = dup %tmp.59;
+        %tmp.62 = aputv %tmp.61 7 %tmp.60;
+        %tmp.63 = "Transatlantic Reels";
+        %tmp.64 = dup %tmp.62;
+        %tmp.65 = aputv %tmp.64 8 %tmp.63;
+        putv self :setNames %tmp.65;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_81_34_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc"; @line = 91; ]
+    function set48Jigs() as Void {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_91_33_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 92 8 ]
+        %tmp.1 = newa Array<Symbol> 2;
+        %tmp.3 = const :Dusty;
+        %tmp.4 = dup %tmp.1;
+        %tmp.5 = aputv %tmp.4 0 %tmp.3;
+        %tmp.7 = const :Peggys;
+        %tmp.8 = dup %tmp.5;
+        %tmp.9 = aputv %tmp.8 1 %tmp.7;
+        putv self :setSymbols %tmp.9;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 95 8 ]
+        %tmp.10 = newa Array<String> 2;
+        %tmp.11 = "Dusty Windowsills";
+        %tmp.12 = dup %tmp.10;
+        %tmp.13 = aputv %tmp.12 0 %tmp.11;
+        %tmp.14 = "Peggy's Nettles";
+        %tmp.15 = dup %tmp.13;
+        %tmp.16 = aputv %tmp.15 1 %tmp.14;
+        putv self :setNames %tmp.16;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_91_33_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc"; @line = 100; ]
+    function set48Reels() as Void {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_100_34_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 101 8 ]
+        %tmp.1 = newa Array<Symbol> 1;
+        %tmp.3 = const :Durrow;
+        %tmp.4 = dup %tmp.1;
+        %tmp.5 = aputv %tmp.4 0 %tmp.3;
+        putv self :setSymbols %tmp.5;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 104 8 ]
+        %tmp.6 = newa Array<String> 1;
+        %tmp.7 = "Trip to Durrow";
+        %tmp.8 = dup %tmp.6;
+        %tmp.9 = aputv %tmp.8 0 %tmp.7;
+        putv self :setNames %tmp.9;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_100_34_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc"; @line = 109; ]
+    function setSlipJigs() as Void {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_109_35_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 110 8 ]
+        %tmp.1 = newa Array<Symbol> 2;
+        %tmp.3 = const :Fox;
+        %tmp.4 = dup %tmp.1;
+        %tmp.5 = aputv %tmp.4 0 %tmp.3;
+        %tmp.7 = const :Whiskey;
+        %tmp.8 = dup %tmp.5;
+        %tmp.9 = aputv %tmp.8 1 %tmp.7;
+        putv self :setSymbols %tmp.9;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 113 8 ]
+        %tmp.10 = newa Array<String> 2;
+        %tmp.11 = "Foxhunters";
+        %tmp.12 = dup %tmp.10;
+        %tmp.13 = aputv %tmp.12 0 %tmp.11;
+        %tmp.14 = "Whiskey Exiles";
+        %tmp.15 = dup %tmp.13;
+        %tmp.16 = aputv %tmp.15 1 %tmp.14;
+        putv self :setNames %tmp.16;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_109_35_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc"; @line = 118; ]
+    function setPolkas() as Void {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_118_33_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 119 8 ]
+        %tmp.1 = newa Array<Symbol> 3;
+        %tmp.3 = const :Angus;
+        %tmp.4 = dup %tmp.1;
+        %tmp.5 = aputv %tmp.4 0 %tmp.3;
+        %tmp.7 = const :Animal;
+        %tmp.8 = dup %tmp.5;
+        %tmp.9 = aputv %tmp.8 1 %tmp.7;
+        %tmp.11 = const :Oxo;
+        %tmp.12 = dup %tmp.9;
+        %tmp.13 = aputv %tmp.12 2 %tmp.11;
+        putv self :setSymbols %tmp.13;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 122 8 ]
+        %tmp.14 = newa Array<String> 3;
+        %tmp.15 = "Angus Polkas";
+        %tmp.16 = dup %tmp.14;
+        %tmp.17 = aputv %tmp.16 0 %tmp.15;
+        %tmp.18 = "Animal Polkas";
+        %tmp.19 = dup %tmp.17;
+        %tmp.20 = aputv %tmp.19 1 %tmp.18;
+        %tmp.21 = "Oxo Reels";
+        %tmp.22 = dup %tmp.20;
+        %tmp.23 = aputv %tmp.22 2 %tmp.21;
+        putv self :setNames %tmp.23;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_118_33_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc"; @line = 127; ]
+    function setHornpipes() as Void {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_127_36_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 128 8 ]
+        %tmp.1 = newa Array<Symbol> 3;
+        %tmp.3 = const :Downwards;
+        %tmp.4 = dup %tmp.1;
+        %tmp.5 = aputv %tmp.4 0 %tmp.3;
+        %tmp.7 = const :Morning;
+        %tmp.8 = dup %tmp.5;
+        %tmp.9 = aputv %tmp.8 1 %tmp.7;
+        %tmp.11 = const :Uttoxeter;
+        %tmp.12 = dup %tmp.9;
+        %tmp.13 = aputv %tmp.12 2 %tmp.11;
+        putv self :setSymbols %tmp.13;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 131 8 ]
+        %tmp.14 = newa Array<String> 3;
+        %tmp.15 = "Downwards Robertson";
+        %tmp.16 = dup %tmp.14;
+        %tmp.17 = aputv %tmp.16 0 %tmp.15;
+        %tmp.18 = "Morning Star";
+        %tmp.19 = dup %tmp.17;
+        %tmp.20 = aputv %tmp.19 1 %tmp.18;
+        %tmp.21 = "Uttoxeter Swing";
+        %tmp.22 = dup %tmp.20;
+        %tmp.23 = aputv %tmp.22 2 %tmp.21;
+        putv self :setNames %tmp.23;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_127_36_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc"; @line = 136; ]
+    function setWaltzes() as Void {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_136_34_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 137 8 ]
+        %tmp.1 = newa Array<Symbol> 4;
+        %tmp.3 = const :Belle;
+        %tmp.4 = dup %tmp.1;
+        %tmp.5 = aputv %tmp.4 0 %tmp.3;
+        %tmp.7 = const :Farquhar;
+        %tmp.8 = dup %tmp.5;
+        %tmp.9 = aputv %tmp.8 1 %tmp.7;
+        %tmp.11 = const :Northumbrian;
+        %tmp.12 = dup %tmp.9;
+        %tmp.13 = aputv %tmp.12 2 %tmp.11;
+        %tmp.15 = const :Rosza;
+        %tmp.16 = dup %tmp.13;
+        %tmp.17 = aputv %tmp.16 3 %tmp.15;
+        putv self :setSymbols %tmp.17;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 140 8 ]
+        %tmp.18 = newa Array<String> 4;
+        %tmp.19 = "Belle Mere's";
+        %tmp.20 = dup %tmp.18;
+        %tmp.21 = aputv %tmp.20 0 %tmp.19;
+        %tmp.22 = "Farquhar and Hettie's";
+        %tmp.23 = dup %tmp.21;
+        %tmp.24 = aputv %tmp.23 1 %tmp.22;
+        %tmp.25 = "Northumbrian Waltzes";
+        %tmp.26 = dup %tmp.24;
+        %tmp.27 = aputv %tmp.26 2 %tmp.25;
+        %tmp.28 = "Rosza";
+        %tmp.29 = dup %tmp.27;
+        %tmp.30 = aputv %tmp.29 3 %tmp.28;
+        putv self :setNames %tmp.30;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_136_34_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc"; @line = 145; ]
+    function setMarches() as Void {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_145_34_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 146 8 ]
+        %tmp.1 = newa Array<Symbol> 2;
+        %tmp.3 = const :Marches1;
+        %tmp.4 = dup %tmp.1;
+        %tmp.5 = aputv %tmp.4 0 %tmp.3;
+        %tmp.7 = const :Marches2;
+        %tmp.8 = dup %tmp.5;
+        %tmp.9 = aputv %tmp.8 1 %tmp.7;
+        putv self :setSymbols %tmp.9;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 149 8 ]
+        %tmp.10 = newa Array<String> 2;
+        %tmp.11 = "Marches 1";
+        %tmp.12 = dup %tmp.10;
+        %tmp.13 = aputv %tmp.12 0 %tmp.11;
+        %tmp.14 = "Marches 2";
+        %tmp.15 = dup %tmp.13;
+        %tmp.16 = aputv %tmp.15 1 %tmp.14;
+        putv self :setNames %tmp.16;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_145_34_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc"; @line = 154; ]
+    function setSpecial() as Void {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_154_34_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 155 8 ]
+        %tmp.1 = newa Array<Symbol> 5;
+        %tmp.3 = const :Canadian;
+        %tmp.4 = dup %tmp.1;
+        %tmp.5 = aputv %tmp.4 0 %tmp.3;
+        %tmp.7 = const :Dashing;
+        %tmp.8 = dup %tmp.5;
+        %tmp.9 = aputv %tmp.8 1 %tmp.7;
+        %tmp.11 = const :Gay;
+        %tmp.12 = dup %tmp.9;
+        %tmp.13 = aputv %tmp.12 2 %tmp.11;
+        %tmp.15 = const :Special;
+        %tmp.16 = dup %tmp.13;
+        %tmp.17 = aputv %tmp.16 3 %tmp.15;
+        %tmp.19 = const :Strip;
+        %tmp.20 = dup %tmp.17;
+        %tmp.21 = aputv %tmp.20 4 %tmp.19;
+        putv self :setSymbols %tmp.21;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 158 8 ]
+        %tmp.22 = newa Array<String> 5;
+        %tmp.23 = "Canadian Barn Dance";
+        %tmp.24 = dup %tmp.22;
+        %tmp.25 = aputv %tmp.24 0 %tmp.23;
+        %tmp.26 = "Dashing White Sergeant";
+        %tmp.27 = dup %tmp.25;
+        %tmp.28 = aputv %tmp.27 1 %tmp.26;
+        %tmp.29 = "Gay Gordons";
+        %tmp.30 = dup %tmp.28;
+        %tmp.31 = aputv %tmp.30 2 %tmp.29;
+        %tmp.32 = "Special Dances";
+        %tmp.33 = dup %tmp.31;
+        %tmp.34 = aputv %tmp.33 3 %tmp.32;
+        %tmp.35 = "Strip The Willow";
+        %tmp.36 = dup %tmp.34;
+        %tmp.37 = aputv %tmp.36 4 %tmp.35;
+        putv self :setNames %tmp.37;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_154_34_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc"; @line = 163; ]
+    function setShowJigs() as Void {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_163_35_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 164 8 ]
+        %tmp.1 = newa Array<Symbol> 4;
+        %tmp.3 = const :Darth;
+        %tmp.4 = dup %tmp.1;
+        %tmp.5 = aputv %tmp.4 0 %tmp.3;
+        %tmp.7 = const :Holm;
+        %tmp.8 = dup %tmp.5;
+        %tmp.9 = aputv %tmp.8 1 %tmp.7;
+        %tmp.11 = const :Horizonto;
+        %tmp.12 = dup %tmp.9;
+        %tmp.13 = aputv %tmp.12 2 %tmp.11;
+        %tmp.15 = const :Zycanthos;
+        %tmp.16 = dup %tmp.13;
+        %tmp.17 = aputv %tmp.16 3 %tmp.15;
+        putv self :setSymbols %tmp.17;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 167 8 ]
+        %tmp.18 = newa Array<String> 4;
+        %tmp.19 = "Darth Vader's Fence";
+        %tmp.20 = dup %tmp.18;
+        %tmp.21 = aputv %tmp.20 0 %tmp.19;
+        %tmp.22 = "Holm Sweet Home";
+        %tmp.23 = dup %tmp.21;
+        %tmp.24 = aputv %tmp.23 1 %tmp.22;
+        %tmp.25 = "Horizonto";
+        %tmp.26 = dup %tmp.24;
+        %tmp.27 = aputv %tmp.26 2 %tmp.25;
+        %tmp.28 = "Zycanthos";
+        %tmp.29 = dup %tmp.27;
+        %tmp.30 = aputv %tmp.29 3 %tmp.28;
+        putv self :setNames %tmp.30;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_163_35_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc"; @line = 172; ]
+    function setShowReels() as Void {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_172_36_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 173 8 ]
+        %tmp.1 = newa Array<Symbol> 7;
+        %tmp.3 = const :Boxing;
+        %tmp.4 = dup %tmp.1;
+        %tmp.5 = aputv %tmp.4 0 %tmp.3;
+        %tmp.7 = const :Congress;
+        %tmp.8 = dup %tmp.5;
+        %tmp.9 = aputv %tmp.8 1 %tmp.7;
+        %tmp.11 = const :Islay;
+        %tmp.12 = dup %tmp.9;
+        %tmp.13 = aputv %tmp.12 2 %tmp.11;
+        %tmp.15 = const :Knockdhu;
+        %tmp.16 = dup %tmp.13;
+        %tmp.17 = aputv %tmp.16 3 %tmp.15;
+        %tmp.19 = const :Lovers;
+        %tmp.20 = dup %tmp.17;
+        %tmp.21 = aputv %tmp.20 4 %tmp.19;
+        %tmp.23 = const :Maggies;
+        %tmp.24 = dup %tmp.21;
+        %tmp.25 = aputv %tmp.24 5 %tmp.23;
+        %tmp.27 = const :Tee;
+        %tmp.28 = dup %tmp.25;
+        %tmp.29 = aputv %tmp.28 6 %tmp.27;
+        putv self :setSymbols %tmp.29;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 176 8 ]
+        %tmp.30 = newa Array<String> 7;
+        %tmp.31 = "Boxing Flight";
+        %tmp.32 = dup %tmp.30;
+        %tmp.33 = aputv %tmp.32 0 %tmp.31;
+        %tmp.34 = "Congress";
+        %tmp.35 = dup %tmp.33;
+        %tmp.36 = aputv %tmp.35 1 %tmp.34;
+        %tmp.37 = "Islay in da Mornin'";
+        %tmp.38 = dup %tmp.36;
+        %tmp.39 = aputv %tmp.38 2 %tmp.37;
+        %tmp.40 = "Knockdhu";
+        %tmp.41 = dup %tmp.39;
+        %tmp.42 = aputv %tmp.41 3 %tmp.40;
+        %tmp.43 = "Lovers' Reels";
+        %tmp.44 = dup %tmp.42;
+        %tmp.45 = aputv %tmp.44 4 %tmp.43;
+        %tmp.46 = "Maggie's Pancakes";
+        %tmp.47 = dup %tmp.45;
+        %tmp.48 = aputv %tmp.47 5 %tmp.46;
+        %tmp.49 = "Tee Reels";
+        %tmp.50 = dup %tmp.48;
+        %tmp.51 = aputv %tmp.50 6 %tmp.49;
+        putv self :setNames %tmp.51;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_172_36_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc"; @line = 182; ]
+    function setAirs() as Void {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_182_31_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 183 8 ]
+        %tmp.1 = newa Array<Symbol> 2;
+        %tmp.3 = const :Ashokan;
+        %tmp.4 = dup %tmp.1;
+        %tmp.5 = aputv %tmp.4 0 %tmp.3;
+        %tmp.7 = const :Inisheer;
+        %tmp.8 = dup %tmp.5;
+        %tmp.9 = aputv %tmp.8 1 %tmp.7;
+        putv self :setSymbols %tmp.9;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 186 8 ]
+        %tmp.10 = newa Array<String> 2;
+        %tmp.11 = "Ashokan Farewell";
+        %tmp.12 = dup %tmp.10;
+        %tmp.13 = aputv %tmp.12 0 %tmp.11;
+        %tmp.14 = "Inisheer";
+        %tmp.15 = dup %tmp.13;
+        %tmp.16 = aputv %tmp.15 1 %tmp.14;
+        putv self :setNames %tmp.16;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_182_31_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc"; @line = 191; ]
+    function setSongs() as Void {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_191_32_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 192 8 ]
+        %tmp.1 = newa Array<Symbol> 2;
+        %tmp.3 = const :Auld;
+        %tmp.4 = dup %tmp.1;
+        %tmp.5 = aputv %tmp.4 0 %tmp.3;
+        %tmp.7 = const :Happy;
+        %tmp.8 = dup %tmp.5;
+        %tmp.9 = aputv %tmp.8 1 %tmp.7;
+        putv self :setSymbols %tmp.9;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 195 8 ]
+        %tmp.10 = newa Array<String> 2;
+        %tmp.11 = "Auld Lang Syne";
+        %tmp.12 = dup %tmp.10;
+        %tmp.13 = aputv %tmp.12 0 %tmp.11;
+        %tmp.14 = "Happy Birthday";
+        %tmp.15 = dup %tmp.13;
+        %tmp.16 = aputv %tmp.15 1 %tmp.14;
+        putv self :setNames %tmp.16;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_TuneHint_source_delegates_TypeMenuDelegate_mc_191_32_stop:
+    }
+}
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc"; @line = 1; ]
+<init> {
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 6 4 ]
+    %tmp.17 = newa Array<Symbol> 1;
+    %tmp.19 = const :defaultSymbol;
+    %tmp.20 = dup %tmp.17;
+    %tmp.21 = aputv %tmp.20 0 %tmp.19;
+    putv self :setSymbols %tmp.21;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\TuneHint\source\delegates\TypeMenuDelegate.mc" 7 4 ]
+    %tmp.22 = newa Array<String> 1;
+    %tmp.23 = "Default String";
+    %tmp.24 = dup %tmp.22;
+    %tmp.25 = aputv %tmp.24 0 %tmp.23;
+    putv self :setNames %tmp.25;
+}
